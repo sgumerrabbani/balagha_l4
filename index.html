@@ -1,0 +1,2482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ميدان مراجعة علوم البلاغة - Balaghah Review</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #f8fafc; } /* Off-white bg */
+        .arabic-font { font-family: 'Amiri', serif; }
+        .custom-scrollbar::-webkit-scrollbar { width: 8px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: #f1f5f9; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #15803d; } 
+        .animate-fade-in { animation: fadeIn 0.3s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+        .filter-btn.active { background: #f0fdf4; border-color: #86efac; color: #15803d; }
+    </style>
+</head>
+<body class="text-slate-800 min-h-screen flex flex-col antialiased selection:bg-green-200 selection:text-green-900 custom-scrollbar">
+
+<header class="bg-white border-b border-green-100 shadow-sm sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row justify-between items-center h-auto sm:h-16 py-3 sm:py-0 gap-4 sm:gap-0">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 bg-green-50 rounded-full flex items-center justify-center shadow-inner overflow-hidden border border-green-200 shrink-0">
+                    <img src="mahad-logo.png" alt="Mahad Logo" class="w-full h-full object-contain" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+                    <i class="fa-solid fa-building-columns text-green-700 text-sm hidden"></i>
+                </div>
+                <div class="text-left" dir="ltr">
+                    <h1 class="text-base font-bold tracking-tight text-green-800 uppercase arabic-font" dir="rtl">ميدان مراجعة علوم البلاغة</h1>
+                    <p class="text-[11px] text-slate-500 font-medium">Advanced Rhetoric Review Arena</p>
+                </div>
+            </div>
+
+            <nav class="flex gap-2">
+                <button onclick="switchTab('home')" id="tab-home" class="nav-tab px-4 py-2 text-sm font-bold rounded-lg text-green-800 bg-green-50 transition-all border border-green-200 shadow-sm flex items-center gap-2 cursor-pointer">
+                    <i class="fa-solid fa-house"></i> <span class="hidden sm:inline">Home</span>
+                </button>
+                <button onclick="switchTab('study')" id="tab-study" class="nav-tab px-4 py-2 text-sm font-semibold rounded-lg text-slate-600 hover:text-green-700 hover:bg-green-50 hover:border-green-200 border border-transparent transition-all flex items-center gap-2 cursor-pointer">
+                    <i class="fa-solid fa-book-open"></i> <span class="hidden sm:inline arabic-font">الدراسة</span> Study
+                </button>
+                <button onclick="switchTab('examples')" id="tab-examples" class="nav-tab px-4 py-2 text-sm font-semibold rounded-lg text-slate-600 hover:text-green-700 hover:bg-green-50 hover:border-green-200 border border-transparent transition-all flex items-center gap-2 cursor-pointer">
+                    <i class="fa-solid fa-lightbulb"></i> <span class="hidden sm:inline arabic-font">الأَمْثِلَة</span> Examples
+                </button>
+                <button onclick="switchTab('quran')" id="tab-quran" class="nav-tab px-4 py-2 text-sm font-semibold rounded-lg text-slate-600 hover:text-green-700 hover:bg-green-50 hover:border-green-200 border border-transparent transition-all flex items-center gap-2 cursor-pointer">
+                    <i class="fa-solid fa-book-quran"></i> <span class="hidden sm:inline arabic-font">القُرْآن</span> Quranic
+                </button>
+                <button onclick="switchTab('quiz')" id="tab-quiz" class="nav-tab px-4 py-2 text-sm font-semibold rounded-lg text-slate-600 hover:text-green-700 hover:bg-green-50 hover:border-green-200 border border-transparent transition-all flex items-center gap-2 cursor-pointer">
+                    <i class="fa-solid fa-pen-to-square"></i> <span class="hidden sm:inline arabic-font">الاختبار</span> Quiz
+                </button>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<main class="flex-1 w-full flex flex-col">
+
+    <section id="view-home" class="view-section flex-1 w-full animate-fade-in p-4 sm:p-6 lg:p-8 flex items-center justify-center min-h-[80vh]">
+        <div class="bg-white rounded-2xl shadow-sm border border-green-100 p-8 md:p-12 text-center max-w-3xl mx-auto">
+            <div class="w-20 h-20 bg-green-50 border border-green-100 text-green-700 rounded-full flex items-center justify-center mx-auto mb-6 shadow-inner">
+                <i class="fa-solid fa-language text-3xl"></i>
+            </div>
+            <h2 class="text-3xl font-bold text-slate-800 mb-4 arabic-font" dir="rtl">مَرْحَبًا بِكُمْ فِي مِيدَانِ البَلَاغَةِ</h2>
+            <h3 class="text-xl font-semibold text-slate-700 mb-6">Welcome to the Balaghah Review Arena</h3>
+            <p class="text-slate-600 leading-relaxed mb-8 text-base max-w-2xl mx-auto">
+                This interactive platform is meticulously designed to help you master the elegant sciences of Arabic Rhetoric (البلاغة). 
+                <br><br>
+                Navigate to the <strong>Study Tab (الدراسة)</strong> to explore fundamental concepts, analyze linguistic examples, and understand grammatical breakdowns across ʿIlm al-Maʿānī, al-Bayān, and al-Badīʿ. 
+                When you are ready to evaluate your comprehension, proceed to the <strong>Quiz Tab (الاختبار)</strong> to test your knowledge against the curriculum.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <button onclick="switchTab('study')" class="px-6 py-3 bg-green-700 hover:bg-green-800 text-white font-bold rounded-xl transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2 cursor-pointer">
+                    <i class="fa-solid fa-book-open"></i> Enter Study Area
+                </button>
+                <button onclick="switchTab('quiz')" class="px-6 py-3 bg-white border-2 border-green-600 text-green-700 hover:bg-green-50 font-bold rounded-xl transition-all shadow-sm flex items-center justify-center gap-2 cursor-pointer">
+                    <i class="fa-solid fa-clipboard-question"></i> Start the Quiz
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="view-study" class="view-section hidden flex-1 w-full animate-fade-in p-4 sm:p-6 lg:p-8 bg-slate-50">
+        <div class="max-w-7xl mx-auto flex flex-col min-h-full">
+            <div class="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden flex flex-col flex-1">
+                <div class="border-b border-slate-100 bg-slate-50/50 p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4" dir="rtl">
+                    <div class="flex items-center gap-3 text-right">
+                        <div class="h-10 w-10 bg-green-50 border border-green-200 rounded-xl flex items-center justify-center text-green-700"><i class="fa-solid fa-vault"></i></div>
+                        <div>
+                            <h2 class="text-xl font-bold text-slate-800 arabic-font">خَزَانَةُ الدِّرَاسَةِ — عُلُومُ البَلَاغَةِ</h2>
+                            <p class="text-xs text-slate-500 font-sans mt-0.5" dir="ltr">Complete Concept Reference: ʿUlūm al-Balāghah</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white border-b border-slate-100 p-3 flex flex-wrap gap-2" id="sandbox-tab-navigation-bar" dir="rtl"></div>
+                <div class="p-6 flex-1 bg-slate-50/30">
+                    <div id="sandbox-exhaustive-cards-grid" class="space-y-6 max-w-5xl mx-auto"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="view-examples" class="view-section hidden flex-1 w-full animate-fade-in p-4 sm:p-6 lg:p-8 bg-slate-50">
+        <div class="max-w-5xl mx-auto bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
+            <div class="border-b border-slate-100 bg-slate-50/50 p-5" dir="rtl">
+                <h2 class="text-xl font-bold text-slate-800 arabic-font">أَمْثِلَةٌ تَطْبِيقِيَّة</h2>
+                <p class="text-xs text-slate-500 font-sans mt-0.5" dir="ltr">Learning examples drawn from every concept level</p>
+            </div>
+            <div class="p-6 space-y-8" id="examples-content"></div>
+        </div>
+    </section>
+
+    <section id="view-quran" class="view-section hidden flex-1 w-full animate-fade-in p-4 sm:p-6 lg:p-8 bg-slate-50">
+        <div class="max-w-5xl mx-auto bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
+            <div class="border-b border-slate-100 bg-slate-50/50 p-5" dir="rtl">
+                <h2 class="text-xl font-bold text-slate-800 arabic-font">الشَّوَاهِدُ القُرْآنِيَّة</h2>
+                <p class="text-xs text-slate-500 font-sans mt-0.5" dir="ltr">Quranic verses labelled by the balāghah principle they show</p>
+            </div>
+            <div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-4" id="quran-content"></div>
+        </div>
+    </section>
+
+    <section id="view-quiz" class="view-section hidden flex-1 w-full animate-fade-in p-4 sm:p-6 lg:p-8">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-4 gap-6">
+            <div class="lg:col-span-1 flex flex-col gap-4">
+                <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+                    <h3 class="text-xs font-bold tracking-widest text-slate-500 mb-1 flex items-center justify-between border-b border-slate-100 pb-3" dir="rtl">
+                        <span class="arabic-font text-sm font-bold text-slate-700">مَنَازِلُ الدِّرَاسَةِ</span>
+                        <span class="text-[10px] bg-green-100 border border-green-200 px-2 py-0.5 rounded-md text-green-800 font-sans font-bold" id="completion-stats-lbl">٠٪</span>
+                    </h3>
+                    <div class="flex flex-wrap gap-1 mb-3 pt-3" id="ilm-filter-bar">
+                        <button onclick="filterByIlm('all')" class="filter-btn active px-2 py-1 rounded-md text-[11px] font-bold border border-slate-200 text-slate-600 transition cursor-pointer arabic-font hover:bg-slate-50" data-ilm="all">الكُلّ</button>
+                        <button onclick="filterByIlm('objectives')" class="filter-btn px-2 py-1 rounded-md text-[11px] font-bold border border-slate-200 text-slate-600 transition cursor-pointer arabic-font hover:bg-slate-50" data-ilm="objectives">مَدْخَل</button>
+                        <button onclick="filterByIlm('maany')" class="filter-btn px-2 py-1 rounded-md text-[11px] font-bold border border-slate-200 text-slate-600 transition cursor-pointer arabic-font hover:bg-slate-50" data-ilm="maany">الْمَعَانِي</button>
+                        <button onclick="filterByIlm('bayan')" class="filter-btn px-2 py-1 rounded-md text-[11px] font-bold border border-slate-200 text-slate-600 transition cursor-pointer arabic-font hover:bg-slate-50" data-ilm="bayan">الْبَيَان</button>
+                        <button onclick="filterByIlm('badi')" class="filter-btn px-2 py-1 rounded-md text-[11px] font-bold border border-slate-200 text-slate-600 transition cursor-pointer arabic-font hover:bg-slate-50" data-ilm="badi">الْبَدِيع</button>
+                        <button onclick="filterByIlm('quran')" class="filter-btn px-2 py-1 rounded-md text-[11px] font-bold border border-slate-200 text-slate-600 transition cursor-pointer arabic-font hover:bg-slate-50" data-ilm="quran">الْقُرْآن</button>
+                    </div>
+                    <div class="space-y-1 mt-2" id="level-nav-matrix-container"></div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-3 flex flex-col gap-6">
+                <div class="bg-white p-4 rounded-2xl border border-slate-200 flex flex-wrap items-center justify-between gap-4 shadow-sm" dir="rtl">
+                    <div class="flex items-center gap-3 text-right">
+                        <div id="arena-stage-tag" class="h-10 w-10 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-center text-green-700 font-bold text-sm arabic-font shadow-inner">١</div>
+                        <div>
+                            <h3 id="arena-stage-title" class="text-sm font-bold text-slate-800 tracking-wide arabic-font">مَدْخَلُ الْعُلُومِ</h3>
+                            <p id="arena-stage-desc" class="text-xs text-slate-500 mt-0.5 font-sans" dir="ltr">Core system competency tracking.</p>
+                        </div>
+                    </div>
+                    <button onclick="restartActiveQuizModule()" class="px-4 py-2 rounded-xl bg-white hover:bg-slate-50 text-slate-600 border border-slate-200 shadow-sm transition text-sm font-bold flex items-center gap-2 cursor-pointer arabic-font">
+                        <i class="fa-solid fa-rotate-left text-slate-400 text-xs"></i> إِعَادَة
+                    </button>
+                </div>
+
+                <div id="quiz-gameplay-card" class="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm relative">
+                    <div class="w-full bg-slate-100 h-1.5 rounded-full overflow-hidden mb-6 border border-slate-200/60">
+                        <div id="quiz-metric-progress-bar" class="bg-green-600 h-full w-0 transition-all duration-300"></div>
+                    </div>
+                    <div class="flex justify-between items-center mb-5 text-xs">
+                        <span id="quiz-question-counter-label" class="font-bold text-green-700 uppercase tracking-widest bg-green-50 px-2 py-1 rounded-md border border-green-100">QUESTION 1 OF 4</span>
+                        <span class="text-slate-500 font-bold flex items-center gap-1.5"><i class="fa-solid fa-shield-halved text-green-600"></i> Core Competency Evaluation</span>
+                    </div>
+                    <div class="text-right">
+                        <h2 id="quiz-arabic-question-text" class="text-xl sm:text-2xl font-bold text-slate-800 arabic-font leading-relaxed tracking-wide mb-2" dir="rtl">جاري تحميل نص السؤال البلاغي...</h2>
+                    </div>
+                    <div class="text-right">
+                        <p id="quiz-english-question-text" class="text-xs sm:text-sm text-slate-500 font-semibold tracking-wide border-r-2 border-green-500/40 pr-3 mb-6 inline-block bg-slate-50/50 py-1" dir="ltr">Loading context translation...</p>
+                    </div>
+                    <div id="quiz-arabic-options-grid" class="grid grid-cols-1 gap-3 pt-2"></div>
+                    
+                    <div id="quiz-instant-feedback-card" class="mt-6 p-5 rounded-xl border hidden transition-all duration-300">
+                        <div class="flex items-start gap-3">
+                            <div id="feedback-status-badge-icon" class="h-6 w-6 rounded-full flex items-center justify-center text-xs shrink-0 mt-0.5 font-bold text-white shadow-sm"></div>
+                            <div class="flex-1">
+                                <h4 id="feedback-status-title" class="text-base font-black tracking-wide arabic-font text-left">صَحِيح</h4>
+                                <p id="feedback-status-explanation" class="text-sm text-slate-700 mt-2 leading-relaxed font-medium text-left"></p>
+                            </div>
+                        </div>
+                        <div class="mt-5 flex justify-end">
+                            <button id="feedback-next-action-trigger" onclick="progressToNextQuizAsset()" class="px-5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-900 text-white font-bold text-xs shadow-md transition-all flex items-center gap-2 cursor-pointer">
+                                <span id="next-action-btn-text" class="arabic-font text-sm">التَّالِي</span>
+                                <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="quiz-victory-summary-card" class="bg-white border border-green-200 p-10 rounded-2xl text-center space-y-6 shadow-sm hidden">
+                    <div class="w-20 h-20 bg-green-50 border border-green-200 text-green-600 text-3xl rounded-full flex items-center justify-center mx-auto shadow-inner"><i class="fa-solid fa-award"></i></div>
+                    <h3 class="text-3xl font-bold text-slate-800 arabic-font">تَمّ بِنَجَاح</h3>
+                    <p class="text-slate-600 font-medium">You have successfully completed this module.</p>
+                    <div class="flex justify-center gap-3 pt-4">
+                        <button onclick="switchTab('study')" class="px-6 py-3 rounded-xl border border-slate-300 bg-white text-sm font-bold text-slate-700 hover:bg-slate-50 transition shadow-sm cursor-pointer arabic-font flex items-center gap-2"><i class="fa-solid fa-book"></i> مراجعة الدراسة</button>
+                        <button id="victory-advance-level-trigger" onclick="autoAdvanceToNextGlobalLevel()" class="px-6 py-3 rounded-xl bg-green-700 text-sm font-bold text-white shadow-md hover:bg-green-800 transition cursor-pointer arabic-font flex items-center gap-2">تَقَدَّم <i class="fa-solid fa-arrow-left"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="border-t border-slate-200 bg-white py-6 px-8 text-center text-sm font-semibold tracking-wide arabic-font text-slate-500 mt-auto shadow-[0_-1px_2px_rgba(0,0,0,0.02)]">
+    مَعْهَدُ زَكَرِيَّا — الْبَلَاغَة
+</footer>
+
+<script>
+// ═══════════════════════════════════════════════════════════
+// FULL CURRICULUM DATABASE
+// ilm: objectives | maany | bayan | badi
+// ═══════════════════════════════════════════════════════════
+const curriculumMasterDatabase = [
+
+// ─────────────────────────────────────────────
+// OBJECTIVES — م١
+// ─────────────────────────────────────────────
+{
+    id:1, tag:"١", ilm:"objectives",
+    levelName:"مَدْخَلُ الْعُلُومِ وَالْفَصَاحَةِ",
+    levelDesc:"Arabic linguistic map, definition of Balāghah, the 3 ʿUlūm, the 10 Mabādiʾ, and Fasāḥah defects.",
+    sandboxCards:[
+        {
+            title:"خَارِطَةُ الْعُلُومِ الْعَرَبِيَّةِ", subtitle:"Arabic Linguistic Sciences Map", category:"مَدْخَل",
+            concepts:["Arabic is systemized into 12 sciences","عِلْمُ النَّحْو — guards correct grammatical endings (الإِعْرَاب)","عِلْمُ الصَّرْف — guards internal word structure (البِنْيَة الصَّرْفِيَّة)","عِلْمُ البَلَاغَة — ensures speech matches context (مُقْتَضَى الحَال)","عِلْمُ اللُّغَة — vocabulary and lexicography (المُفْرَدَات والمَعَاجِم)"],
+            arabicExample:"النَّحْوُ (تَرْكِيبُ الجُمَلِ) + البَلَاغَةُ (تَطْبِيقُ المَعَانِي) = كَلَامٌ فَصِيحٌ بَلِيغٌ.",
+            englishDetail:"Arabic divides into 12 sciences. Each guards against a different kind of error."
+        },
+        {
+            title:"عُلُومُ البَلَاغَةِ الثَّلَاثَةُ", subtitle:"The 3 Branches of Rhetoric", category:"مَدْخَل",
+            concepts:["عِلْمُ المَعَانِي — studies sentence conditions and how they match مُقْتَضَى الحَال","عِلْمُ البَيَانِ — studies the different paths to express one meaning: التَّشْبِيه, المَجَاز, الكِنَايَة","عِلْمُ البَدِيع — studies beautification of speech after its meaning is already sound"],
+            arabicExample:"المَعَانِي (أَحْوَالُ اللَّفْظِ) + البَيَانُ (التَّشْبِيهُ والمَجَازُ) + البَدِيعُ (التَّحْسِينُ).",
+            englishDetail:"Three sciences compose Balāghah, each covering a distinct layer of rhetorical excellence."
+        },
+        {
+            title:"المَبَادِئُ العَشَرَةُ", subtitle:"The 10 Foundational Principles of Each Science", category:"مَدْخَل",
+            concepts:["1. الحَدّ — the definition of the science","2. المَوْضُوع — what it studies and addresses","3. الثَّمَرَة — its fruit/benefit","4. الفَضْل — its virtue and rank","5. النِّسْبَة — 실 its relation to other sciences","6. الوَاضِع — its founder","7. الاسْم — its name","8. الاسْتِمْدَاد — its source material","9. حُكْمُ الشَّارِع — its legal ruling","10. المَسَائِل — its core questions"],
+            arabicExample:"إِنَّ مَبَادِئَ كُلِّ فَنٍّ عَشَرَة: الحَدُّ، والمَوْضُوعُ، ثُمَّ الثَّمَرَة.",
+            englishDetail:"Every Arabic science is introduced through 10 standard principles covering definition, scope, benefit, and more."
+        },
+        {
+            title:"تَعْرِيفُ الفَصَاحَةِ", subtitle:"Definition of Eloquence", category:"الفَصَاحَة",
+            concepts:["A single word (الكَلِمَة المُفْرَدَة) must be free from: تَنَافُرُ الحُرُوف, الغَرَابَة, مُخَالَفَةُ القِيَاس","Connected speech (الكَلَام المُرَكَّب) must be free from: تَنَافُر الكَلِمَات, ضَعْف التَّأْلِيف, التَّعْقِيد اللَّفْظِيّ, التَّعْقِيد المَعْنَوِيّ","Fasāḥah is the prerequisite foundation for البَلَاغَة"],
+            arabicExample:"خُلُوصُ الكَلِمَةِ مِنَ التَّنَافُرِ، والغَرَابَةِ، ومُخَالَفَةِ القِيَاس.",
+            englishDetail:"Fasāḥah is structural purity from phonetic, lexical, and grammatical defects."
+        },
+        {
+            title:"بَلَاغَةُ الكَلَامِ vs بَلَاغَةُ المُتَكَلِّمِ", subtitle:"Speech Rhetoric vs Speaker Rhetoric", category:"البَلَاغَة",
+            concepts:["بَلَاغَةُ الكَلَام — a quality of the speech itself: it matches مُقْتَضَى الحَال","بَلَاغَةُ المُتَكَلِّم — an innate faculty (مَلَكَة) of the person enabling them to produce such speech at will","Both require الفَصَاحَة as their foundation"],
+            arabicExample:"مُطَابَقَةُ الكَلَامِ الفَصِيحِ لِمُقْتَضَى الحَال.",
+            englishDetail:"Balāghat al-Kalām is a quality of the speech. Balāghat al-Mutakallim is an innate faculty of the speaker."
+        },
+        {
+            title:"الفَائِدَةُ مِنَ البَلَاغَة", subtitle:"Purpose of Studying Balāghah", category:"مَدْخَل",
+            concepts:["Recognizing the إِعْجَاز (inimitability) of the Qurʾān","Understanding the secrets of Prophetic eloquence (البَلَاغَة النَّبَوِيَّة)","Developing the ability to evaluate high-quality Arabic expression","Distinguishing between excellent and defective speech"],
+            arabicExample:"مَعْرِفَةُ إِعْجَازِ كَلَامِ اللهِ وأَسْرَارِ البَلَاغَةِ النَّبَوِيَّة.",
+            englishDetail:"The primary benefit of Balāghah is unlocking the inimitable layers of Quranic and Prophetic expression."
+        },
+        {
+            title:"عُيُوبُ الكَلِمَةِ المُفْرَدَة", subtitle:"Single-Word Fasāḥah Defects", category:"الفَصَاحَة — الكَلِمَة",
+            concepts:["تَنَافُرُ الحُرُوف — letters with clashing articulation points make the word tongue-tying (e.g. مُسْتَشْزِرَاتٌ)","الغَرَابَة — a rare obscure word whose meaning most people don't know (e.g. تَكَأْكَأْتُمْ meaning 'you gathered')","مُخَالَفَةُ القِيَاس — a word that violates standard morphological rules (e.g. الأَجْلَل instead of الأَجَلّ)"],
+            arabicExample:"تَنَافُر: «مُسْتَشْزِرَاتٌ» | غَرَابَة: «تَكَأْكَأْتُمْ» | مُخَالَفَة: «الأَجْلَلِ».",
+            englishDetail:"Three defects can corrupt a single word: phonetic clashing between letters, obscurity of meaning, and violation of morphological analogy."
+        },
+        {
+            title:"عُيُوبُ الكَلَامِ المُرَكَّب", subtitle:"Connected Speech Fasāḥah Defects", category:"الفَصَاحَة — الكَلَام",
+            concepts:["تَنَافُر الكَلِمَات — each word is fine alone but they clash phonetically when placed together (e.g. وَلَيْسَ قُرْبَ قَبْرِ حَرْبٍ قَبْرُ)","ضَعْف التَّأْلِيف — the sentence violates well-known نَحْو rules (e.g. a pronoun pointing back to a later word)","التَّعْقِيد اللَّفْظِيّ — disrupted word order prevents the listener from parsing the sentence","التَّعْقِيد المَعْنَوِيّ — a metaphor/كِنَايَة whose logical implication is the opposite of the intended meaning"],
+            arabicExample:"تَنَافُر: «وَلَيْسَ قُرْبَ قَبْرِ حَرْبٍ قَبْرُ» | ضَعْفُ التَّأْلِيف: «جَزَى بَنُوهُ أَبَا غِيلَانَ».",
+            englishDetail:"Four defects can corrupt compound speech: combined dissonance, weak composition, verbal complexity, and conceptual complexity."
+        },
+        {
+            title:"الغَرَابَةُ vs تَنَافُرُ الحُرُوف — الفَرْق", subtitle:"Gharābah vs Tanāfur — Key Distinction", category:"الفَصَاحَة",
+            concepts:["تَنَافُر الحُرُوف — a phonetic defect: letters with clashing مَخَارِج (articulation points) make the word difficult to say","الغَرَابَة — a semantic defect: the word's meaning is unknown to most people, regardless of how it sounds","Key distinction: تَنَافُر is a sound problem | الغَرَابَة is a meaning problem"],
+            arabicExample:"تَنَافُر: «مُسْتَشْزِرَاتٌ» (ثَقِيلَةُ النُّطْق) | غَرَابَة: «تَكَأْكَأْتُمْ» (مَجْهُولَةُ المَعْنَى).",
+            englishDetail:"Tanāfur is a phonetic defect; Gharābah is a semantic defect. Both corrupt single-word eloquence but in different ways."
+        },
+        {
+            title:"التَّعْقِيدُ اللَّفْظِيُّ vs المَعْنَوِيّ", subtitle:"Verbal vs Conceptual Complexity", category:"الفَصَاحَة — الكَلَام",
+            concepts:["التَّعْقِيد اللَّفْظِيّ — a structural defect: the word order is so disrupted that listeners can't map words to their grammatical roles","التَّعْقِيد المَعْنَوِيّ — a semantic defect: the مَجَاز or كِنَايَة logically implies the opposite of what was meant"],
+            arabicExample:"لَفْظِيّ: قَصِيدَةُ الفَرَزْدَقِ المُضْطَرِبَة | مَعْنَوِيّ: «سَأَطْلُبُ بُعْدَ الدَّارِ عَنْكُمْ لِتَقْرُبُوا» (يُوهِمُ عَكْسَ المُرَاد).",
+            englishDetail:"Lafẓī complexity: chaotic word order. Maʿnawī complexity: a metaphor that implies the opposite of the intended meaning."
+        }
+    ],
+    quizQuestions:[
+        {
+            arQ:"مَا هُوَ العِلْمُ البَلَاغِيُّ الَّذِي يَبْحَثُ عَنْ أَحْوَالِ اللَّفْظِ الَّتِي بِهَا يُطَابِقُ مُقْتَضَى الحَال؟",
+            enSub:"Which branch ensures sentences precisely match the audience's mental state?",
+            choices:[
+                {ar:"عِلْمُ المَعَانِي",en:"ʿIlm al-Maʿānī — sentence context mechanics"},
+                {ar:"عِلْمُ البَيَان",en:"ʿIlm al-Bayān — imagery and clarity paths"},
+                {ar:"عِلْمُ البَدِيع",en:"ʿIlm al-Badīʿ — aesthetic embellishment"},
+                {ar:"عِلْمُ الصَّرْف",en:"ʿIlm aṣ-Ṣarf — word morphology"}
+            ],
+            correctIdx:0,
+            explanation:"ʿIlm al-Maʿānī studies the conditions of Arabic speech (أَحْوَال اللَّفْظ) so that what is said precisely matches the context and mindset of the audience (مُقْتَضَى الحَال)."
+        },
+        {
+            arQ:"مَا الفَرْقُ بَيْنَ «التَّعْقِيدِ اللَّفْظِيِّ» و«التَّعْقِيدِ المَعْنَوِيِّ»؟",
+            enSub:"What is the core difference between the two types of Taʿqīd?",
+            choices:[
+                {ar:"اللَّفْظِيُّ بِاضْطِرَابِ النَّظْمِ، والمَعْنَوِيُّ بِفَسَادِ المَجَاز",en:"Lafẓī = chaotic word order | Maʿnawī = corrupted metaphor pointing opposite direction"},
+                {ar:"اللَّفْظِيُّ فِي الشِّعْرِ، والمَعْنَوِيُّ فِي النَّثْر",en:"Lafẓī in poetry only | Maʿnawī in prose only"},
+                {ar:"كِلَاهُمَا عَيْبٌ فِي الحُرُوفِ فَقَط",en:"Both are purely letter-level phonetic defects"},
+                {ar:"لَا فَرْقَ بَيْنَهُمَا",en:"No meaningful distinction between them"}
+            ],
+            correctIdx:0,
+            explanation:"التَّعْقِيد اللَّفْظِيّ: disrupted word order prevents the listener from parsing who is doing what. التَّعْقِيد المَعْنَوِيّ: a metaphor or idiom whose implied meaning is the opposite of what was intended."
+        },
+        {
+            arQ:"مَا الفَرْقُ بَيْنَ «بَلَاغَةِ الكَلَامِ» و«بَلَاغَةِ المُتَكَلِّمِ»؟",
+            enSub:"What distinguishes Balāghat al-Kalām from Balāghat al-Mutakallim?",
+            choices:[
+                {ar:"الأُولَى صِفَةُ الكَلَامِ، والثَّانِيَةُ مَلَكَةٌ فِي الشَّخْص",en:"First: quality of the speech itself | Second: innate faculty of the speaker"},
+                {ar:"الأُولَى لِلشِّعْرِ، والثَّانِيَةُ لِلنَّثْر",en:"First for poetry | Second for prose"},
+                {ar:"هُمَا مُتَرَادِفَانِ تَمَامًا",en:"They are complete synonyms"},
+                {ar:"الأُولَى فِي البَدِيعِ، والثَّانِيَةُ فِي المَعَانِي",en:"First in Badīʿ | Second in Maʿānī"}
+            ],
+            correctIdx:0,
+            explanation:"بَلَاغَةُ الكَلَام is an attribute of the speech itself — that it matches مُقْتَضَى الحَال. بَلَاغَةُ المُتَكَلِّم is the innate faculty of the speaker who can produce such speech at will."
+        },
+        {
+            arQ:"أَيُّ العُيُوبِ الثَّلَاثَةِ يَخُصُّ الكَلِمَةَ المُفْرَدَةَ لَا الكَلَامَ المُرَكَّب؟",
+            enSub:"Which three defects below only affect single words?",
+            choices:[
+                {ar:"التَّنَافُرُ، الغَرَابَةُ، مُخَالَفَةُ القِيَاس",en:"تَنَافُرُ الحُرُوف + الغَرَابَة + مُخَالَفَةُ القِيَاس"},
+                {ar:"ضَعْفُ التَّأْلِيفِ، والتَّعْقِيدُ اللَّفْظِيّ",en:"ضَعْفُ التَّأْلِيف + التَّعْقِيدُ اللَّفْظِيّ"},
+                {ar:"تَنَافُرُ الكَلِمَاتِ، والتَّعْقِيدُ المَعْنَوِيّ",en:"تَنَافُرُ الكَلِمَات + التَّعْقِيدُ المَعْنَوِيّ"},
+                {ar:"الغَرَابَةُ وضَعْفُ التَّأْلِيفِ فَقَط",en:"Gharābah + ضَعْفُ التَّأْلِيف only"}
+            ],
+            correctIdx:0,
+            explanation:"The three defects of a single word (الكَلِمَة المُفْرَدَة) are: تَنَافُرُ الحُرُوف (phonetic clashing), الغَرَابَة (obscurity), and مُخَالَفَةُ القِيَاس (morphological violation). The remaining four defects belong to compound speech (الكَلَام المُرَكَّب)."
+        }
+    ]
+},
+
+// ─────────────────────────────────────────────
+// MAʿĀNĪ — م٢: ARKĀN AL-JUMLAH
+// ─────────────────────────────────────────────
+{
+    id:2, tag:"٢", ilm:"maany",
+    levelName:"أَرْكَانُ الجُمْلَةِ: المُسْنَدُ والمُسْنَدُ إِلَيْه",
+    levelDesc:"Musnad, Musnad Ilayhi, Quyūd, sentence types, and Khabar delivery modes.",
+    sandboxCards:[
+        {
+            title:"المُسْنَدُ والمُسْنَدُ إِلَيْه", subtitle:"The Two Core Sentence Pillars", category:"أَرْكَانُ الجُمْلَة",
+            concepts:["المُسْنَدُ إِلَيْه — the subject: الفَاعِل in a verbal sentence, المُبْتَدَأ in a nominal sentence","المُسْنَد — the predicate: الفِعْل in a verbal sentence, الخَبَر in a nominal sentence","Every complete Arabic sentence must contain both pillars","Everything beyond the two pillars is a قَيْد (modifier) — adding detail, not forming the core"],
+            arabicExample:"«قَامَ زَيْدٌ» — قَامَ: مُسْنَدٌ | زَيْدٌ: مُسْنَدٌ إِلَيْه | «عَلِيٌّ عَالِمٌ» — عَالِمٌ: مُسْنَد.",
+            englishDetail:"Every sentence has two cores: the subject (Musnad Ilayhi) and the predicate (Musnad). Everything else is a modifier."
+        },
+        {
+            title:"القُيُودُ — أَنْوَاعُهَا", subtitle:"Sentence Modifiers (Quyūd)", category:"أَرْكَانُ الجُمْلَة",
+            concepts:["Any addition beyond the two core pillars is a قَيْد","Common قُيُود: المَفْعُول بِه (direct object), الحَال (circumstantial), الظَّرْف (adverb), التَّمْيِيز, البَدَل","Quyūd sharpen and narrow the meaning of the sentence","Removing a قَيْد does not break the sentence — removing a core pillar does"],
+            arabicExample:"«كَتَبَ الطَّالِبُ الدَّرْسَ صَبَاحًا» — الدَّرْسَ وصَبَاحًا: قُيُود.",
+            englishDetail:"Quyūd (modifiers) sharpen and specify the core meaning. Removing them does not destroy the sentence; removing the core pillars does."
+        },
+        {
+            title:"أَقْسَامُ الجُمْلَة — نَوْعٌ ودَلَالَة", subtitle:"Sentence Types & Their Semantic Implication (p.13)", category:"أَقْسَامُ الجُمْلَة",
+            concepts:["الجُمْلَة الفِعْلِيَّة — begins with a verb → conveys التَّجَدُّد (dynamic renewal/occurrence)","الجُمْلَة الاسْمِيَّة — begins with a noun → conveys الثُّبُوت والدَّوَام (permanence and stability)","الجُمْلَة الخَبَرِيَّة — can be judged true or false → delivers information","الجُمْلَة الإِنْشَائِيَّة — cannot be true/false → generates a state at the moment of utterance","الجُمْلَة المُؤَكَّدَة — contains emphasis tools (إِنَّ, قَد, اللَّام...)","الجُمْلَة المُجَرَّدَة — free from emphasis tools, natural neutral delivery"],
+            arabicExample:"فِعْلِيَّة + خَبَرِيَّة: «جَاءَ زَيْدٌ» | اسْمِيَّة + إِنْشَائِيَّة: «صَدِيقِي، كَيْفَ حَالُك؟»",
+            englishDetail:"Sentences are classified across two axes: verbal/nominal (structure) and khabar/inshāʾ (function)."
+        },
+        {
+            title:"الخَبَرُ والإِنْشَاء", subtitle:"Informative vs Generative Speech", category:"أَقْسَامُ الجُمْلَة",
+            concepts:["الخَبَر — informative speech that can be tested as true or false against reality","الإِنْشَاء — speech that generates a state at the moment of utterance; cannot be judged true or false","الإِنْشَاء الطَّلَبِيّ: أَمْر (command), نَهْي (prohibition), اسْتِفْهَام (question), تَمَنٍّ (wishing), نِدَاء (vocative)","الإِنْشَاء غَيْر الطَّلَبِيّ: wonder (تَعَجُّب), oath (قَسَم), praise (مَدْح), blame (ذَمّ)"],
+            arabicExample:"خَبَر: ﴿قَدْ نَصَرَكُمُ اللهُ﴾ | إِنْشَاء: ﴿وَأَقِيمُوا الصَّلَاة﴾.",
+            englishDetail:"Every utterance is either Khabar (testable for truth) or Inshāʾ (generates a state at the moment of utterance)."
+        },
+        {
+            title:"أَضْرُبُ الخَبَر", subtitle:"The 3 Levels of Khabar Delivery", category:"الخَبَر",
+            concepts:["الخَبَر الاِبْتِدَائِيّ — listener is open/neutral: deliver without emphasis tools","الخَبَر الطَّلَبِيّ — listener is doubtful or hesitant: use one مُؤَكِّد (e.g. إِنَّ)","الخَبَر الإِنْكَارِيّ — listener strongly denies: use two or more مُؤَكِّدَات stacked","Common emphasis tools (مُؤَكِّدَات): إِنَّ, قَد, لَام الاِبْتِدَاء, oath (القَسَم)"],
+            arabicExample:"اِبْتِدَائِيّ: «أَخُوكَ قَادِم» | طَلَبِيّ: «إِنَّ أَخَاكَ قَادِم» | إِنْكَارِيّ: «وَاللهِ إِنَّ أَخَاكَ لَقَادِم».",
+            englishDetail:"The audience's mental state determines how many emphasis tools are needed. A denier requires multiple stacked tools."
+        },
+        {
+            title:"الأَغْرَاضُ الثَّانَوِيَّةُ لِلخَبَر", subtitle:"Secondary Rhetorical Goals of Khabar", category:"الخَبَر",
+            concepts:["فَائِدَةُ الخَبَر — primary goal: informing someone who genuinely did not know the fact","لَازِمُ فَائِدَة الخَبَر — secondary goal: showing the speaker is aware (listener already knew)","Other secondary goals include: expressing grief (تَحَسُّر), supplication (دُعَاء), complaint (شَكْوَى), magnification (تَعْظِيم)"],
+            arabicExample:"لَازِمُ الفَائِدَة: «أَنْتَ حَفِظْتَ القُرْآنَ» (قِيلَ لِلحَافِظِ — لِإِظْهَارِ عِلْمِ المُتَكَلِّم).",
+            englishDetail:"Beyond informing, Khabar can serve secondary purposes like showing the speaker's awareness, expressing grief, or making supplication."
+        }
+    ],
+    quizQuestions:[
+        {
+            arQ:"فِي «كَتَبَ زَيْدٌ الرِّسَالَة»، مَا المُسْنَدُ ومَا المُسْنَدُ إِلَيْه؟",
+            enSub:"Identify the Musnad and Musnad Ilayhi.",
+            choices:[
+                {ar:"المُسْنَد: كَتَبَ | المُسْنَدُ إِلَيْه: زَيْد",en:"Musnad: كَتَبَ (verb) | Musnad Ilayhi: زَيْد (subject)"},
+                {ar:"المُسْنَد: زَيْدٌ | المُسْنَدُ إِلَيْه: كَتَب",en:"Musnad: زَيْد | Musnad Ilayhi: كَتَبَ"},
+                {ar:"المُسْنَد: الرِّسَالَة | المُسْنَدُ إِلَيْه: زَيْد",en:"Musnad: الرِّسَالَة | Musnad Ilayhi: زَيْد"},
+                {ar:"الجُمْلَةُ كُلُّهَا مُسْنَدٌ إِلَيْه",en:"The entire sentence is Musnad Ilayhi"}
+            ],
+            correctIdx:0,
+            explanation:"In a verbal sentence: the verb (كَتَبَ) is the المُسْنَد (predicate), and the subject (زَيْدٌ) is the المُسْنَدُ إِلَيْه. The object «الرِّسَالَة» is a قَيْد (modifier) — not a core pillar."
+        },
+        {
+            arQ:"مَا دَلَالَةُ الجُمْلَةِ الاسْمِيَّةِ بِحَسَبِ أَصْلِ وَضْعِهَا البَلَاغِيّ؟",
+            enSub:"What is the inherent semantic implication of the nominal sentence?",
+            choices:[
+                {ar:"التَّجَدُّدُ والحُدُوث",en:"Dynamic renewal and occurrence in time"},
+                {ar:"الثُّبُوتُ والدَّوَام",en:"Permanence and constancy"},
+                {ar:"الاسْتِفْهَامُ والتَّعَجُّب",en:"Questioning and wonder"},
+                {ar:"النَّفْيُ المُطْلَق",en:"Absolute negation"}
+            ],
+            correctIdx:1,
+            explanation:"The nominal sentence (الجُمْلَة الاسْمِيَّة) inherently conveys permanence and stability (الثُّبُوت والدَّوَام). This is why the attributes and names of Allah are expressed in nominal form."
+        },
+        {
+            arQ:"«وَاللهِ إِنَّ الحَقَّ لَأَبْلَجُ» — مَا ضَرْبُ هَذَا الخَبَر؟",
+            enSub:"Classify this Khabar based on the audience's state.",
+            choices:[
+                {ar:"اِبْتِدَائِيّ",en:"Ibtidāʾī — neutral, no emphasis"},
+                {ar:"طَلَبِيّ",en:"Ṭalabī — one emphasis tool"},
+                {ar:"إِنْكَارِيّ",en:"Inkārī — multiple emphasis tools"},
+                {ar:"إِنْشَائِيّ",en:"Inshāʾī — not a Khabar at all"}
+            ],
+            correctIdx:2,
+            explanation:"Three emphasis tools are stacked: the oath (وَاللهِ) + إِنَّ + the emphatic لَام. Three مُؤَكِّدَات = خَبَر إِنْكَارِيّ, addressed to a listener who strongly denies the information."
+        },
+        {
+            arQ:"مَا الفَرْقُ بَيْنَ «فَائِدَةِ الخَبَرِ» و«لَازِمِ فَائِدَةِ الخَبَر»؟",
+            enSub:"Distinguish between the two primary goals of Khabar.",
+            choices:[
+                {ar:"الأُولَى لِإِعْلَامِ مَنْ يَجْهَل، والثَّانِيَةُ لِإِظْهَارِ عِلْمِ المُتَكَلِّم",en:"First: informing the unaware | Second: showing the speaker's own awareness"},
+                {ar:"كِلَاهُمَا لِمَنْ يَعْلَمُ بِالفِعْل",en:"Both are for listeners who already know"},
+                {ar:"الأُولَى خَبَرٌ والثَّانِيَةُ إِنْشَاء",en:"First is Khabar; second is Inshāʾ"},
+                {ar:"لَا فَرْقَ بَيْنَهُمَا",en:"No distinction"}
+            ],
+            correctIdx:0,
+            explanation:"فَائِدَةُ الخَبَر: informing someone who genuinely didn't know. لَازِمُ الفَائِدَة: telling someone something they already know, to show that you yourself are also aware — not to inform them."
+        }
+    ]
+},
+
+// ─────────────────────────────────────────────
+// MAʿĀNĪ — م٣: INSHĀĪ ṬALABĪ
+// ─────────────────────────────────────────────
+{
+    id:3, tag:"٣", ilm:"maany",
+    levelName:"الكَلَامُ الإِنْشَائِيُّ الطَّلَبِيّ",
+    levelDesc:"The 5 pillars of Ṭalabī Inshāʾ: Command, Prohibition, Interrogation, Longing, and Vocative.",
+    sandboxCards:[
+        {
+            title:"الإِنْشَاءُ الطَّلَبِيّ — أَقْسَامُهُ الخَمْسَة", subtitle:"5 Types of Ṭalabī Speech", category:"الإِنْشَاء",
+            concepts:["1. الأَمْر — command: requesting an action","2. النَّهْي — prohibition: forbidding an action","3. الاسْتِفْهَام — interrogation: requesting information","4. التَّمَنِّي — wishing for the impossible or unlikely","5. النِّدَاء — vocative: calling out to someone"],
+            arabicExample:"أَمْر: ﴿اقْرَأْ﴾ | نَهْي: ﴿لَا تَقْرَبُوا﴾ | اسْتِفْهَام: ﴿هَلْ أَتَاك﴾ | تَمَنٍّ: «لَيْتَ الشَّبَابَ يَعُود» | نِدَاء: «يَا زَيْد».",
+            englishDetail:"Ṭalabī Inshāʾ requests something not yet existing at the time of utterance. Five sub-types."
+        },
+        {
+            title:"الأَمْرُ — صِيَغُهُ الأَرْبَع", subtitle:"The Command & Its 4 Grammatical Forms", category:"الأَمْر",
+            concepts:["1. فِعْل الأَمْر — the direct imperative verb form: اُكْتُبْ","2. مُضَارِع + لَام الأَمْر — present tense with command Lam: لِيَكْتُبْ","3. اسْم فِعْل الأَمْر — a noun carrying imperative meaning: صَه (silence!), عَلَيْك (you must!)","4. المَصْدَر النَّائِب عَن الفِعْل — a verbal noun substituting for the imperative verb: إِحْسَانًا, صَبْرًا"],
+            arabicExample:"١) ﴿أَقِمِ الصَّلَاة﴾ ٢) ﴿لِيُنفِقْ ذُو سَعَة﴾ ٣) «عَلَيْكَ بِنَفْسِك» ٤) ﴿فَضَرْبَ الرِّقَاب﴾.",
+            englishDetail:"Commands are expressed through four grammatical forms. Each carries the same imperative meaning with varying stylistic weight."
+        },
+        {
+            title:"الأَمْرُ — مَعَانِيهِ المَجَازِيَّة", subtitle:"Figurative Meanings of Commands", category:"الأَمْر",
+            concepts:["الدُّعَاء — supplication from lower to higher: ﴿رَبِّ اغْفِرْ لِي﴾","الاِلْتِمَاس — gentle request between equals","التَّعْجِيز — a challenge of impossibility (call their bluff): ﴿فَأْتُوا بِسُورَةٍ﴾","التَّهْدِيد — a veiled threat: ﴿اعْمَلُوا مَا شِئْتُم﴾ (do what you will — see the consequences)","الإِبَاحَة — granting permission: ﴿كُلُوا واشْرَبُوا﴾","التَّأْدِيب والإِرْشَاد — moral guidance and refinement","الاِمْتِنَان — expressing gratitude for a gift or blessing","التَّمَنِّي — wishing directed at something inanimate or impossible","التَّكْوِين — divine creative command: ﴿كُنْ فَيَكُون﴾"],
+            arabicExample:"دُعَاء: ﴿رَبِّ اغْفِر﴾ | تَعْجِيز: ﴿فَأْتُوا بِمِثْلِه﴾ | تَهْدِيد: ﴿اعْمَلُوا مَا شِئْتُم﴾.",
+            englishDetail:"Commands frequently shift from literal obligation to secondary rhetorical meanings. Context and rank determine which applies."
+        },
+        {
+            title:"النَّهْيُ — مَعَانِيهِ المَجَازِيَّة", subtitle:"Prohibition & Its Figurative Meanings", category:"النَّهْي",
+            concepts:["Form: لَا + jussive مُضَارِع","الدُّعَاء — supplication: ﴿رَبَّنَا لَا تُؤَاخِذْنَا﴾","الاِلْتِمَاس — gentle request between peers","الإِرْشَاد — sincere advice: «لَا تَسْأَلِ النَّاسَ شَيْئًا»","التَّيْئِيس — inducing despair, showing it's too late: ﴿لَا تَعْتَذِرُوا اليَوْم﴾","التَّحَسُّر — expressing grief or regret","التَّمَنِّي — wishing, directed at something inanimate"],
+            arabicExample:"إِرْشَاد: «لَا تَسْأَلِ النَّاس» | تَيْئِيس: ﴿لَا تَعْتَذِرُوا اليَوْم﴾ | دُعَاء: ﴿رَبَّنَا لَا تُزِغْ قُلُوبَنَا﴾.",
+            englishDetail:"Nahy uses Lā + jussive and shifts contextually into supplication, advice, despair, or lamentation."
+        },
+        {
+            title:"الاسْتِفْهَامُ — عَشَرَةُ أَدَوَات", subtitle:"Interrogation & Its 10 Tools", category:"الاسْتِفْهَام",
+            concepts:["1. الهَمْزَة — most versatile: seeks التَّصَوُّر (which one?) OR التَّصْدِيق (yes/no?)","2. هَل — only for التَّصْدِيق: yes/no verification","3. مَن — asks about rational beings (who?)","4. مَا — asks about non-rational things or the nature of something (what?)","5. مَتَى — asks about time (when?)","6. أَيَّان — asks about time, specifically majestic future moments","7. كَيْف — asks about manner or state (how?)","8. أَيْن — asks about place (where?)","9. أَنَّى — asks about origin or manner (whence? / how?)","10. كَم — asks about quantity (how many?)","11. أَيّ — asks for specification within a category (which one?)"],
+            arabicExample:"الهَمْزَة: ﴿أَأَنْتَ قُلْت﴾ | هَل: ﴿هَلْ أَتَاك﴾ | مَن: «مَنْ قَام؟» | كَيْف: ﴿كَيْفَ تَكْفُرُون﴾.",
+            englishDetail:"The Hamzah is the most versatile interrogative tool, capable of seeking both conceptual specification and yes/no verification."
+        },
+        {
+            title:"الاسْتِفْهَامُ — مَعَانِيهِ المَجَازِيَّة", subtitle:"Figurative Meanings of Interrogation", category:"الاسْتِفْهَام",
+            concepts:["التَّقْرِير — getting the listener to acknowledge/confirm: ﴿أَلَمْ نَشْرَحْ لَكَ صَدْرَك﴾","الإِنْكَار — rhetorical denial dressed as a question: ﴿أَغَيْرَ اللهِ أَتَّخِذُ وَلِيًّا﴾","التَّعَجُّب — expressing amazement: ﴿مَا لِيَ لَا أَرَى الهُدْهُد﴾","التَّعْظِيم — magnification: ﴿مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَه﴾","التَّحْقِير — belittlement","التَّشْوِيق — building anticipation and arousing interest","الاسْتِبْطَاء — expressing that something is long overdue","التَّوْبِيخ — rebuke and reprimand","التَّهَكُّم — sarcasm and irony","الاسْتِئْنَاس — seeking warmth and familiarity"],
+            arabicExample:"تَقْرِير: ﴿أَلَمْ نَشْرَح﴾ | إِنْكَار: ﴿أَغَيْرَ اللهِ﴾ | تَعَجُّب: «كَيْفَ يَجْحَدُ هَذَا!»",
+            englishDetail:"Interrogation is among the richest rhetorical tools, shifting into 10+ secondary meanings beyond simple information-seeking."
+        },
+        {
+            title:"التَّمَنِّي والتَّرَجِّي", subtitle:"Wishing (Tamannī) vs Hoping (Tarajjī)", category:"الإِنْشَاء",
+            concepts:["التَّمَنِّي — wishing for the impossible or very unlikely | tool: لَيْت","التَّرَجِّي — hoping for something genuinely possible | tools: لَعَلَّ, عَسَى","Core distinction: التَّمَنِّي = impossible/unlikely | التَّرَجِّي = possible and hoped for","لَوْ, هَل, and لَعَلَّ can also express التَّمَنِّي figuratively when context requires"],
+            arabicExample:"تَمَنٍّ: «لَيْتَ الشَّبَابَ يَعُودُ يَوْمًا» (مُسْتَحِيل) | تَرَجٍّ: «لَعَلَّ اللهَ يَرْحَمُنَا» (مُمْكِن).",
+            englishDetail:"Tamannī (لَيْت) is for impossible/unlikely wishes. Tarajjī (لَعَلَّ/عَسَى) is genuine hope for something achievable."
+        }
+    ],
+    quizQuestions:[
+        {
+            arQ:"مَا المَعْنَى المَجَازِيُّ لِلأَمْرِ فِي: ﴿اعْمَلُوا مَا شِئْتُم﴾؟",
+            enSub:"What figurative meaning does this command carry?",
+            choices:[
+                {ar:"الإِبَاحَةُ التَّامَّة",en:"Complete unconditional permission"},
+                {ar:"التَّهْدِيدُ والوَعِيد",en:"Threat and warning (Tahdīd)"},
+                {ar:"الدُّعَاءُ والتَّضَرُّع",en:"Supplication to a higher power"},
+                {ar:"التَّعْجِيزُ والتَّحَدِّي",en:"Challenge of impossibility (Taʿjīz)"}
+            ],
+            correctIdx:1,
+            explanation:"This is الأَمْر used for تَهْدِيد (threat/warning). Allah is not granting permission to sin — He is warning of imminent punishment. Context transforms the command from obligation into a veiled threat."
+        },
+        {
+            arQ:"أَيُّ أَدَوَاتِ الاسْتِفْهَامِ يُسْتَخْدَمُ لِلتَّصَوُّرِ والتَّصْدِيقِ كِلَيْهِمَا؟",
+            enSub:"Which interrogative tool can seek both specification and yes/no verification?",
+            choices:[
+                {ar:"هَل",en:"Hal — only for Taṣdīq (yes/no)"},
+                {ar:"الهَمْزَة",en:"The Hamzah — versatile for both"},
+                {ar:"مَتَى",en:"Matā — time queries only"},
+                {ar:"أَيْن",en:"Ayna — place queries only"}
+            ],
+            correctIdx:1,
+            explanation:"الهَمْزَة is the most versatile interrogative tool: it can seek التَّصَوُّر (which of two things?) or التَّصْدِيق (yes/no verification). هَل is restricted to التَّصْدِيق only."
+        },
+        {
+            arQ:"مَا الفَرْقُ بَيْنَ التَّمَنِّي والتَّرَجِّي؟",
+            enSub:"Core distinction between Tamannī and Tarajjī?",
+            choices:[
+                {ar:"التَّمَنِّي لِلمُسْتَحِيلِ، والتَّرَجِّي لِلمُمْكِن",en:"Tamannī = impossible/unlikely | Tarajjī = possible and hoped for"},
+                {ar:"التَّمَنِّي بِلَعَلَّ، والتَّرَجِّي بِلَيْت",en:"Tamannī uses لَعَلَّ | Tarajjī uses لَيْت"},
+                {ar:"كِلَاهُمَا لِلمُسْتَحِيل",en:"Both are for impossible wishes"},
+                {ar:"لَا فَرْقَ بَيْنَهُمَا",en:"No meaningful difference"}
+            ],
+            correctIdx:0,
+            explanation:"التَّمَنِّي (tool: لَيْت) is wishing for the impossible or very unlikely — like wishing youth would return. التَّرَجِّي (tools: لَعَلَّ / عَسَى) is genuine hope for something realistically achievable."
+        },
+        {
+            arQ:"أَيُّ المِثَالَيْنِ يُمَثِّلُ «المَصْدَرَ النَّائِبَ عَنْ فِعْلِ الأَمْر»؟",
+            enSub:"Which uses a maṣdar in place of an imperative verb?",
+            choices:[
+                {ar:"﴿وَبِالوَالِدَيْنِ إِحْسَانًا﴾",en:"And to parents — excellent treatment (إِحْسَانًا = maṣdar)"},
+                {ar:"﴿أَقِمِ الصَّلَاة﴾",en:"Establish the prayer — direct imperative verb"},
+                {ar:"﴿لِيُنفِقْ ذُو سَعَة﴾",en:"Let the wealthy spend — present tense + Lam al-Amr"},
+                {ar:"﴿كُلُوا واشْرَبُوا﴾",en:"Eat and drink — direct imperative verb"}
+            ],
+            correctIdx:0,
+            explanation:"«إِحْسَانًا» is a مَصْدَر (verbal noun) substituting for the imperative verb «أَحْسِنُوا». This is the 4th form of command: المَصْدَر النَّائِب عَن فِعْل الأَمْر. It delivers the command with striking directness."
+        },
+        {
+            arQ:"مَا الغَرَضُ البَلَاغِيُّ لِلنَّهْيِ فِي: ﴿لَا تَعْتَذِرُوا اليَوْم﴾؟",
+            enSub:"What rhetorical shift occurs in this prohibition?",
+            choices:[
+                {ar:"الإِرْشَادُ والنُّصْح",en:"Friendly advice and moral guidance"},
+                {ar:"التَّيْئِيسُ مِنَ القَبُول",en:"Inducing despair — showing futility of action (Tay'īs)"},
+                {ar:"الدُّعَاءُ والتَّضَرُّع",en:"Supplication to a higher power"},
+                {ar:"التَّحَسُّرُ والنَّدَم",en:"Expression of grief and regret"}
+            ],
+            correctIdx:1,
+            explanation:"This is النَّهْي used for التَّيْئِيس — inducing despair. Allah is telling the hypocrites that making excuses is completely futile at this point. The prohibition shifts from 'stop doing X' to 'it's too late, don't even bother'."
+        }
+    ]
+},
+
+// ─────────────────────────────────────────────
+// MAʿĀNĪ — م٤: QASR, MAʿRIFAH/NAKIRAH
+// ─────────────────────────────────────────────
+{
+    id:4, tag:"٤", ilm:"maany",
+    levelName:"القَصْرُ والمَعْرِفَةُ والنَّكِرَة",
+    levelDesc:"Restriction (Qaṣr), its types and 4 methods; definiteness/indefiniteness rhetorical purposes.",
+    sandboxCards:[
+        {
+            title:"المَعْرِفَةُ والنَّكِرَة — أَغْرَاضٌ بَلَاغِيَّة", subtitle:"Definite vs Indefinite — Rhetorical Purposes", category:"المَعْرِفَة / النَّكِرَة",
+            concepts:["المَعْرِفَة (definite) forms: ال, proper noun (العَلَم), pronoun, or مُضَاف to a definite","النَّكِرَة for التَّعْظِيم — magnification: ﴿هُدًى لِلمُتَّقِين﴾ (how immense is this guidance!)","النَّكِرَة for تَهْوِيل — evoking awe/dread: ﴿وَلَهُم عَذَابٌ عَظِيم﴾","النَّكِرَة for التَّحْقِير — belittlement","النَّكِرَة for الإِبْهَام — deliberate vagueness","النَّكِرَة for التَّنْوِيع — indicating a type or variety","المَعْرِفَة for التَّعْيِين — specific identification of a known entity"],
+            arabicExample:"تَعْظِيم: ﴿هُدًى لِلمُتَّقِين﴾ | تَهْوِيل: ﴿وَلَهُم عَذَابٌ عَظِيم﴾.",
+            englishDetail:"Definite vs indefinite is a powerful rhetorical choice. Indefinite can magnify a concept beyond definition or belittle it, depending on context."
+        },
+        {
+            title:"القَصْرُ — تَعْرِيفٌ وأَقْسَام", subtitle:"Restriction — Definition & Classifications", category:"القَصْر",
+            concepts:["القَصْر — restricting one thing (المَقْصُور) exclusively to another (المَقْصُورُ عَلَيْه)","قَصْر حَقِيقِيّ — absolute, no exceptions anywhere in reality: لَا إِلَهَ إِلَّا اللهُ","قَصْر إِضَافِيّ — relative, responds to a specific false claim: ﴿وَمَا مُحَمَّدٌ إِلَّا رَسُول﴾","قَصْر صِفَة على مَوْصُوف — restricting an attribute to a specific entity: إِنَّمَا الشَّاعِرُ حَسَّان","قَصْر مَوْصُوف على صِفَة — restricting an entity to a specific attribute: مَا زَيْدٌ إِلَّا كَاتِب","قَصْر إِفْرَاد — negates a supposed partner/associate","قَصْر قَلْب — reverses and corrects a mistaken attribution","قَصْر تَعْيِين — resolves ambiguity between two possibilities"],
+            arabicExample:"حَقِيقِيّ: «لَا إِلَهَ إِلَّا اللهُ» | إِضَافِيّ: ﴿وَمَا مُحَمَّدٌ إِلَّا رَسُول﴾.",
+            englishDetail:"Qaṣr restricts one element exclusively to another. Ḥaqīqī is absolute; Iḍāfī is relative to a specific false claim."
+        },
+        {
+            title:"طُرُقُ القَصْرِ الأَرْبَعَة", subtitle:"The 4 Methods of Creating Qaṣr", category:"القَصْر",
+            concepts:["1. نَفْي + اسْتِثْنَاء (إِلَّا) — negation + exception: مَا فَازَ إِلَّا عَلِيٌّ","2. إِنَّمَا — the dedicated restriction particle: ﴿إِنَّمَا المُؤْمِنُونَ إِخْوَة﴾","3. Special conjunction particles: لَا (negates second), بَل (shifts focus), لَكِن (contrasts)","4. التَّقْدِيم — advancing an element beyond its standard position: ﴿إِيَّاكَ نَعْبُد﴾"],
+            arabicExample:"١) «مَا فَازَ إِلَّا عَلِيٌّ» ٢) ﴿إِنَّمَا المُؤْمِنُونَ إِخْوَة﴾ ٣) «أَنَا كَاتِبٌ لَا شَاعِر» ٤) ﴿إِيَّاكَ نَعْبُد﴾.",
+            englishDetail:"Four distinct grammatical methods all achieve exclusive restriction. Each differs in structure and rhetorical weight."
+        },
+        {
+            title:"التَّقْدِيمُ والتَّأْخِير — أَغْرَاضُه", subtitle:"Element Shifting — Rhetorical Purposes", category:"التَّقْدِيم / التَّأْخِير",
+            concepts:["Default verbal order: فِعْل → فَاعِل → مَفْعُول","Default nominal order: مُبْتَدَأ → خَبَر","Advancing an object (تَقْدِيم المَفْعُول) creates قَصْر — exclusive restriction","التَّقْدِيم can also signal priority and importance (اهْتِمَام)","It can also build suspense and anticipation (تَشْوِيق)","Changing word order without a rhetorical reason violates مُقْتَضَى الحَال"],
+            arabicExample:"﴿إِيَّاكَ نَعْبُد﴾ — تَقْدِيمُ المَفْعُولِ أَفَادَ القَصْر: نَعْبُدُكَ وَحْدَك.",
+            englishDetail:"Advancing an element communicates restriction or emphasis. Without a rhetorical reason, altering standard order violates Muqtaḍā al-Ḥāl."
+        }
+    ],
+    quizQuestions:[
+        {
+            arQ:"مَا طَرِيقُ القَصْرِ فِي: ﴿إِيَّاكَ نَعْبُد﴾؟",
+            enSub:"Which method of restriction is used here?",
+            choices:[
+                {ar:"النَّفْيُ والاسْتِثْنَاء",en:"Negation + exception (مَا ... إِلَّا)"},
+                {ar:"إِنَّمَا",en:"The particle إِنَّمَا"},
+                {ar:"تَقْدِيمُ مَا حَقُّهُ التَّأْخِير",en:"Advancing what should come later (التَّقْدِيم)"},
+                {ar:"حُرُوفُ العَطْفِ الخَاصَّة",en:"Special conjunctions (لَا، بَل، لَكِن)"}
+            ],
+            correctIdx:2,
+            explanation:"Advancing the object pronoun (إِيَّاكَ) before the verb (نَعْبُد) creates قَصْر by التَّقْدِيم — the 4th method of restriction. Meaning: We worship You alone, exclusively. No other is worshipped."
+        },
+        {
+            arQ:"مَا الفَرْقُ بَيْنَ القَصْرِ الحَقِيقِيِّ والإِضَافِيّ؟",
+            enSub:"Distinguish Ḥaqīqī from Iḍāfī Qaṣr.",
+            choices:[
+                {ar:"الحَقِيقِيُّ مُطْلَق، والإِضَافِيُّ نِسْبِيٌّ بِالنِّسْبَةِ لِدَعْوَى أُخْرَى",en:"Ḥaqīqī = absolute | Iḍāfī = relative to a specific false claim"},
+                {ar:"الإِضَافِيُّ فِي الشِّعْرِ فَقَط",en:"Iḍāfī only in poetry"},
+                {ar:"الحَقِيقِيُّ بِإِنَّمَا، والإِضَافِيُّ بِالنَّفْي",en:"Ḥaqīqī uses إِنَّمَا | Iḍāfī uses negation"},
+                {ar:"لَا فَرْقَ بَيْنَهُمَا",en:"No distinction"}
+            ],
+            correctIdx:0,
+            explanation:"قَصْر حَقِيقِيّ is absolute — no exceptions exist anywhere in reality (لَا إِلَهَ إِلَّا اللهُ). قَصْر إِضَافِيّ is relative — it restricts in response to a specific false claim someone made, not as a universal absolute."
+        },
+        {
+            arQ:"مَا الغَرَضُ مِنِ اسْتِخْدَامِ النَّكِرَةِ فِي: ﴿هُدًى لِلمُتَّقِين﴾؟",
+            enSub:"What rhetorical purpose does indefinite 'hudā' serve?",
+            choices:[
+                {ar:"التَّحْقِير",en:"Belittlement"},
+                {ar:"التَّعْظِيم",en:"Magnification — how immense is this guidance!"},
+                {ar:"الإِبْهَامُ المَقْصُود",en:"Deliberate vagueness"},
+                {ar:"التَّقْلِيل",en:"Indicating a small amount"}
+            ],
+            correctIdx:1,
+            explanation:"The indefinite form (نَكِرَة) here serves التَّعْظِيم — magnification. By leaving «هُدًى» undefined, it implies a guidance so immense it transcends any specific description. This is a key rhetorical use of the indefinite."
+        }
+    ]
+},
+
+// ─────────────────────────────────────────────
+// MAʿĀNĪ — م٥: WASL, FASL, HARF ATF, SENTENCE LENGTH
+// ─────────────────────────────────────────────
+{
+    id:5, tag:"٥", ilm:"maany",
+    levelName:"الوَصْلُ والفَصْلُ وحُرُوفُ العَطْفِ وأَحْجَامُ الكَلَام",
+    levelDesc:"Joining vs splitting clauses, conjunction particles, and sentence length: Ījāz, Musāwāh, Iṭnāb.",
+    sandboxCards:[
+        {
+            title:"الوَصْلُ والفَصْل", subtitle:"Connecting vs Splitting Sentences", category:"الوَصْل / الفَصْل",
+            concepts:["الوَصْل — joining two sentences with وَاو","الفَصْل — leaving them without any conjunction, for one of three reasons:","  — كَمَالُ الاتِّصَال: the second explains or repeats the first (no وَاو needed)","  — كَمَالُ الانْقِطَاع: completely disconnected meanings (وَاو would be misleading)","  — شِبْهُ كَمَالِ الاتِّصَال: the second answers an implied question from the first","الوَصْل is required when: both share grammatical position, same sentence type, or separation would cause ambiguity"],
+            arabicExample:"فَصْل: ﴿اللهُ يَسْتَهْزِئُ بِهِم﴾ (بَعْدَ قَوْلِهِمُ الاتِّصَالِيّ) | وَصْل: «لَا وَعَافَاهُ الله» (لِدَرْءِ اللَّبْس).",
+            englishDetail:"Waṣl and Faṣl are among the most nuanced areas of rhetoric. Knowing when to join and when to split determines clarity and elegance."
+        },
+        {
+            title:"حُرُوفُ العَطْفِ — وَظَائِفُهَا", subtitle:"Conjunction Particles & Their Functions", category:"حَرْفُ العَطْف",
+            concepts:["الوَاو — general association without any time order","الفَاء — immediate sequence: the second happened right after the first","ثُمَّ — sequence with a time gap between the two events","أَو — alternative or doubt between options","أَم — alternative in interrogative contexts","بَل — amendment: cancels the previous and replaces it","لَا — negates the second from the first","لَكِن — contrast/correction (استِدْرَاك)","حَتَّى — up to the final member of a series (غَايَة)"],
+            arabicExample:"الفَاء: «جَاءَ فَجَلَس» (تَعْقِيب) | ثُمَّ: «سَافَرَ ثُمَّ عَاد» (تَرَاخٍ) | بَل: «جَاءَ زَيْدٌ بَل عَمْرٌو» (إِضْرَاب).",
+            englishDetail:"Each conjunction particle carries a precise logical relationship. The wrong choice changes the entire meaning."
+        },
+        {
+            title:"الإِيجَازُ — نَوْعَان", subtitle:"Brevity: Inherent (Qaṣr) vs Omission (Ḥadhf)", category:"الإِيجَاز",
+            concepts:["الإِيجَاز — packing broad meaning into fewer words than usual","إِيجَاز القَصْر — density achieved through rich vocabulary alone (no omission): ﴿وَلَكُم في القِصَاصِ حَيَاة﴾","إِيجَاز الحَذْف — omitting a word while leaving a contextual clue: ﴿وَاسْأَلِ القَرْيَة﴾ = ask the people of the village","What can be omitted: a single word, مُضَاف, verb, condition, or entire clause","Condition: the omitted element must be clearly recoverable from context"],
+            arabicExample:"قَصْر: ﴿وَلَكُم في القِصَاصِ حَيَاة﴾ | حَذْف: ﴿وَاسْأَلِ القَرْيَة﴾ أَيْ أَهْلَهَا.",
+            englishDetail:"Ījāz comes in two types: vocabulary-based density, or structural omission with contextual clarity."
+        },
+        {
+            title:"المُسَاوَاة", subtitle:"Exact Balance Between Words and Meaning", category:"المُسَاوَاة",
+            concepts:["المُسَاوَاة — the word count exactly matches the intended meaning","No extra words (not إِطْنَاب) and no omitted words (not إِيجَاز)","Considered the natural baseline style of expression","Example: ﴿وَلَا يَحِيقُ المَكْرُ السَّيِّئُ إِلَّا بِأَهْلِه﴾ — perfectly proportioned"],
+            arabicExample:"﴿وَلَا يَحِيقُ المَكْرُ السَّيِّئُ إِلَّا بِأَهْلِه﴾ — لَفْظٌ مُسَاوٍ لِلمَعْنَى.",
+            englishDetail:"Musāwāh is the middle ground — expression that perfectly mirrors meaning without being compressed or expanded."
+        },
+        {
+            title:"الإِطْنَابُ — أَنْوَاعُه", subtitle:"Purposeful Elaboration & Its Types", category:"الإِطْنَاب",
+            concepts:["الإِطْنَاب — adding words beyond the core meaning for a deliberate rhetorical purpose","If extra words add nothing → حَشْو (padding): a defect, not إِطْنَاب","1. خَاصّ after عَامّ — specific after general, to highlight its special virtue: ﴿وَالصَّلَاةِ الوُسْطَى﴾","2. عَامّ after خَاصّ — general after specific, for comprehensiveness and sweep","3. التَّكْرَار — repetition for emphasis and to fix the idea in the listener's mind","4. الاعْتِرَاض — a parenthetical clause inserted for added emphasis","5. الاحْتِرَاس — a preventive addition to stop the listener misunderstanding","6. التَّذْيِيل — appending a general statement that confirms what preceded it","7. التَّكْمِيل — filling a gap in the meaning","8. الإِيغَال — a closing phrase that elevates the entire statement","9. المُبَالَغَة المَقْبُولَة — acceptable exaggeration for rhetorical effect"],
+            arabicExample:"خَاصٌّ بَعْدَ عَامّ: ﴿حَافِظُوا عَلَى الصَّلَوَاتِ وَالصَّلَاةِ الوُسْطَى﴾ — الوُسْطَى خَاصَّةٌ بَعْدَ الجَمِيع.",
+            englishDetail:"Iṭnāb adds words purposefully. The most common type highlights a specific after a general to draw attention to its special virtue."
+        }
+    ],
+    quizQuestions:[
+        {
+            arQ:"لِمَاذَا جَاءَ الفَصْلُ (بِلَا وَاو) فِي: ﴿إِنَّ النَّفْسَ لَأَمَّارَةٌ بِالسُّوء﴾ بَعْدَ: ﴿وَمَا أُبَرِّئُ نَفْسِي﴾؟",
+            enSub:"Why is no conjunction used between these two clauses?",
+            choices:[
+                {ar:"كَمَالُ الانْقِطَاع",en:"Complete disconnection in meaning"},
+                {ar:"شِبْهُ كَمَالِ الاتِّصَال (الثَّانِيَةُ جَوَابُ سُؤَالٍ مُقَدَّر)",en:"2nd sentence answers an implied question (Shibh Kamāl al-Ittiṣāl)"},
+                {ar:"كَمَالُ الاتِّصَال",en:"Complete integration (repetition/explanation)"},
+                {ar:"مُرَاعَاةُ رُؤُوسِ الآيَات",en:"Maintaining rhyme scheme"}
+            ],
+            correctIdx:1,
+            explanation:"This is شِبْهُ كَمَالِ الاتِّصَال — the second sentence answers an implied question generated by the first. When the speaker says 'I do not clear myself,' the listener naturally wonders why. The following sentence answers that, making the وَاو unnecessary."
+        },
+        {
+            arQ:"أَيُّ حَرْفِ العَطْفِ يُفِيدُ التَّرْتِيبَ مَعَ التَّرَاخِي الزَّمَنِيّ؟",
+            enSub:"Which conjunction indicates sequence WITH a time gap?",
+            choices:[
+                {ar:"الفَاء",en:"الفَاء — immediate succession"},
+                {ar:"ثُمَّ",en:"ثُمَّ — sequence with time delay"},
+                {ar:"الوَاو",en:"الوَاو — general association, no order"},
+                {ar:"بَل",en:"بَل — amendment/digression"}
+            ],
+            correctIdx:1,
+            explanation:"ثُمَّ indicates sequence WITH a time gap — the second event happened after the first, but with a notable delay. الفَاء also indicates sequence but with immediacy (right after). الوَاو just joins without any order implied."
+        },
+        {
+            arQ:"أَيُّ نَوْعٍ مِنَ الإِطْنَابِ وَرَدَ فِي: ﴿حَافِظُوا عَلَى الصَّلَوَاتِ وَالصَّلَاةِ الوُسْطَى﴾؟",
+            enSub:"What type of Iṭnāb is used in this verse?",
+            choices:[
+                {ar:"ذِكْرُ العَامِّ بَعْدَ الخَاصّ",en:"General after specific"},
+                {ar:"ذِكْرُ الخَاصِّ بَعْدَ العَامّ",en:"Specific after general (Khāṣṣ baʿd ʿĀmm)"},
+                {ar:"التَّكْرَارُ لِلتَّأْكِيد",en:"Repetition for emphasis"},
+                {ar:"الاحْتِرَاس",en:"Preventive clarification"}
+            ],
+            correctIdx:1,
+            explanation:"The verse first mentions all prayers (general), then singles out الصَّلَاةُ الوُسْطَى (specific). Mentioning the specific after the general is a type of إِطْنَاب that highlights the special virtue of the particular item."
+        }
+    ]
+},
+
+// ─────────────────────────────────────────────
+// BAYĀNʾ — م٦: TASHBĪH
+// ─────────────────────────────────────────────
+{
+    id:6, tag:"٦", ilm:"bayan",
+    levelName:"عِلْمُ البَيَانِ: التَّشْبِيه",
+    levelDesc:"Simile — its four pillars, types, and rhetorical purposes.",
+    sandboxCards:[
+        {
+            title:"التَّشْبِيهُ — أَرْكَانُهُ الأَرْبَعَة", subtitle:"Simile & Its 4 Pillars", category:"التَّشْبِيه",
+            concepts:["1. المُشَبَّه — the subject being compared (less famous for the quality)","2. المُشَبَّه بِه — the reference point (more famous for the quality — this is why it's used)","3. وَجْه الشَّبَه — the shared quality or point of resemblance between the two","4. أَدَاة التَّشْبِيه — the simile tool: كَـ, كَأَنَّ, مِثْل, يُشْبِه"],
+            arabicExample:"«زَيْدٌ كَالأَسَد» — مُشَبَّه: زَيْدٌ | مُشَبَّهٌ بِه: الأَسَد | وَجْه: الشَّجَاعَة | أَدَاة: كَـ.",
+            englishDetail:"Every simile has four components. The Mushabbah bih must be MORE famous for the quality than the Mushabbah — otherwise the simile fails its purpose."
+        },
+        {
+            title:"أَنْوَاعُ التَّشْبِيهِ — تَفْصِيل", subtitle:"Types of Tashbīh by Pillars Present", category:"التَّشْبِيه",
+            concepts:["المُرْسَل — the simile tool (أَدَاة) is mentioned: «زَيْدٌ كَالأَسَد»","المُؤَكَّد — the tool is dropped (more powerful assertion): «زَيْدٌ أَسَد»","المُفَصَّل — the وَجْه الشَّبَه is explicitly stated","المُجْمَل — the وَجْه الشَّبَه is omitted (listener imagines it themselves)","التَّمْثِيليّ — the وَجْه الشَّبَه is a complex compound image","المَقْلُوب — the two sides are reversed for exaggeration","البَلِيغ — both أَدَاة AND وَجْه الشَّبَه are omitted — the most powerful form: «عَلِيٌّ أَسَد»"],
+            arabicExample:"مُرْسَل: «كَالأَسَد» | مُؤَكَّد: «أَسَد» | بَلِيغ: «عَلِيٌّ أَسَد» (بِلَا أَدَاةٍ وَلَا وَجْه).",
+            englishDetail:"The Balīgh (most powerful) omits both tool and wajh. The Muʾakkad omits only the tool. The Mujmal omits only the wajh."
+        },
+        {
+            title:"أَغْرَاضُ التَّشْبِيه", subtitle:"Rhetorical Purposes of Simile", category:"التَّشْبِيه",
+            concepts:["بَيَان إِمْكَان — showing the المُشَبَّه is actually possible","بَيَان الحَال — clarifying the state or nature of the المُشَبَّه","بَيَان مِقْدَار الحَال — indicating the degree or intensity of the quality","التَّزْيِين — beautifying the المُشَبَّه in the listener's mind","التَّقْبِيح — making the المُشَبَّه seem ugly or reprehensible","تَقْرِير المَعْنَى — fixing and solidifying the meaning in the listener's mind"],
+            arabicExample:"بَيَانُ الحَال: «قَلْبُهُ كَالصَّخْرَة» — يُوَضِّحُ القَسْوَةَ بِمَا هُوَ مَعْرُوف.",
+            englishDetail:"Similes serve specific rhetorical goals: clarification, magnification, beautification, or confirming meaning in the listener's mind."
+        }
+    ],
+    quizQuestions:[
+        {
+            arQ:"مَا التَّشْبِيهُ الَّذِي حُذِفَتْ مِنْهُ الأَدَاةُ وَوَجْهُ الشَّبَهِ كِلَاهُمَا؟",
+            enSub:"Which type omits BOTH the simile tool and wajh al-shabah?",
+            choices:[
+                {ar:"المُرْسَلُ المُفَصَّل",en:"Mursal Mufaṣṣal — tool present, wajh stated"},
+                {ar:"البَلِيغ",en:"Balīgh — both tool and wajh omitted"},
+                {ar:"المُجْمَل",en:"Mujmal — tool present, wajh omitted"},
+                {ar:"المُؤَكَّد",en:"Muʾakkad — only tool omitted"}
+            ],
+            correctIdx:1,
+            explanation:"التَّشْبِيه البَلِيغ omits both the simile tool (أَدَاة) and the point of resemblance (وَجْه الشَّبَه). The equation becomes direct identity: «عَلِيٌّ أَسَدٌ» — 'Ali IS a lion.' This compression makes it the most powerful simile form."
+        },
+        {
+            arQ:"لِمَاذَا يَجِبُ أَنْ يَكُونَ المُشَبَّهُ بِهِ أَشْهَرَ مِنَ المُشَبَّهِ في وَجْهِ الشَّبَه؟",
+            enSub:"Why must Mushabbah bih be more well-known for the quality?",
+            choices:[
+                {ar:"لِأَنَّ الغَرَضَ إِيضَاحُ المُشَبَّهِ بِمَا هُوَ أَجْلَى مِنْه",en:"Because the purpose is to clarify the less-known using the better-known"},
+                {ar:"لِأَنَّ المُشَبَّهَ أَفْضَلُ دَائِمًا",en:"Because the Mushabbah is always superior"},
+                {ar:"لِلتَّوَازُنِ بَيْنَ الطَّرَفَيْن",en:"For structural balance between the two sides"},
+                {ar:"قَاعِدَةٌ نَحْوِيَّةٌ فَقَط",en:"It is merely an arbitrary grammatical rule"}
+            ],
+            correctIdx:0,
+            explanation:"The whole purpose of a simile is to clarify the المُشَبَّه (what is being compared) by referencing the المُشَبَّه بِه. If the reference is less well-known for that quality than what is being described, the simile fails its own goal."
+        }
+    ]
+},
+
+// ─────────────────────────────────────────────
+// BAYĀNʾ — م٧: MAJĀZ
+// ─────────────────────────────────────────────
+{
+    id:7, tag:"٧", ilm:"bayan",
+    levelName:"عِلْمُ البَيَانِ: المَجَاز",
+    levelDesc:"Figurative language — Majāz Lughawī (4 types/ʿalāqāt) and Majāz ʿAqlī.",
+    sandboxCards:[
+        {
+            title:"المَجَازُ — تَعْرِيفٌ وأَقْسَام", subtitle:"Figurative Language — Definition & Types", category:"المَجَاز",
+            concepts:["المَجَاز — using a word outside its original literal meaning, based on a recognized relationship (عَلَاقَة)","القَرِينَة — a contextual indicator that blocks the literal meaning and signals the figurative one","مَجَاز لُغَوِيّ — the word itself is used figuratively","مَجَاز عَقْلِيّ — the word is literal but the attribution/predication is figurative"],
+            arabicExample:"لُغَوِيّ: «رَأَيْتُ أَسَدًا يُحَاضِر» (شُجَاع) | عَقْلِيّ: «بَنَى الأَمِيرُ المَدِينَة» (البَانِي فِعْلًا: العُمَّال).",
+            englishDetail:"Majāz uses language beyond its literal sense. Lughawī = the word is figurative. ʿAqlī = the attribution/predication is figurative."
+        },
+        {
+            title:"المَجَازُ اللُّغَوِيُّ — العَلَاقَاتُ الأَرْبَع", subtitle:"Majāz Lughawī — Its 4 Relationships (ʿAlāqāt)", category:"المَجَازُ اللُّغَوِيّ",
+            concepts:["1. الاسْتِعَارَة — based on resemblance (عَلَاقَة المُشَابَهَة): «رَأَيْتُ أَسَدًا يَخْطُب» (meaning: a brave man)","2. الجُزْئِيَّة — part used to mean the whole: ﴿أَصَابِعَهُمْ﴾ when the tips (أَنَامِل) are what's meant","3. الكُلِّيَّة — whole used to mean a part","4. مَا كَانَ — using the name of what something used to be for what it has become","(Also: مَا سَيَكُون, المَحَلِّيَّة, الحَالِيَّة)"],
+            arabicExample:"اسْتِعَارَة: «أَسَد» لِلشُّجَاع | جُزْئِيَّة: «أَنَامِل» → «أَصَابِع».",
+            englishDetail:"The four ʿAlāqāt differ in what relationship connects literal to figurative meaning. Istiʿārah is based on resemblance; others on various non-resemblance ties."
+        },
+        {
+            title:"الاسْتِعَارَةُ — تَصْرِيحِيَّةٌ ومَكْنِيَّة", subtitle:"Metaphor: Explicit vs Implied", category:"الاسْتِعَارَة",
+            concepts:["اسْتِعَارَة تَصْرِيحِيَّة — المُشَبَّه بِه is stated; المُشَبَّه is dropped: «جَاءَ الأَسَد» (the brave man)","اسْتِعَارَة مَكْنِيَّة — المُشَبَّه is mentioned; المُشَبَّه بِه is hidden but implied through one of its traits","You identify المَكْنِيَّة by finding a trait or body part of the unstated المُشَبَّه بِه","Example: «خَاطَبَتِ المَنِيَّةُ أَظْفَارَهَا» — death is compared to a beast; the claws reveal that"],
+            arabicExample:"تَصْرِيحِيَّة: «جَاءَ الأَسَد» (أَيِ الشُّجَاع) | مَكْنِيَّة: «الشَّيْبُ نَذِيرٌ» (الشَّيْبُ كَالرَّسُول).",
+            englishDetail:"Taṣrīḥiyyah: the Mushabbah bih is named explicitly. Makniyyah: only implied through a trait or attribute of the unstated Mushabbah bih."
+        }
+    ],
+    quizQuestions:[
+        {
+            arQ:"مَا الفَرْقُ بَيْنَ المَجَازِ اللُّغَوِيِّ والمَجَازِ العَقْلِيّ؟",
+            enSub:"What distinguishes Majāz Lughawī from Majāz ʿAqlī?",
+            choices:[
+                {ar:"اللُّغَوِيّ: اللَّفْظُ مَجَازِيّ | العَقْلِيّ: الإِسْنَادُ مَجَازِيّ",en:"Lughawī = the word is figurative | ʿAqlī = the attribution is figurative"},
+                {ar:"اللُّغَوِيُّ لِلنَّثْرِ | العَقْلِيُّ لِلشِّعْر",en:"Lughawī for prose | ʿAqlī for poetry only"},
+                {ar:"كِلَاهُمَا نَفْسُ الشَّيْء",en:"They are the same concept"},
+                {ar:"العَقْلِيُّ لَا يُوجَدُ فِي القُرْآن",en:"ʿAqlī does not appear in the Qurʾān"}
+            ],
+            correctIdx:0,
+            explanation:"مَجَاز لُغَوِيّ: the word itself is used figuratively ('lion' to mean a brave man). مَجَاز عَقْلِيّ: the word is literal but the attribution is figurative — 'The king built the city' when the workers actually did. Different layers of figurative use."
+        },
+        {
+            arQ:"فِي «رَأَيْتُ أَسَدًا يُحَاضِر»، مَا نَوْعُ الاسْتِعَارَة؟",
+            enSub:"What type of metaphor is used?",
+            choices:[
+                {ar:"اسْتِعَارَةٌ تَصْرِيحِيَّة",en:"Taṣrīḥiyyah — Mushabbah bih named; Mushabbah omitted"},
+                {ar:"اسْتِعَارَةٌ مَكْنِيَّة",en:"Makniyyah — Mushabbah named; Mushabbah bih only implied"},
+                {ar:"تَشْبِيهٌ بَلِيغ",en:"Balīgh simile (no tool, no wajh)"},
+                {ar:"مَجَازٌ مُرْسَل",en:"Majāz Mursal (non-resemblance relationship)"}
+            ],
+            correctIdx:0,
+            explanation:"اسْتِعَارَة تَصْرِيحِيَّة: the المُشَبَّه بِه (the reference, e.g. 'lion') is explicitly stated while the المُشَبَّه (the person being described) is dropped. The comparison is there but the subject is implied from context."
+        }
+    ]
+},
+
+// ─────────────────────────────────────────────
+// BAYĀNʾ — م٨: KINĀYAH
+// ─────────────────────────────────────────────
+{
+    id:8, tag:"٨", ilm:"bayan",
+    levelName:"عِلْمُ البَيَانِ: الكِنَايَة",
+    levelDesc:"Metonymy — definition, types, and key distinction from Majāz.",
+    sandboxCards:[
+        {
+            title:"الكِنَايَةُ — تَعْرِيفٌ وأَنْوَاع", subtitle:"Metonymy — Definition & Types", category:"الكِنَايَة",
+            concepts:["الكِنَايَة — an expression used where the LITERAL meaning is still possible, but the IMPLIED meaning (لَازِم) is intended","1. كِنَايَة عَن صِفَة — hinting at an attribute through one of its necessary implications: «طَوِيلُ النِّجَاد» = tall","2. كِنَايَة عَن مَوْصُوف — hinting at a person/entity through their defining attribute","3. كِنَايَة عَن نِسْبَة — hinting at a relationship or attribution","التَّعْرِيض — indirect insinuation: implying something without stating it (a subtype of كِنَايَة)"],
+            arabicExample:"عَنْ صِفَة: «كَثِيرُ الرَّمَاد» = كَرِيم | «طَوِيلُ النِّجَاد» = طَوِيلُ القَامَة.",
+            englishDetail:"Kināyah uses an expression whose literal meaning is possible but the figurative meaning is intended. Both readings are linguistically valid."
+        },
+        {
+            title:"الكِنَايَةُ vs المَجَاز — الفَرْق", subtitle:"Key Distinction: Kināyah vs Majāz", category:"الكِنَايَة",
+            concepts:["In مَجَاز: the literal meaning is BLOCKED by القَرِينَة — it cannot be intended","In كِنَايَة: the literal meaning is ALLOWED — both literal and figurative are linguistically possible","Quick test: can the literal reading hold? Yes → كِنَايَة | No → مَجَاز","This is why كِنَايَة is often considered more eloquent — it carries two layers of meaning simultaneously"],
+            arabicExample:"مَجَاز: «رَأَيْتُ أَسَدًا» (لَا يُمْكِنُ إِرَادَةُ الحَقِيقَة) | كِنَايَة: «كَثِيرُ الرَّمَاد» (يَجُوزُ إِرَادَتُهَا).",
+            englishDetail:"The key test: can the literal meaning be preserved? Yes → Kināyah. No (blocked by context) → Majāz."
+        }
+    ],
+    quizQuestions:[
+        {
+            arQ:"مَا الفَرْقُ الجَوْهَرِيُّ بَيْنَ الكِنَايَةِ والمَجَاز؟",
+            enSub:"Essential difference between Kināyah and Majāz?",
+            choices:[
+                {ar:"الكِنَايَةُ تُجِيزُ الحَقِيقَة، والمَجَازُ يَمْنَعُهَا",en:"Kināyah allows the literal meaning | Majāz blocks it via القَرِينَة"},
+                {ar:"المَجَازُ أَقْوَى مِنَ الكِنَايَةِ دَائِمًا",en:"Majāz is always stronger than Kināyah"},
+                {ar:"الكِنَايَةُ فِي الشِّعْرِ فَقَط",en:"Kināyah only occurs in poetry"},
+                {ar:"لَا فَرْقَ بَيْنَهُمَا",en:"No meaningful difference"}
+            ],
+            correctIdx:0,
+            explanation:"The key test: can the literal meaning still be valid? If yes → كِنَايَة (e.g. 'much ash' could literally mean a lot of ash). If no, because the قَرِينَة (context clue) blocks the literal reading entirely → مَجَاز."
+        }
+    ]
+},
+
+// ─────────────────────────────────────────────
+// BADĪʿ — م٩
+// ─────────────────────────────────────────────
+{
+    id:9, tag:"٩", ilm:"badi",
+    levelName:"عِلْمُ البَدِيعِ — المُحَسِّنَات",
+    levelDesc:"Beautification techniques: Ṭibāq, Muqābalah, Jinās, and core Badīʿ concepts.",
+    sandboxCards:[
+        {
+            title:"عِلْمُ البَدِيعِ — مَوْضُوعُه", subtitle:"ʿIlm al-Badīʿ — What It Studies", category:"مَدْخَلُ البَدِيع",
+            concepts:["Studies techniques that add beauty and elegance to speech","Two categories: مُحَسِّنَات لَفْظِيَّة (phonetic/verbal) and مُحَسِّنَات مَعْنَوِيَّة (semantic)","مُحَسِّنَات لَفْظِيَّة include: الجِنَاس (paronomasia), السَّجْع (rhymed prose), الاقْتِبَاس (scriptural quotation)","مُحَسِّنَات مَعْنَوِيَّة include: الطِّبَاق (antithesis), المُقَابَلَة, حُسْن التَّعْلِيل, المُبَالَغَة","البَدِيع is applied AFTER meaning and imagery are already correct — it is the finishing aesthetic layer"],
+            arabicExample:"طِبَاق: ﴿يُحْيِي وَيُمِيت﴾ | جِنَاس: «سَاعَةٌ» (القِيَامَة) + «سَاعَة» (الوَقْت) | سَجْع: «المَعَالِي صَعْبَةُ المُرْتَقَى».",
+            englishDetail:"Badīʿ polishes expression after meaning and imagery are already correct. It is the finishing aesthetic layer of Arabic rhetoric."
+        },
+        {
+            title:"الطِّبَاقُ والمُقَابَلَة", subtitle:"Antithesis & Multi-Pair Antithesis", category:"المُحَسِّنَاتُ المَعْنَوِيَّة",
+            concepts:["الطِّبَاق — combining a thing and its opposite in one sentence for contrast","طِبَاق الإِيجَاب — both sides affirmed: ﴿يُحْيِي وَيُمِيت﴾","طِبَاق السَّلْب — one side is negated: ﴿لَا تَخَافُ دَرَكًا وَلَا تَخْشَى﴾","المُقَابَلَة — three or more pairs of opposites in parallel structure (an expanded form of طِبَاق): ﴿فَلْيَضْحَكُوا قَلِيلًا وَلْيَبْكُوا كَثِيرًا﴾"],
+            arabicExample:"طِبَاق: ﴿يُحْيِي وَيُمِيت﴾ | مُقَابَلَة: ﴿فَلْيَضْحَكُوا قَلِيلًا وَلْيَبْكُوا كَثِيرًا﴾.",
+            englishDetail:"Ṭibāq pairs one set of opposites; Muqābalah pairs three or more sets simultaneously — a richer form of antithesis."
+        },
+        {
+            title:"الجِنَاس", subtitle:"Paronomasia — Similar Sound, Different Meaning", category:"المُحَسِّنَاتُ اللَّفْظِيَّة",
+            concepts:["الجِنَاس التَّامّ — two words identical in letters, voweling, and count but with completely different meanings","الجِنَاس النَّاقِص — slight difference in letters, voweling, or count between the two words","Creates phonetic pleasure alongside a striking semantic contrast","Classic example: «السَّاعَة» (Day of Judgment) vs «سَاعَة» (an hour of time)"],
+            arabicExample:"جِنَاسٌ تَامّ: ﴿وَيَوْمَ تَقُومُ السَّاعَةُ... مَا لَبِثُوا غَيْرَ سَاعَة﴾ | جِنَاسٌ نَاقِص: «الجَنَى» و«الجَنَّى».",
+            englishDetail:"Jinās creates phonetic elegance through words that sound alike but carry strikingly different meanings."
+        }
+    ],
+    quizQuestions:[
+        {
+            arQ:"مَا الفَرْقُ بَيْنَ الطِّبَاقِ والمُقَابَلَة؟",
+            enSub:"Distinguish Ṭibāq from Muqābalah.",
+            choices:[
+                {ar:"الطِّبَاقُ زَوْجٌ وَاحِدٌ مِنَ الأَضْدَاد، والمُقَابَلَةُ أَزْوَاجٌ مُتَعَدِّدَة",en:"Ṭibāq = one pair of opposites | Muqābalah = multiple pairs"},
+                {ar:"الطِّبَاقُ فِي الشِّعْرِ فَقَط",en:"Ṭibāq only in poetry"},
+                {ar:"المُقَابَلَةُ فِي المَعَانِي والطِّبَاقُ فِي البَدِيع",en:"Muqābalah in Maʿānī | Ṭibāq in Badīʿ"},
+                {ar:"هُمَا مُتَرَادِفَان",en:"They are synonyms"}
+            ],
+            correctIdx:0,
+            explanation:"طِبَاق pairs one set of opposites in a sentence for contrast. مُقَابَلَة is an extended version — three or more pairs of opposing ideas arranged in parallel, creating a richer, layered antithetical effect."
+        },
+        {
+            arQ:"أَيُّ العِلْمَيْنِ يَدْرُسُ الصُّورَةَ التَّزْيِينِيَّةَ لِلكَلَامِ بَعْدَ صِحَّتِه؟",
+            enSub:"Which science studies the beautification layer of speech?",
+            choices:[
+                {ar:"عِلْمُ المَعَانِي",en:"ʿIlm al-Maʿānī — context matching"},
+                {ar:"عِلْمُ البَيَان",en:"ʿIlm al-Bayān — imagery and clarity"},
+                {ar:"عِلْمُ البَدِيع",en:"ʿIlm al-Badīʿ — aesthetic embellishment"},
+                {ar:"عِلْمُ الصَّرْف",en:"ʿIlm aṣ-Ṣarf — word morphology"}
+            ],
+            correctIdx:2,
+            explanation:"ʿIlm al-Badīʿ studies two categories of beautification: مُحَسِّنَات لَفْظِيَّة (phonetic/verbal beauty like الجِنَاس) and مُحَسِّنَات مَعْنَوِيَّة (semantic beauty like الطِّبَاق). It is the finishing aesthetic layer applied after meaning is already sound."
+        }
+    ]
+},
+
+// ─────────────────────────────────────────────
+// MAʿĀNĪ — م١٠: DHIKR (from Muzjatul Bidaah, Al-Bāb ath-Thānī)
+// ─────────────────────────────────────────────
+{
+    id:10, tag:"١٠", ilm:"maany",
+    levelName:"الذِّكْرُ وَدَوَاعِيه",
+    levelDesc:"Why a speaker mentions an element explicitly even when it could be omitted (Muzjatul Bidāʿah, Bāb al-Dhikr wal-Ḥadhf).",
+    sandboxCards:[
+        {
+            title:"دَوَاعِي الذِّكْر", subtitle:"Reasons for Explicit Mention", category:"الذِّكْر",
+            concepts:[
+                "زِيَادَةُ التَّقْرِيرِ وَالإِيضَاح — e.g. «أُولَئِكَ عَلَى هُدًى مِنْ رَبِّهِمْ وَأُولَئِكَ هُمُ المُفْلِحُون» (2:5)",
+                "قِلَّةُ الثِّقَةِ بِالقَرِينَةِ لِضَعْفِهَا أَوْ ضَعْفِ فَهْمِ السَّامِع — e.g. «زَيْدٌ نِعْمَ الصَّدِيق»",
+                "التَّعْرِيضُ بِغَبَاوَةِ السَّامِع — e.g. «بَلْ فَعَلَهُ كَبِيرُهُمْ هَذَا فَاسْأَلُوهُمْ إِنْ كَانُوا يَنْطِقُون» (21:63)",
+                "التَّسْجِيلُ عَلَى السَّامِع — إِثْبَاتُ الأَمْرِ عَلَيْهِ حَتَّى لَا يَتَأَتَّى لَهُ الإِنْكَار",
+                "التَّعَجُّبُ إِذَا كَانَ الحُكْمُ غَرِيبًا — e.g. «عَلِيٌّ يُقَاوِمُ الأَسَد»",
+                "التَّعْظِيمُ وَالإِهَانَة — إِذَا كَانَ اللَّفْظُ نَفْسُهُ يُفِيدُ ذَلِك"
+            ],
+            arabicExample:"عَلِيٌّ يُقَاوِمُ الأَسَد",
+            englishDetail:"The speaker repeats or names an element when there is a purpose beyond the bare meaning: clarity, weak context, rebuking a dull listener, establishing a claim, expressing wonder, or showing honour or contempt."
+        }
+    ],
+    quizQuestions:[
+        {
+            arQ:"فِي قَوْلِهِ تَعَالَى «بَلْ فَعَلَهُ كَبِيرُهُمْ هَذَا فَاسْأَلُوهُمْ»، مَا الدَّاعِي إِلَى ذِكْرِ الفِعْلِ مَعَ وُجُودِ القَرِينَة؟",
+            enSub:"Why is the action restated even though the context already implies it?",
+            choices:[
+                {ar:"التَّعْرِيضُ بِغَبَاوَةِ السَّامِع",en:"Rebuking the listeners' dullness (التَّعْرِيض بِالغَبَاوَة)"},
+                {ar:"قِلَّةُ الثِّقَةِ بِالقَرِينَة",en:"Mistrust of the context alone"},
+                {ar:"التَّعَجُّب",en:"Expressing wonder at an odd event"},
+                {ar:"التَّعْظِيم",en:"Honouring the subject"}
+            ],
+            correctIdx:0,
+            explanation:"Ibrāhīm's words are a pointed rebuke: the idols obviously cannot speak, so the mention of the act is aimed at exposing the people's dullness (التَّعْرِيضُ بِغَبَاوَتِهِم), as the book explains."
+        },
+        {
+            arQ:"مَا الدَّاعِي إِلَى ذِكْرِ المُسْنَدِ إِلَيْهِ فِي قَوْلِكَ «عَلِيٌّ يُقَاوِمُ الأَسَد»؟",
+            enSub:"Why is the subject 'Alī named explicitly here?",
+            choices:[
+                {ar:"التَّعَجُّبُ إِذَا كَانَ الحُكْمُ غَرِيبًا",en:"Wonder, because the claim is unusual"},
+                {ar:"التَّسْجِيلُ عَلَى السَّامِع",en:"Recording the claim against the listener"},
+                {ar:"قِلَّةُ الثِّقَةِ بِالقَرِينَة",en:"Weak trust in context"},
+                {ar:"زِيَادَةُ التَّقْرِيرِ",en:"Adding emphasis"}
+            ],
+            correctIdx:0,
+            explanation:"The book gives this exact example for التَّعَجُّب: when the judgement is strange, the speaker mentions it to show surprise."
+        }
+    ]
+},
+
+// ─────────────────────────────────────────────
+// MAʿĀNĪ — م١١: KHILĀF MUQTAḌĀ AL-ẒĀHIR (Khātima of Muzjatul Bidaah)
+// ─────────────────────────────────────────────
+{
+    id:11, tag:"١١", ilm:"maany",
+    levelName:"خِلَافُ مُقْتَضَى الظَّاهِر",
+    levelDesc:"Speech deliberately delivered against the expected form: treating a knower as ignorant, or a non-denier as a denier (Khātimat al-Kitāb).",
+    sandboxCards:[
+        {
+            title:"إِخْرَاجُ الكَلَامِ عَلَى خِلَافِ مُقْتَضَى الظَّاهِر", subtitle:"Speech Against the Expected Form", category:"الخَاتِمَة",
+            concepts:[
+                "تَنْزِيلُ العَالِمِ بِفَائِدَةِ الخَبَرِ مَنْزِلَةَ الجَاهِلِ بِهَا — لِعَدَمِ جَرْيِهِ عَلَى مُوجَبِ عِلْمِه: يُقَالُ لِمَنْ يُؤْذِي أَبَاهُ: «هَذَا أَبُوك»",
+                "تَنْزِيلُ غَيْرِ المُنْكِرِ مَنْزِلَةَ المُنْكِر — إِذَا لَاحَ عَلَيْهِ شَيْءٌ مِنْ عَلَامَاتِ الإِنْكَار، فَيُؤَكَّدُ لَهُ الخَبَر"
+            ],
+            arabicExample:"لِمَنْ يُؤْذِي أَبَاهُ: «هَذَا أَبُوك»",
+            englishDetail:"Speech is shaped to the listener's real state rather than their literal knowledge, so emphasis may be added to someone who is not denying, or a known fact is stated as if they did not know it."
+        }
+    ],
+    quizQuestions:[
+        {
+            arQ:"لِمَنْ يُؤْذِي أَبَاهُ يُقَالُ: «هَذَا أَبُوكَ». مَا وَجْهُ العُدُولِ عَنْ مُقْتَضَى الظَّاهِر؟",
+            enSub:"Why state a known fact to someone who already knows it?",
+            choices:[
+                {ar:"تَنْزِيلُ العَالِمِ مَنْزِلَةَ الجَاهِلِ لِعَدَمِ جَرْيِهِ عَلَى عِلْمِه",en:"Treating the knower as ignorant, since he does not act on what he knows"},
+                {ar:"تَنْزِيلُ غَيْرِ المُنْكِرِ مَنْزِلَةَ المُنْكِر",en:"Treating a non-denier as a denier"},
+                {ar:"الإِطْنَابُ لِلتَّقْرِير",en:"Elaboration for confirmation"},
+                {ar:"القَصْرُ بِإِنَّمَا",en:"Restriction with innamā"}
+            ],
+            correctIdx:0,
+            explanation:"The book's example: the son who harms his father already knows who his father is, but since he does not act on that knowledge, he is addressed as if he were ignorant."
+        }
+    ]
+},
+
+// ─────────────────────────────────────────────
+// BAYĀN — م١٢: MAJĀZ MURSAL & ʿAQLĪ (from Muzjatul Bidaah, ʿIlm al-Bayān)
+// ─────────────────────────────────────────────
+{
+    id:12, tag:"١٢", ilm:"bayan",
+    levelName:"المَجَازُ المُرْسَلُ وَالمَجَازُ العَقْلِيّ",
+    levelDesc:"Majāz whose link is not resemblance: causal, effect-based, and rational-attribution figures (Muzjatul Bidaah, ʿIlm al-Bayān).",
+    sandboxCards:[
+        {
+            title:"المَجَازُ المُرْسَل — عَلَاقَاتُه", subtitle:"Figurative Language Without Resemblance", category:"المَجَاز المُرْسَل",
+            concepts:[
+                "السَّبَبِيَّة: «عَظُمَتْ يَدُ فُلَانٍ» أَيْ نِعْمَتُهُ الَّتِي سَبَبُهَا اليَد",
+                "المُسَبَّبِيَّة: «أَمْطَرَتِ السَّمَاءُ نَبَاتًا» أَيْ مَطَرًا يَتَسَبَّبُ عَنْهُ النَّبَات",
+                "اللِّزُوم/الآلة: ذِكْرُ «اللِّسَانِ» وَيُرَادُ الكَلَام — «وَجَعَلْنَا لَهُمْ لِسَانَ صِدْقٍ عَلِيًّا» (19:50)"
+            ],
+            arabicExample:"عَظُمَتْ يَدُ فُلَانٍ",
+            englishDetail:"The link between the literal and intended meaning is a relationship (cause, effect, or instrument), not a resemblance."
+        },
+        {
+            title:"المَجَازُ العَقْلِيّ", subtitle:"Rational Figure: Attribution Shifted", category:"المَجَاز العَقْلِيّ",
+            concepts:[
+                "إِسْنَادُ الفِعْلِ أَوْ مَا فِي مَعْنَاهُ إِلَى غَيْرِ مَا هُوَ لَهُ عِنْدَ المُتَكَلِّمِ فِي الظَّاهِرِ لِعَلَاقَة — «أَشَابَ الصَّغِيرَ وَأَفْنَى الكَبِيرَ» فَالمُشِيبُ وَالمُفْنِي فِي الحَقِيقَةِ هُوَ اللهُ تَعَالَى",
+                "إِسْنَادُ مَا بُنِيَ لِلْفَاعِلِ إِلَى المَفْعُول — «عِيشَةٍ رَّاضِيَة» (69:21)"
+            ],
+            arabicExample:"أَشَابَ الصَّغِيرَ وَأَفْنَى الكَبِيرَ",
+            englishDetail:"The verb is grammatically attached to something other than its true agent, because of a relationship between them. Here the true agent is Allah."
+        }
+    ],
+    quizQuestions:[
+        {
+            arQ:"فِي قَوْلِهِ تَعَالَى «وَجَعَلْنَا لَهُمْ لِسَانَ صِدْقٍ»، مَا نَوْعُ العَلَاقَةِ فِي ذِكْرِ «اللِّسَان»؟",
+            enSub:"What relationship links 'tongue' to 'speech' here?",
+            choices:[
+                {ar:"الآلَة — ذِكْرُ الأَدَاةِ وَيُرَادُ مَا تُؤَدِّيه",en:"Instrument: naming the tool for what it produces"},
+                {ar:"التَّشْبِيه بِالأَسَد",en:"Simile with a lion"},
+                {ar:"الكِنَايَةُ عَنِ البُخْل",en:"Kināyah for stinginess"},
+                {ar:"الطِّبَاق",en:"Antithesis"}
+            ],
+            correctIdx:0,
+            explanation:"This is a مَجَاز مُرْسَل. The tongue is the instrument of speech, so the tool is named for the act — a relationship, not resemblance."
+        },
+        {
+            arQ:"فِي «أَشَابَ الصَّغِيرَ وَأَفْنَى الكَبِيرَ»، لِمَنْ يُسْنَدُ الإِشَابَةُ وَالإِفْنَاءُ حَقِيقَةً؟",
+            enSub:"Who is the true agent of the verbs in this line?",
+            choices:[
+                {ar:"اللهُ تَعَالَى، وَالإِسْنَادُ لِلدَّهْرِ أَوِ الغَدَاةِ مَجَاز",en:"Allah; attributing it to time/dawn is a rational metaphor"},
+                {ar:"الدَّهْرُ حَقِيقَةً",en:"Time itself, literally"},
+                {ar:"الكَبِيرُ نَفْسُهُ",en:"The elder himself"},
+                {ar:"لَا فَاعِلَ لَهُ",en:"There is no agent"}
+            ],
+            correctIdx:0,
+            explanation:"The book explains that attributing الإِشَابَة and الإِفْنَاء to the passing of the dawn and evening is a مَجَاز عَقْلِيّ, because the true doer is Allah."
+        }
+    ]
+},
+
+// ─────────────────────────────────────────────
+// BAYĀN — م١٣: KINĀYAH (classification from Muzjatul Bidaah)
+// ─────────────────────────────────────────────
+{
+    id:13, tag:"١٣", ilm:"bayan",
+    levelName:"الكِنَايَةُ: أَقْسَامُهَا وَالتَّلْوِيحُ وَالتَّعْرِيض",
+    levelDesc:"Kināyah classified by its target, by the number of intermediate steps, and by context (ʿIlm al-Bayān, Muzjatul Bidaah).",
+    sandboxCards:[
+        {
+            title:"الكِنَايَةُ — تَقْسِيمُهَا", subtitle:"Kināyah by Target and Steps", category:"الكِنَايَة",
+            concepts:[
+                "بِاعْتِبَارِ المَكْنِيِّ عَنْهُ: كِنَايَةٌ عَنْ صِفَة، أَوْ عَنْ مَوْصُوف، أَوْ عَنْ نِسْبَة",
+                "التَّلْوِيح: إِذَا كَثُرَتِ الوَسَائِطُ فِيهَا — «هُوَ كَثِيرُ الرَّمَادِ» أَيْ كَرِيم، فَكَثْرَةُ الرَّمَادِ تَسْتَلْزِمُ كَثْرَةَ الإِحْرَاق، ثُمَّ الطَّبْخ، ثُمَّ الضِّيفَان، ثُمَّ الكَرَم",
+                "التَّعْرِيض: نَوْعٌ يُعْتَمَدُ فِي فَهْمِهِ عَلَى السِّيَاق، وَهُوَ إِمَالَةُ الكَلَامِ إِلَى غَيْرِ المُرَاد",
+                "الفَرْقُ بَيْنَ الكِنَايَةِ وَالمَجَاز: جَوَازُ إِرَادَةِ المَعْنَى الحَقِيقِيِّ فِي الكِنَايَة"
+            ],
+            arabicExample:"هُوَ كَثِيرُ الرَّمَادِ",
+            englishDetail:"A kināyah may be direct or layered through intermediate steps (talwīḥ). The literal meaning can still be intended in a kināyah, which is what separates it from majāz."
+        }
+    ],
+    quizQuestions:[
+        {
+            arQ:"مَا الَّذِي يُمَيِّزُ الكِنَايَةَ عَنِ المَجَاز، بِحَسَبِ مَا ذَكَرَهُ صَاحِبُ مُزْجَاةِ البِضَاعَة؟",
+            enSub:"What separates kināyah from majāz?",
+            choices:[
+                {ar:"جَوَازُ إِرَادَةِ المَعْنَى الحَقِيقِيِّ مَعَ الكِنَايَة",en:"A kināyah allows the literal meaning to be intended as well"},
+                {ar:"الكِنَايَةُ لَا تَكُونُ إِلَّا فِي الشِّعْر",en:"Kināyah occurs only in poetry"},
+                {ar:"المَجَازُ لَا عَلَاقَةَ فِيهِ",en:"Majāz has no relationship"},
+                {ar:"لَا فَرْقَ بَيْنَهُمَا",en:"No difference"}
+            ],
+            correctIdx:0,
+            explanation:"The book states the difference: in kināyah the literal meaning may be intended alongside the implied one, whereas in majāz it may not."
+        },
+        {
+            arQ:"فِي قَوْلِكَ «هُوَ كَثِيرُ الرَّمَادِ» تَلْوِيحٌ، أَيْ كَثْرَةُ الوَسَائِطِ. مَا الوَسِيطَةُ الأُولَى؟",
+            enSub:"Which intermediate step comes first in the chain?",
+            choices:[
+                {ar:"كَثْرَةُ الإِحْرَاق",en:"Heavy burning (which produces ash)"},
+                {ar:"كَثْرَةُ الضِّيفَان",en:"Many guests"},
+                {ar:"الكَرَم",en:"Generosity"},
+                {ar:"كَثْرَةُ الطَّبْخ",en:"Lots of cooking"}
+            ],
+            correctIdx:0,
+            explanation:"The chain runs: ash ← heavy burning ← cooking and baking ← many guests ← generosity. The first link from the ash is the burning."
+        }
+    ]
+},
+
+// ─────────────────────────────────────────────
+// QURʾĀN — م١٥: QURANIC EXAMPLES (principle labelled per verse)
+// ─────────────────────────────────────────────
+{
+    id:15, tag:"١٥", ilm:"quran",
+    levelName:"الشَّوَاهِدُ القُرْآنِيَّة",
+    levelDesc:"Quranic verses labelled by the balāghah principle each one demonstrates. Check against a teacher before relying on them.",
+    sandboxCards:[
+        { title:"سُورَةُ الفَاتِحَة (١:٥)", subtitle:"Qaṣr by fronting the object", category:"القَصْر", concepts:["تَقْدِيمُ المَفْعُولِ «إِيَّاكَ» يُفِيدُ القَصْر: لَا نَعْبُدُ غَيْرَكَ وَلَا نَسْتَعِينُ بِغَيْرِك"], arabicExample:"إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِين" },
+        { title:"سُورَةُ فَاطِر (٣٥:٢٨)", subtitle:"Qaṣr by innamā", category:"القَصْر", concepts:["أَدَاةُ القَصْرِ «إِنَّمَا» تَحْصُرُ الخَشْيَةَ فِي العُلَمَاء"], arabicExample:"إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ" },
+        { title:"سُورَةُ الكَهْف (١٨:١١٠)", subtitle:"Qaṣr of attribute by innamā", category:"القَصْر", concepts:["«إِنَّمَا أَنَا بَشَرٌ» يَحْصُرُ صِفَةَ الرُّسُولِ فِي البَشَرِيَّة مَعَ بَيَانِ الوَحْي"], arabicExample:"قُلْ إِنَّمَا أَنَا بَشَرٌ مِّثْلُكُمْ" },
+        { title:"سُورَةُ البَقَرَة (٢:١٧٩)", subtitle:"Ījāz: much meaning in few words", category:"الإِيجَاز", concepts:["عِبَارَةٌ قَصِيرَةٌ تَتَضَمَّنُ مَعْنًى كَثِيرًا مِنَ الحَيَاةِ وَالأَمْن بِالقِصَاص"], arabicExample:"وَلَكُمْ فِي القِصَاصِ حَيَاةٌ" },
+        { title:"سُورَةُ الإِسْرَاء (١٧:٢٩)", subtitle:"Kināyah ʿan al-bukhl (stinginess)", category:"الكِنَايَة", concepts:["الغُلُّ إِلَى العُنُق كِنَايَةٌ عَنِ البُخْل، وَالمَعْنَى الحَقِيقِيُّ غَيْرُ مُرَاد"], arabicExample:"وَلَا تَجْعَلْ يَدَكَ مَغْلُولَةً إِلَى عُنُقِك" },
+        { title:"سُورَةُ الإِسْرَاء (١٧:٢٤)", subtitle:"Isti'āra: humility as lowered wings", category:"الاسْتِعَارَة", concepts:["شُبِّهَ الذُّلُّ بِطَائِرٍ يَخْفِضُ جَنَاحَهُ، فَاسْتُعِيرَ لَهُ لَفْظُ الجَنَاح"], arabicExample:"وَاخْفِضْ لَهُمَا جَنَاحَ الذُّلِّ مِنَ الرَّحْمَة" },
+        { title:"سُورَةُ البَقَرَة (٢:١٦)", subtitle:"Majāz ʿaqlī: profit attributed to trade", category:"المَجَاز العَقْلِيّ", concepts:["أُسْنِدَ الرِّبْحُ إِلَى التِّجَارَةِ وَالفَاعِلُ الحَقِيقِيُّ هُمُ التُّجَّار"], arabicExample:"فَمَا رَبِحَتْ تِّجَارَتُهُم" },
+        { title:"سُورَةُ يُوسُف (١٢:٨٢)", subtitle:"Majāz mursal: ḥadhf al-muḍāf (the people of the town)", category:"المَجَاز المُرْسَل", concepts:["حُذِفَ المُضَافُ «أَهْلَ» وَأُقِيمَ المُضَافُ إِلَيْهِ «القَرْيَة» مَقَامَهُ، وَعَلَاقَتُهُ المُجَاوَرَة أَوِ المَحَلِّيَّة"], arabicExample:"وَاسْأَلِ القَرْيَةَ" },
+        { title:"سُورَةُ النُّور (٢٤:٣٥)", subtitle:"Tashbīh tamthīlī (comparison of a whole scene)", category:"التَّشْبِيه", concepts:["تَشْبِيهُ هَيْئَةِ نُورِ اللهِ بِهَيْئَةِ المِشْكَاةِ وَالمِصْبَاح"], arabicExample:"مَثَلُ نُورِهِ كَمِشْكَاةٍ فِيهَا مِصْبَاحٌ" },
+        { title:"سُورَةُ البَقَرَة (٢:٢٣)", subtitle:"Amr for taʿjīz (a challenge)", category:"عِلْمُ المَعَانِي — الأَمْر", concepts:["صِيغَةُ الأَمْرِ «فَأْتُوا» خَرَجَتْ إِلَى التَّعْجِيزِ وَالتَّحَدِّي"], arabicExample:"فَأْتُوا بِسُورَةٍ مِّن مِّثْلِه" },
+        { title:"سُورَةُ القَصَص (٢٨:٧٩)", subtitle:"Tamannī (wish for what is out of reach)", category:"التَّمَنِّي", concepts:["«يَا لَيْتَ» أَدَاةُ التَّمَنِّي لِطَلَبِ مَا لَا يُرْجَى حُصُولُه"], arabicExample:"يَا لَيْتَ لَنَا مِثْلَ مَا أُوتِيَ قَارُونُ" },
+        { title:"سُورَةُ البَقَرَة (٢:١٥)", subtitle:"Faṣl for kamāl al-ittiṣāl", category:"الفَصْل", concepts:["الجُمْلَةُ الثَّانِيَةُ جَوَابٌ لِسُؤَالٍ مُقَدَّرٍ فَفُصِلَتْ عَنِ الأُولَى لِكَمَالِ الِاتِّصَال"], arabicExample:"اللَّهُ يَسْتَهْزِئُ بِهِم" },
+        { title:"سُورَةُ الِانْفِطَار (٨٢:١٧–١٨)", subtitle:"Iṭnāb: repetition to magnify", category:"الإِطْنَاب", concepts:["تَكْرَارُ السُّؤَالِ «وَمَا أَدْرَاكَ» لِتَعْظِيمِ شَأْنِ يَوْمِ الدِّين"], arabicExample:"وَمَا أَدْرَاكَ مَا يَوْمُ الدِّين * ثُمَّ مَا أَدْرَاكَ مَا يَوْمُ الدِّين" },
+        { title:"سُورَةُ التَّوْبَة (٩:٨٢)", subtitle:"Ṭibāq (antithesis: laugh/weep)", category:"المُحَسِّنَاتُ — الطِّبَاق", concepts:["الضَّحِكُ وَالبُكَاءُ، وَ«قَلِيلًا» وَ«كَثِيرًا»، طِبَاقٌ بِالتَّضَاد"], arabicExample:"فَلْيَضْحَكُوا قَلِيلًا وَلْيَبْكُوا كَثِيرًا" },
+        { title:"سُورَةُ الكَهْف (١٨:١٨)", subtitle:"Ṭibāq (waking / sleeping)", category:"المُحَسِّنَاتُ — الطِّبَاق", concepts:["«أَيْقَاظًا» وَ«رُقُود» طِبَاقٌ بَيْنَ اليَقَظَةِ وَالنَّوْم"], arabicExample:"وَتَحْسَبُهُمْ أَيْقَاظًا وَهُمْ رُقُود" },
+        { title:"سُورَةُ النِّسَاء (٤:٤٣)", subtitle:"Taqyīd by ḥāl (restriction by state)", category:"الإِطْلَاقُ وَالتَّقْيِيد", concepts:["قَيْدُ الحَالِ «وَأَنْتُمْ سُكَارَى» قَيَّدَ النَّهْيَ بِحَالِ السُّكْر"], arabicExample:"وَلَا تَقْرَبُوا الصَّلَاةَ وَأَنْتُمْ سُكَارَى" }
+    ],
+    quizQuestions:[
+        {
+            arQ:"فِي قَوْلِهِ تَعَالَى «إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِين»، مَا الأُسْلُوبُ البَلَاغِيُّ المُسْتَعْمَل؟",
+            enSub:"Which principle does 'Iyyāka na‘budu' demonstrate?",
+            choices:[
+                {ar:"القَصْرُ بِتَقْدِيمِ المَفْعُول",en:"Qaṣr by fronting the object"},
+                {ar:"الكِنَايَةُ عَنِ البُخْل",en:"Kināyah for stinginess"},
+                {ar:"المَجَازُ العَقْلِيّ",en:"Rational metaphor"},
+                {ar:"الطِّبَاق",en:"Antithesis"}
+            ],
+            correctIdx:0,
+            explanation:"Fronting «إِيَّاكَ» before the verb restricts worship and seeking help to Allah alone (qaṣr by taqdīm al-mafʿūl)."
+        },
+        {
+            arQ:"فِي قَوْلِهِ تَعَالَى «فَمَا رَبِحَتْ تِّجَارَتُهُم»، مَا الأُسْلُوبُ البَلَاغِيُّ؟",
+            enSub:"What figure is used when profit is credited to the trade?",
+            choices:[
+                {ar:"المَجَازُ العَقْلِيّ — إِسْنَادُ الرِّبْحِ إِلَى التِّجَارَةِ",en:"Majāz ʿaqlī — profit attributed to the trade"},
+                {ar:"المَجَازُ المُرْسَلُ — ذِكْرُ الجُزْءِ",en:"Majāz mursal — naming a part"},
+                {ar:"الاسْتِعَارَةُ التَّصْرِيحِيَّة",en:"Explicit metaphor"},
+                {ar:"التَّشْبِيهُ البَلِيغ",en:"Eloquent simile"}
+            ],
+            correctIdx:0,
+            explanation:"Profit is an action of people, but it is attributed to the trade. The relationship is a rational attribution, which makes it a majāz ʿaqlī."
+        },
+        {
+            arQ:"فِي قَوْلِهِ تَعَالَى «وَاخْفِضْ لَهُمَا جَنَاحَ الذُّلِّ»، مَا وَجْهُ البَلَاغَة؟",
+            enSub:"What is the figure in 'lowering the wings of humility'?",
+            choices:[
+                {ar:"الاسْتِعَارَةُ — اسْتِعَارَةُ الجَنَاحِ لِلتَّوَاضُع",en:"Metaphor — the wing stands in for humility"},
+                {ar:"القَصْرُ بِإِنَّمَا",en:"Qaṣr with innamā"},
+                {ar:"الإِطْنَابُ بِالتَّكْرَار",en:"Elaboration by repetition"},
+                {ar:"الفَصْلُ لِكَمَالِ الِاتِّصَال",en:"Faṣl for complete connection"}
+            ],
+            correctIdx:0,
+            explanation:"Humility is likened to a bird lowering its wing, and the word «جَنَاح» is borrowed for it (isti‘āra)."
+        },
+        {
+            arQ:"مَا الأُسْلُوبُ فِي قَوْلِهِ تَعَالَى «فَلْيَضْحَكُوا قَلِيلًا وَلْيَبْكُوا كَثِيرًا»؟",
+            enSub:"Which badīʿ device is the pairing of laughing and weeping?",
+            choices:[
+                {ar:"الطِّبَاق",en:"Ṭibāq (antithesis)"},
+                {ar:"الجِنَاس",en:"Jinās (paronomasia)"},
+                {ar:"الكِنَايَة",en:"Kināyah"},
+                {ar:"المُقَابَلَة لِأَكْثَرَ مِنْ زَوْجَيْن",en:"Multi-pair antithesis"}
+            ],
+            correctIdx:0,
+            explanation:"Laughing and weeping are opposites, and «قَلِيلًا» and «كَثِيرًا» are opposites too, so the verse uses ṭibāq."
+        },
+        {
+            arQ:"فِي قَوْلِهِ تَعَالَى «وَلَا تَقْرَبُوا الصَّلَاةَ وَأَنْتُمْ سُكَارَى»، مَا القَيْدُ البَلَاغِيّ؟",
+            enSub:"What does 'while you are intoxicated' restrict?",
+            choices:[
+                {ar:"التَّقْيِيدُ بِالحَال — تَقْيِيدُ النَّهْيِ بِحَالِ السُّكْر",en:"Taqyīd by ḥāl — the prohibition is restricted to the state of intoxication"},
+                {ar:"الإِطْلَاقُ الكَامِل",en:"Complete unrestricted command"},
+                {ar:"القَصْرُ بِالنَّفْي وَالِاسْتِثْنَاء",en:"Qaṣr with negation and exception"},
+                {ar:"الوَصْلُ بِالوَاو",en:"Connection with waw"}
+            ],
+            correctIdx:0,
+            explanation:"«وَأَنْتُمْ سُكَارَى» is a قَيْد حَال. It restricts the prohibition to that state, which is the book's taqyīd principle."
+        }
+    ]
+}
+]; // END curriculumMasterDatabase
+
+/* =====================================================================
+   MUZJAT AL-BIDĀʿA — FULL-PASS ADDITIONS (merged at load)
+   Principles and verse placements follow the book's own labels where the
+   page states them. Items marked "(outside the book)" are standard
+   illustrations added for teaching and are not from Muzjat al-Bidāʿa.
+   ===================================================================== */
+const EXTRA_LEVELS = [
+
+/* ---------- LEVEL 9 (Badīʿ, lafẓī + maʿnawī) — additions ---------- */
+{
+  id:9,
+  extraCards:[
+    {
+      title:"التَّوْرِيَة", subtitle:"Double Meaning: Near and Hidden", category:"المُحَسِّنَاتُ المَعْنَوِيَّة",
+      concepts:[
+        "التَّوْرِيَةُ: أن يُذْكَرَ لَفْظٌ لَهُ مَعْنَيَانِ، قَرِيبٌ يَتَبَادَرُ فَهْمُهُ مِنَ الكَلَام، وَبَعِيدٌ هُوَ المُرَادُ بِالإِفَادَةِ لِقَرِينَةٍ خَفِيَّة",
+        "الفَرْقُ بَيْنَ التَّوْرِيَةِ وَالكِنَايَة: فِي التَّوْرِيَةِ لَا عَلَاقَةَ بَيْنَ المَعْنَيَيْن، وَالقَرِينَةُ خَفِيَّة",
+        "مِثَالُ الكِتَابِ: ﴿وَهُوَ الَّذِي يَتَوَفَّاكُم بِاللَّيْلِ وَيَعْلَمُ مَا جَرَحْتُم بِالنَّهَارِ﴾ — «جَرَحْتُم» مِنَ الجُرْحِ (المَعْنَى البَعِيد: ارْتِكَابُ الذُّنُوب)",
+        "مِثَالُ الكِتَابِ: ﴿إِنِّي سَقِيمٌ﴾ (٣٧:٨٩) — المَعْنَى القَرِيب: المَرَضُ، وَالبَعِيد: المَوْتُ عِنْدَ البَعْض"
+      ],
+      arabicExample:"﴿وَهُوَ الَّذِي يَتَوَفَّاكُم بِاللَّيْلِ وَيَعْلَمُ مَا جَرَحْتُم بِالنَّهَارِ﴾ (٦:٦٠)",
+      englishDetail:"Tawriya hides the intended meaning behind a near, obvious one. The listener first grasps the near sense, then must find the hidden intended sense through a subtle clue."
+    },
+    {
+      title:"الاسْتِخْدَام", subtitle:"Using One Word in Two Senses", category:"المُحَسِّنَاتُ المَعْنَوِيَّة",
+      concepts:[
+        "الاسْتِخْدَام: أن يُرَادَ بِاللَّفْظِ مَعْنًى، ثُمَّ يُعَادُ عَلَيْهِ ضَمِيرٌ أَوْ إِشَارَةٌ بِمَعْنًى آخَر",
+        "مِثَالُ الكِتَاب: ﴿فَمَن شَهِدَ مِنكُمُ الشَّهْرَ فَلْيَصُمْهُ﴾ (٢:١٨٥) — «الشَّهْر» بِمَعْنَى الهِلَال/الزَّمَن، وَالضَّمِيرُ «هُ» يَعُودُ عَلَى الشَّهْرِ بِمَعْنَى الزَّمَن",
+        "الاسْتِخْدَامُ بِضَمِيرٍ يَعُودُ عَلَى مَعْنًى آخَر: ﴿الَّذِي يَتَلَقَّى...﴾ (تَطْبِيق المَعْنَى الأَوَّل وَالثَّانِي عَلَى ضَمِيرٍ وَاحِد)"
+      ],
+      arabicExample:"﴿فَمَن شَهِدَ مِنكُمُ الشَّهْرَ فَلْيَصُمْهُ﴾ (٢:١٨٥)",
+      englishDetail:"In istikhdām, a single word carries one meaning, and a pronoun referring back to it carries the other. The reader must track both meanings across the same wording."
+    },
+    {
+      title:"مُرَاعَاةُ النَّظِير", subtitle:"Related Terms Kept Together", category:"المُحَسِّنَاتُ المَعْنَوِيَّة",
+      concepts:[
+        "مُرَاعَاةُ النَّظِير: جَمْعُ أُمُورٍ مُتَنَاسِبَةٍ غَيْرِ مُتَضَادَّةٍ، لَا تَضَادّ بَيْنَهَا",
+        "مِثَالُ الكِتَاب: ﴿الشَّمْسُ وَالْقَمَرُ بِحُسْبَانٍ﴾ (٥٥:٥) — الشَّمْسُ وَالقَمَرُ وَمَا يَتَعَلَّقُ بِهِمَا مِنْ حِسَابٍ وَتَقْوِيم"
+      ],
+      arabicExample:"﴿الشَّمْسُ وَالْقَمَرُ بِحُسْبَانٍ﴾ (٥٥:٥)",
+      englishDetail:"Murāʿāt al-naẓīr keeps related ideas together so the sentence feels unified. The words sit within one field of meaning without contradicting each other."
+    },
+    {
+      title:"الإِدْمَاج", subtitle:"Embedding One Topic Inside Another", category:"المُحَسِّنَاتُ المَعْنَوِيَّة",
+      concepts:[
+        "الإِدْمَاج: أَنْ يُضَمَّنَ الكَلَامُ مَعْنًى آخَرَ، فَيَكُونُ المَعْنَيَانِ مُتَدَاخِلَيْن",
+        "يُشْبِهُ الاسْتِطْرَادَ فِي أَنَّ الكَلَامَ يَتَدَاخَلُ، لَكِنْ دُونَ خُرُوجٍ عَنْ الغَرَضِ الأَصْلِيّ",
+        "مِثَالُ الكِتَاب (مَوْضِعُ الإِدْمَاج): ﴿لَهُ الْحَمْدُ فِي الْأُولَىٰ وَالْآخِرَةِ﴾ (٢٨:٧٠)"
+      ],
+      arabicExample:"﴿وَهُوَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ لَهُ الْحَمْدُ فِي الْأُولَىٰ وَالْآخِرَةِ﴾ (٢٨:٧٠)",
+      englishDetail:"Idmāj weaves a second meaning into the main theme. Here praise of God is blended into a statement of His oneness."
+    },
+    {
+      title:"المُبَالَغَة", subtitle:"Exaggeration: Tablīgh, Ighrāq, Ghuluww", category:"المُحَسِّنَاتُ المَعْنَوِيَّة",
+      concepts:[
+        "المُبَالَغَةُ: وَصْفُ الشَّيْءِ بِمَا يَبْلُغُ حَدًّا يُبَعِّدُ أَوْ يُقَرِّبُ، بِحَيْثُ يُحْمَلُ عَلَى ادِّعَاءِ مَا لَا يَقَعُ",
+        "تَبْلِيغ: مُمْكِنٌ عَقْلًا وَعَادَةً (يَقْبَلُهُ العَقْل)",
+        "إِغْرَاق: مُمْكِنٌ عَقْلًا وَلَيْسَ بِعَادَةٍ",
+        "غُلُوّ: مُمْتَنِعٌ عَقْلًا وَعَادَةً — كَقَوْلِهِ تَعَالَى: ﴿وَلَا يَدْخُلُونَ الْجَنَّةَ حَتَّىٰ يَلِجَ الْجَمَلُ فِي سَمِّ الْخِيَاطِ﴾ (٧:٤٠) — وَمِنْهُ دَلَالَةٌ عَلَى عَدَمِ دُخُولِهِمُ الجَنَّة",
+        "مِثَالٌ لِلإِغْرَاق (الكِتَاب): ﴿وَبَلَغَتِ الْقُلُوبُ الْحَنَاجِرَ﴾ (٣٣:١٠)"
+      ],
+      arabicExample:"غُلُوّ: ﴿حَتَّىٰ يَلِجَ الْجَمَلُ فِي سَمِّ الْخِيَاطِ﴾ (٧:٤٠) | إِغْرَاق: ﴿وَبَلَغَتِ الْقُلُوبُ الْحَنَاجِرَ﴾ (٣٣:١٠)",
+      englishDetail:"Exaggeration is classified by how it relates to reason and custom: tablīgh is plausible, ighrāq stretches it, and ghuluww is impossible in both reason and habit."
+    },
+    {
+      title:"التَّقْسِيم", subtitle:"Splitting Then Describing Each Part", category:"المُحَسِّنَاتُ المَعْنَوِيَّة",
+      concepts:[
+        "التَّقْسِيم: أَنْ يُذْكَرَ مُتَعَدِّدٌ عَلَى التَّفْصِيل أَوِ الإِجْمَال، ثُمَّ يُذْكَرَ لِكُلٍّ مِنْهُ مَا يَلِيقُ بِهِ",
+        "مِثَالُ الكِتَاب: ﴿فَأَصْحَابُ الْمَيْمَنَةِ مَا أَصْحَابُ الْمَيْمَنَةِ * وَأَصْحَابُ الْمَشْأَمَةِ مَا أَصْحَابُ الْمَشْأَمَةِ * وَالسَّابِقُونَ السَّابِقُونَ * أُولَٰئِكَ الْمُقَرَّبُونَ﴾ (٥٦:٨–١١)",
+        "مِثَالٌ آخَر: ﴿الَّذِينَ يَذْكُرُونَ اللَّهَ قِيَامًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ﴾ (٣:١٩١) — تَقْسِيمُ الذِّكْرِ بِحَسَبِ الهَيْئَة"
+      ],
+      arabicExample:"﴿فَأَصْحَابُ الْمَيْمَنَةِ... وَأَصْحَابُ الْمَشْأَمَةِ... وَالسَّابِقُونَ﴾ (٥٦:٨–١١)",
+      englishDetail:"Taqsīm lists categories first and then assigns each its own feature, which makes the listener follow each part clearly."
+    },
+    {
+      title:"السَّجْع", subtitle:"Rhymed Prose in Pairs", category:"المُحَسِّنَاتُ اللَّفْظِيَّة",
+      concepts:[
+        "السَّجْع: تَوَافُقُ الفَاصِلَتَيْنِ فِي الحَرْفِ الأَخِيرِ دُونَ أَنْ يَتَسَاوَيَا فِي الوَزْن",
+        "مُتَوَازٍ: إِذَا اتَّفَقَ الفَاصِلَتَانِ فِي الوَزْنِ وَالحَرْفِ الأَخِيرِ",
+        "مُطَرَّف: إِذَا اخْتَلَفَ الفَاصِلَتَانِ فِي الوَزْنِ وَاتَّفَقَا فِي الحَرْفِ الأَخِيرِ",
+        "مُرَصَّع: إِذَا تَمَاثَلَتْ أَلْفَاظُ الفِقْرَتَيْنِ فِي الوَزْنِ وَالتَّقْفِيَة",
+        "مِثَالُ الكِتَاب (مُتَوَازٍ): ﴿مَا لَكُمْ لَا تَرْجُونَ لِلَّهِ وَقَارًا * وَقَدْ خَلَقَكُمْ أَطْوَارًا﴾ (٧١:١٣–١٤)",
+        "مِثَالُ الكِتَاب (مُرَصَّع): ﴿فِيهَا سُرُرٌ مَّرْفُوعَةٌ * وَأَكْوَابٌ مَّوْضُوعَةٌ * وَنَمَارِقُ مَصْفُوفَةٌ * وَزَرَابِيُّ مَبْثُوثَةٌ﴾ (٨٨:١٣–١٦)"
+      ],
+      arabicExample:"مُتَوَازٍ: ﴿مَا لَكُمْ لَا تَرْجُونَ لِلَّهِ وَقَارًا * وَقَدْ خَلَقَكُمْ أَطْوَارًا﴾ (٧١:١٣–١٤)",
+      englishDetail:"Saj' is rhythmic rhyme in prose. The main types depend on whether the two endings match in weight, and whether the words match in form."
+    },
+    {
+      title:"تَشَابُهُ الأَطْرَاف", subtitle:"Matching Word Endings", category:"المُحَسِّنَاتُ اللَّفْظِيَّة",
+      concepts:[
+        "تَشَابُهُ الأَطْرَاف: أَنْ يَكُونَ آخِرُ الجُمْلَةِ مُشَابِهًا لِأَوَّلِهَا أَوْ لِآخِرِ الجُمْلَةِ الثَّانِيَة فِي اللَّفْظِ",
+        "مِثَالُ الكِتَاب: ﴿فِيهَا مِصْبَاحٌ الْمِصْبَاحُ فِي زُجَاجَةٍ الزُّجَاجَةُ كَأَنَّهَا كَوْكَبٌ دُرِّيٌّ﴾ (٢٤:٣٥)",
+        "مِثَالُ الكِتَاب: ﴿لَا تُدْرِكُهُ الْأَبْصَارُ وَهُوَ يُدْرِكُ الْأَبْصَارَ﴾ (٦:١٠٣) — عَكْسٌ لِلَّفْظِ، وَيَلْتَقِي فِي الفِكْرَةِ مَعَ تَشَابُهِ الأَطْرَاف"
+      ],
+      arabicExample:"﴿فِيهَا مِصْبَاحٌ الْمِصْبَاحُ فِي زُجَاجَةٍ الزُّجَاجَةُ كَأَنَّهَا كَوْكَبٌ دُرِّيٌّ﴾ (٢٤:٣٥)",
+      englishDetail:"Tashābuh al-aṭrāf starts and ends the sentence with the same word or sound, creating an elegant echo across the phrase."
+    },
+    {
+      title:"المُشَاكَلَة", subtitle:"Naming a Thing by Its Companion's Name", category:"المُحَسِّنَاتُ المَعْنَوِيَّة",
+      concepts:[
+        "المُشَاكَلَة: ذِكْرُ الشَّيْءِ بِلَفْظِ غَيْرِهِ لِوُقُوعِهِ فِي صُحْبَتِهِ",
+        "مِثَالُ الكِتَاب: ﴿فَمَنِ اعْتَدَىٰ عَلَيْكُمْ فَاعْتَدُوا عَلَيْهِ بِمِثْلِ مَا اعْتَدَىٰ عَلَيْكُمْ﴾ (٢:١٩٤) — الجَزَاءُ يُسَمَّى بِاسْمِ الاعْتِدَاء",
+        "مِثَالُ الكِتَاب: ﴿صِبْغَةَ اللَّهِ وَمَنْ أَحْسَنُ مِنَ اللَّهِ صِبْغَةً﴾ (٢:١٣٨) — الإِيمَانُ يُسَمَّى صِبْغَةً لِمُشَاكَلَةِ مَا قَبْلَه",
+        "مِثَالٌ آخَر (الكِتَاب): ﴿وَجَزَاءُ سَيِّئَةٍ سَيِّئَةٌ مِّثْلُهَا﴾ (٤٢:٤٠)"
+      ],
+      arabicExample:"﴿فَمَنِ اعْتَدَىٰ عَلَيْكُمْ فَاعْتَدُوا عَلَيْهِ بِمِثْلِ مَا اعْتَدَىٰ عَلَيْكُمْ﴾ (٢:١٩٤)",
+      englishDetail:"Mushākala names an action by the word of the action it answers. The Quran uses it to show justice in retaliation without implying the retaliation is itself a wrong."
+    },
+    {
+      title:"حُسْنُ التَّعْلِيل", subtitle:"A Creative Reason for a Fact", category:"المُحَسِّنَاتُ المَعْنَوِيَّة",
+      concepts:[
+        "حُسْنُ التَّعْلِيل: أَنْ يُذْكَرَ لِلْوَصْفِ عِلَّةٌ غَيْرُ حَقِيقِيَّة، لَكِنَّهَا لَطِيفَةٌ مُسْتَحْسَنَة",
+        "العِلَّةُ المُدَّعَاةُ تَكُونُ مُنَاسِبَةً لِلْغَرَض، وَلَيْسَتْ هِيَ السَّبَبَ الحَقِيقِيّ",
+      ],
+      arabicExample:"—",
+      englishDetail:"Husn al-taʿlīl gives a graceful, invented cause for something. It persuades through elegance rather than strict proof."
+    },
+    {
+      title:"التَّجَاهُلُ العَارِف", subtitle:"Feigned Ignorance for Effect", category:"المُحَسِّنَاتُ المَعْنَوِيَّة",
+      concepts:[
+        "تَجَاهُلُ العَارِف: إِظْهَارُ الجَهْلِ بِالشَّيْءِ مَعَ العِلْمِ بِهِ، لِغَرَضٍ بَلَاغِيّ كَالتَّعَجُّبِ أَوِ التَّوْبِيخ",
+        "مِثَالُ الكِتَاب: ﴿أَفَسِحْرٌ هَٰذَا أَمْ أَنتُمْ لَا تُبْصِرُونَ﴾ (٥٢:١٥) — إِنْكَارٌ وَتَوْبِيخٌ عَلَى تَكْذِيبِهِمْ",
+        "مِثَالُ الكِتَاب: ﴿وَمَا تِلْكَ بِيَمِينِكَ يَا مُوسَىٰ﴾ (٢٠:١٧) — سُؤَالٌ عَمَّا هُوَ مَعْلُوم لِيُنَبِّهَ عَلَى عَظَمَةِ الإِعْجَاز",
+        "مِثَالُ الكِتَاب: ﴿مَا لَكُمْ لَا تَنطِقُونَ﴾ (٣٧:٩٢) — تَجَاهُلٌ لِلْإِنْكَارِ عَلَى عَدَمِ النُّطْق"
+      ],
+      arabicExample:"﴿أَفَسِحْرٌ هَٰذَا أَمْ أَنتُمْ لَا تُبْصِرُونَ﴾ (٥٢:١٥)",
+      englishDetail:"The speaker pretends not to know something he knows, to make the listener notice, feel astonishment, or be rebuked."
+    },
+    {
+      title:"أُسْلُوبُ الحَكِيم", subtitle:"Answering Beyond the Question", category:"المُحَسِّنَاتُ المَعْنَوِيَّة",
+      concepts:[
+        "أُسْلُوبُ الحَكِيم: تَلَقِّي المُخَاطَبِ بِغَيْرِ مَا يَتَرَقَّبُهُ، بِحَمْلِ الكَلَامِ عَلَى خِلَافِ مُرَادِهِ القَرِيب، أَوْ سُؤَالِ السَّائِلِ بِغَيْرِ مَا يَطْلُبُه",
+        "مِثَالُ الكِتَاب (تَلَقِّي السَّائِلِ بِغَيْرِ مَا يَطْلُب): ﴿يَسْأَلُونَكَ مَاذَا يُنفِقُونَ قُلْ مَا أَنفَقْتُم مِّنْ خَيْرٍ فَلِلْوَالِدَيْنِ وَالْأَقْرَبِينَ﴾ (٢:٢١٥)"
+      ],
+      arabicExample:"﴿يَسْأَلُونَكَ مَاذَا يُنفِقُونَ قُلْ مَا أَنفَقْتُم مِّنْ خَيْرٍ فَلِلْوَالِدَيْنِ وَالْأَقْرَبِينَ﴾ (٢:٢١٥)",
+      englishDetail:"They asked what to spend; the answer addresses where to spend. The wise reply moves the listener to the more important concern."
+    },
+    {
+      title:"الاسْتِطْرَاد", subtitle:"A Digression That Returns", category:"المُحَسِّنَاتُ المَعْنَوِيَّة",
+      concepts:[
+        "الاسْتِطْرَاد: الخُرُوجُ مِنَ الغَرَضِ الَّذِي هُوَ فِيهِ إِلَى غَرَضٍ آخَرَ يُنَاسِبُهُ، ثُمَّ يُرْجَعُ إِلَى الأَصْل",
+        "يُخْتَلَفُ عَنِ الإِدْمَاجِ لِأَنَّ الاسْتِطْرَادَ يَعْتَمِدُ عَلَى رُجُوعٍ إِلَى الكَلَامِ الأَوَّل"
+      ],
+      arabicExample:"انْتِقَال مِنْ وَصْفِ الحَرْبِ إِلَى وَصْفِ الفَرَس ثُمَّ الرُّجُوعُ لِلْحَرْب",
+      englishDetail:"Istiṭrād is a planned detour. The speaker leaves the main line briefly, then returns to it with the same thread."
+    },
+    {
+      title:"الاسْتِطْرَاد والتَّخَلُّص", subtitle:"Leaving and Returning Well", category:"المُحَسِّنَاتُ المَعْنَوِيَّة",
+      concepts:[
+        "حُسْنُ التَّخَلُّص: الانْتِقَالُ مِنْ كَلَامٍ إِلَى كَلَامٍ آخَرَ بِمُنَاسَبَةٍ لَطِيفَة",
+        "حُسْنُ الاِبْتِدَاء: أَنْ يَكُونَ أَوَّلُ الكَلَامِ عَذْبَ اللَّفْظِ حَسَنَ السَّبْكِ صَحِيحَ المَعْنَى",
+        "حُسْنُ الانْتِهَاء: أَنْ يُخْتَتَمَ الكَلَامُ بِمَا يُشْعِرُ بِالانْتِهَاءِ وَيَحْسُنُ مَوْقِعُه"
+      ],
+      arabicExample:"حُسْنُ الاِبْتِدَاء: ﴿الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ﴾ (١:٢) — افْتِتَاحٌ جَلِيلٌ عَذْبُ المَعْنَى",
+      englishDetail:"A good opening, a graceful pivot, and a fitting close are the three marks of polished discourse."
+    },
+    {
+      title:"السَّرِقَات الأَدَبِيَّة", subtitle:"Borrowing Between Poets: Naskh, Intiḥāl, Ghasb", category:"المُحَسِّنَاتُ المَعْنَوِيَّة",
+      concepts:[
+        "السَّرِقَة الأَدَبِيَّة: أَخْذُ كَلَامِ الغَيْرِ وَادِّعَاؤُهُ",
+        "النَّسْخ: أَخْذُ المَعْنَى بِاللَّفْظِ بِدُونِ تَغْيِيرٍ",
+        "الانْتِحَال: أَخْذُ المَعْنَى بِلَفْظٍ آخَرَ مَعَ تَغْيِيرٍ فِي التَّرْكِيب",
+        "الإِغَارَة: أَخْذُ المَعْنَى دُونَ الإِشَارَةِ إِلَى أَنَّهُ لِلْغَيْر (تَخْتَلِفُ عَنِ السَّرِقَةِ فِي التَّفْصِيلِ)",
+        "الاقْتِبَاس (القُرْآنِيّ): ذِكْرُ شَيْءٍ مِنَ القُرْآنِ فِي الكَلَامِ دُونَ إِشَارَةٍ إِلَى أَنَّهُ مِنْهُ — مِثَالٌ: ﴿مَا لِلظَّالِمِينَ مِنْ حَمِيمٍ وَلَا شَفِيعٍ يُطَاعُ﴾ (٤٠:١٨)"
+      ],
+      arabicExample:"﴿مَا لِلظَّالِمِينَ مِنْ حَمِيمٍ وَلَا شَفِيعٍ يُطَاع﴾ (٤٠:١٨)",
+      englishDetail:"Writers borrow ideas from one another. Naskh copies wording, intiḥāl rephrases, and iqtibās quotes Scripture without marking it. The book treats these as a sensitive matter of attribution."
+    }
+  ],
+  extraQuiz:[
+    {
+      arQ:"ما الفرق بين التَّوْرِيَةِ والكِنَايَة؟",
+      enSub:"Tawriya vs Kināya: which statement is correct?",
+      choices:[
+        {ar:"فِي التَّوْرِيَةِ لَا عَلَاقَةَ بَيْنَ المَعْنَيَيْنِ وَالقَرِينَةُ خَفِيَّة", en:"In tawriya the two meanings have no link and the clue is hidden"},
+        {ar:"التَّوْرِيَةُ دَائِمًا تَكُونُ فِي الشِّعْرِ فَقَط", en:"Tawriya is only in poetry"},
+        {ar:"الكِنَايَةُ تَعْنِي التَّصْرِيحَ بِالمَعْنَى", en:"Kināya means stating the meaning openly"},
+        {ar:"لَا فَرْقَ بَيْنَهُمَا", en:"There is no difference"}
+      ],
+      correctIdx:0,
+      explanation:"In tawriya the word has a near meaning and a far meaning with no link between them, and the clue to the far one is hidden. In kināya there is a real link (لازِم) between the stated and the intended meaning."
+    },
+    {
+      arQ:"في قوله تعالى: ﴿فَمَن شَهِدَ مِنكُمُ الشَّهْرَ فَلْيَصُمْهُ﴾، أَيُّ مُحَسِّنٍ مَعْنَوِيٍّ يَتَحَقَّق؟",
+      enSub:"Which device appears in ﴿فَمَن شَهِدَ مِنكُمُ الشَّهْرَ فَلْيَصُمْهُ﴾?",
+      choices:[
+        {ar:"الاسْتِخْدَام", en:"Istikhdām: one word used in two senses"},
+        {ar:"الجِنَاس", en:"Jinās"},
+        {ar:"الطِّبَاق", en:"Ṭibāq"},
+        {ar:"السَّجْع", en:"Saj'"}
+      ],
+      correctIdx:0,
+      explanation:"«الشَّهْر» is used with the sense of the period/month and the pronoun «ه» returns to it with the same wording but the sense the verse needs. That is istikhdām."
+    },
+    {
+      arQ:"مَا الفَرْقُ بَيْنَ الإِدْمَاجِ والاسْتِطْرَاد؟",
+      enSub:"Idmāj vs Istiṭrād: pick the correct distinction.",
+      choices:[
+        {ar:"الاسْتِطْرَادُ يَعْتَمِدُ عَلَى الرُّجُوعِ إِلَى الكَلَامِ الأَوَّل، وَالإِدْمَاجُ يُدْخِلُ مَعْنًى آخَرَ دَاخِلَ الكَلَام", en:"Istiṭrād relies on returning to the first topic; idmāj embeds a second meaning inside the speech"},
+        {ar:"هُمَا مُتَرَادِفَان", en:"They are synonyms"},
+        {ar:"الإِدْمَاجُ فِي المَدْح وَالاسْتِطْرَادُ فِي الذَّمّ", en:"Idmāj is for praise, istiṭrād for blame"},
+        {ar:"الاسْتِطْرَادُ لَا يَرْجِعُ أَبَدًا", en:"Istiṭrād never returns"}
+      ],
+      correctIdx:0,
+      explanation:"Istiṭrād is a digression that returns to the main line. Idmāj blends a second meaning into the speech itself without a formal return."
+    },
+    {
+      arQ:"أَيُّ الأَقْسَامِ يُمَثِّلُهُ قَوْلُهُ تَعَالَى: ﴿لَا تُدْرِكُهُ الْأَبْصَارُ وَهُوَ يُدْرِكُ الْأَبْصَارَ﴾؟",
+      enSub:"Which device fits ﴿لَا تُدْرِكُهُ الْأَبْصَارُ وَهُوَ يُدْرِكُ الْأَبْصَارَ﴾?",
+      choices:[
+        {ar:"تَشَابُهُ الأَطْرَاف", en:"Tashābuh al-aṭrāf (echoing word-endings)"},
+        {ar:"الجِنَاسُ النَّاقِص", en:"Jinās nāqiṣ"},
+        {ar:"الإِيهَام", en:"Īhām"},
+        {ar:"المُبَالَغَة", en:"Mubālagha"}
+      ],
+      correctIdx:0,
+      explanation:"The same root (دَرَكَ/يُدْرِكُ) echoes at the start and the end of the phrase, which is tashābuh al-aṭrāf as the book's principle for these word-endings."
+    },
+    {
+      arQ:"مَا الغُلُوُّ فِي المُبَالَغَة؟",
+      enSub:"What is ghuluww in exaggeration?",
+      choices:[
+        {ar:"وَصْفٌ مُمْتَنِعٌ عَقْلًا وَعَادَة", en:"A claim impossible in both reason and custom"},
+        {ar:"وَصْفٌ مُمْكِنٌ عَقْلًا وَلَيْسَ عَادَة", en:"Possible in reason but not usual"},
+        {ar:"وَصْفٌ مُمْكِنٌ عَقْلًا وَعَادَةً", en:"Possible in reason and custom"},
+        {ar:"مُجَرَّدُ تَشْبِيه", en:"Just a simile"}
+      ],
+      correctIdx:0,
+      explanation:"Ghuluww is impossible in both reason and habit, like the camel passing through the needle's eye in ﴿حَتَّىٰ يَلِجَ الْجَمَلُ فِي سَمِّ الْخِيَاطِ﴾ (٧:٤٠)."
+    },
+    {
+      arQ:"﴿فَأَصْحَابُ الْمَيْمَنَةِ... وَأَصْحَابُ الْمَشْأَمَةِ... وَالسَّابِقُونَ﴾ — أَيُّ أُسْلُوبٍ هُنَا؟",
+      enSub:"Which device structures ﴿فَأَصْحَابُ الْمَيْمَنَةِ... وَأَصْحَابُ الْمَشْأَمَةِ... وَالسَّابِقُونَ﴾?",
+      choices:[
+        {ar:"التَّقْسِيم", en:"Taqsīm: listing and then assigning each part"},
+        {ar:"التَّوْرِيَة", en:"Tawriya"},
+        {ar:"الإِيغَال", en:"Īghāl"},
+        {ar:"الاِسْتِعَارَة", en:"Istiʿāra"}
+      ],
+      correctIdx:0,
+      explanation:"The verse names three categories and then describes each one, which is taqsīm."
+    },
+    {
+      arQ:"مَا حُكْمُ الاقْتِبَاسِ مِنَ القُرْآنِ فِي الكَلَام؟",
+      enSub:"How is iqtibās from the Qurʾān defined?",
+      choices:[
+        {ar:"ذِكْرُ شَيْءٍ مِنَ القُرْآنِ فِي الكَلَامِ دُونَ إِشَارَةٍ إِلَى أَنَّهُ مِنْه", en:"Quoting a Qurʾānic phrase within speech without marking it as a quotation"},
+        {ar:"الاسْتِشْهَادُ بِآيَةٍ مَعَ ذِكْرِ سُورَتِهَا وَرَقْمِهَا", en:"Citing a verse with its surah and number"},
+        {ar:"تَفْسِيرُ القُرْآنِ بِالشِّعْر", en:"Explaining the Qurʾān with poetry"},
+        {ar:"تَرْجَمَةُ القُرْآنِ", en:"Translating the Qurʾān"}
+      ],
+      correctIdx:0,
+      explanation:"Iqtibās means weaving a Qurʾānic phrase into one's own speech without naming its source. Citing with surah and verse is a different practice."
+    },
+    {
+      arQ:"مَا الغَرَضُ البَلَاغِيُّ مِنْ تَجَاهُلِ العَارِف؟",
+      enSub:"What purpose does feigned ignorance serve?",
+      choices:[
+        {ar:"التَّعَجُّبُ أَوِ التَّوْبِيخ", en:"Astonishment or rebuke"},
+        {ar:"الإِخْبَارُ عَنِ الغَيْبِ", en:"Reporting the unseen"},
+        {ar:"الدُّعَاءُ", en:"Supplication"},
+        {ar:"التَّفْصِيلُ", en:"Detailed explanation"}
+      ],
+      correctIdx:0,
+      explanation:"In ﴿أَفَسِحْرٌ هَٰذَا أَمْ أَنتُمْ لَا تُبْصِرُونَ﴾ (٥٢:١٥) the speaker pretends to ask about the nature of a thing he knows, which rebukes the listeners for denying it."
+    }
+  ]
+},
+
+/* ---------- LEVEL 6 (Bayān — tashbīh) — additions ---------- */
+{
+  id:6,
+  extraCards:[
+    {
+      title:"التَّشْبِيهُ المَقْلُوب", subtitle:"Reversed Simile", category:"التَّشْبِيه",
+      concepts:[
+        "التَّشْبِيهُ المَقْلُوب: أَنْ يُجْعَلَ المُشَبَّهُ بِهِ مُشَبَّهًا وَالمُشَبَّهُ مُشَبَّهًا بِهِ لِغَرَضٍ بَلَاغِيّ، كَمُبَالَغَةٍ فِي المُشَبَّهِ بِهِ حَتَّى يَصِيرَ هُوَ الأَصْل",
+        "مِثَالُ الكِتَاب: ﴿إِنَّمَا الْبَيْعُ مِثْلُ الرِّبَا﴾ (٢:٢٧٥) — المَقْصُودُ: البَيْعُ مِثْلُ الرِّبَا فِي الحِلِّ، لَكِنَّ الكَلَامَ قُلِبَ لِيُعْكَسَ الحُكْم",
+        "مِثَالُ الكِتَاب: ﴿أَفَمَن يَخْلُقُ كَمَن لَّا يَخْلُقُ﴾ (١٦:١٧)"
+      ],
+      arabicExample:"﴿إِنَّمَا الْبَيْعُ مِثْلُ الرِّبَا﴾ (٢:٢٧٥)",
+      englishDetail:"The usual direction is reversed on purpose, so the weaker item appears to be the standard. This makes the listener see the comparison as a challenge."
+    },
+    {
+      title:"التَّشْبِيهُ التَّمْثِيلِي", subtitle:"Comparing Whole Scenes", category:"التَّشْبِيه",
+      concepts:[
+        "التَّشْبِيهُ التَّمْثِيلِيّ: تَشْبِيهُ هَيْئَةٍ مُنْتَزَعَةٍ مِنْ عِدَّةِ أُمُورٍ بِهَيْئَةٍ مِثْلِهَا، أَيْ وَجْهُ الشَّبَهِ مُرَكَّبٌ",
+        "مِثَالُ الكِتَاب: ﴿مَثَلُهُمْ كَمَثَلِ الَّذِي اسْتَوْقَدَ نَارًا فَلَمَّا أَضَاءَتْ مَا حَوْلَهُ ذَهَبَ اللَّهُ بِنُورِهِمْ وَتَرَكَهُمْ فِي ظُلُمَاتٍ لَّا يُبْصِرُونَ﴾ (٢:١٧)",
+        "مِثَالُ الكِتَاب: ﴿مَثَلُ الَّذِينَ حُمِّلُوا التَّوْرَاةَ ثُمَّ لَمْ يَحْمِلُوهَا كَمَثَلِ الْحِمَارِ يَحْمِلُ أَسْفَارًا﴾ (٦٢:٥)"
+      ],
+      arabicExample:"﴿مَثَلُ الَّذِينَ حُمِّلُوا التَّوْرَاةَ ثُمَّ لَمْ يَحْمِلُوهَا كَمَثَلِ الْحِمَارِ يَحْمِلُ أَسْفَارًا﴾ (٦٢:٥)",
+      englishDetail:"Tamthīl compares a complete situation to another complete situation. The image is more vivid than a single pair of things."
+    },
+    {
+      title:"التَّشْبِيهُ المُرَكَّبُ بِالمُفْرَد", subtitle:"Compound Image Likened to a Single One", category:"التَّشْبِيه",
+      concepts:[
+        "أَقْسَامُ التَّشْبِيهِ بِاعْتِبَارِ هَيْئَةِ طَرَفَيْه: مُفْرَدٌ بِمُفْرَد، مُفْرَدٌ بِمُرَكَّب، مُرَكَّبٌ بِمُفْرَد، مُرَكَّبٌ بِمُرَكَّب",
+        "مِثَالُ المُرَكَّبِ بِالمُفْرَد (الكِتَاب): ﴿كَأَنَّهُنَّ الْيَاقُوتُ وَالْمَرْجَانُ﴾ (٥٥:٥٨) — مُشَبَّهٌ مُفْرَدٌ (حُورٌ مَقْصُورَاتٌ) بِمُشَبَّهٍ بِهِ مُفْرَدٍ مُتَعَدِّد",
+        "مِثَالُ مُرَكَّبٍ بِمُرَكَّب: ﴿مَثَلُ الَّذِينَ كَفَرُوا بِرَبِّهِمْ أَعْمَالُهُمْ كَرَمَادٍ اشْتَدَّتْ بِهِ الرِّيحُ فِي يَوْمٍ عَاصِفٍ﴾ (١٤:١٨)"
+      ],
+      arabicExample:"﴿مَثَلُ الَّذِينَ كَفَرُوا بِرَبِّهِمْ أَعْمَالُهُمْ كَرَمَادٍ اشْتَدَّتْ بِهِ الرِّيحُ فِي يَوْمٍ عَاصِفٍ﴾ (١٤:١٨)",
+      englishDetail:"Simile types are classified by the shape of each side. A single item, or a whole scene, can be the comparison's either end."
+    },
+    {
+      title:"التَّشْبِيهُ المُجْمَل والمُفَصَّل", subtitle:"Whether the Shared Feature Is Named", category:"التَّشْبِيه",
+      concepts:[
+        "المُفَصَّل: مَا ذُكِرَ فِيهِ وَجْهُ الشَّبَه",
+        "المُجْمَل: مَا حُذِفَ فِيهِ وَجْهُ الشَّبَه",
+        "مِثَالُ المُفَصَّل (خارج الكتاب): زَيْدٌ كَالْأَسَدِ فِي الشَّجَاعَةِ (وَجْهُ الشَّبَهِ مَذْكُور)",
+        "مِثَالُ المُجْمَل: ﴿هُمْ كَالْأَنْعَامِ بَلْ هُمْ أَضَلُّ﴾ (٧:١٧٩) — وَجْهُ الشَّبَهِ مَحْذُوف يُفْهَمُ مِنَ السِّيَاق (خارج الكتاب)"
+      ],
+      arabicExample:"زَيْدٌ كَالْأَسَدِ فِي الشَّجَاعَةِ (مُفَصَّل) | زَيْدٌ كَالْأَسَد (مُجْمَل)",
+      englishDetail:"When the shared quality is spelled out, the simile is detailed. When left out, the listener must infer it from context."
+    },
+    {
+      title:"التَّشْبِيهُ المُؤَكَّد والمُرْسَل والبَلِيغ", subtitle:"Strength of the Comparison by Its Tools", category:"التَّشْبِيه",
+      concepts:[
+        "المُرْسَل: مَا ذُكِرَتْ فِيهِ أَدَاةُ التَّشْبِيه",
+        "المُؤَكَّد: مَا حُذِفَتْ فِيهِ أَدَاةُ التَّشْبِيه",
+        "البَلِيغ: مَا حُذِفَ فِيهِ الأَدَاةُ وَوَجْهُ الشَّبَه مَعًا",
+        "مِثَالُ المُرْسَل: ﴿ثُمَّ قَسَتْ قُلُوبُكُم مِّن بَعْدِ ذَٰلِكَ فَهِيَ كَالْحِجَارَةِ أَوْ أَشَدُّ قَسْوَةً﴾ (٢:٧٤)",
+        "مِثَالُ المُؤَكَّد: ﴿هُنَّ لِبَاسٌ لَّكُمْ وَأَنتُمْ لِبَاسٌ لَّهُنَّ﴾ (٢:١٨٧)"
+      ],
+      arabicExample:"مُرْسَل: ﴿ثُمَّ قَسَتْ قُلُوبُكُم... كَالْحِجَارَةِ﴾ (٢:٧٤) | مُؤَكَّد: ﴿هُنَّ لِبَاسٌ لَّكُمْ﴾ (٢:١٨٧)",
+      englishDetail:"Removing the tool makes the comparison stronger, because the listener must accept the likeness as a fact."
+    },
+    {
+      title:"التَّشْبِيهُ الضِّمْنِي", subtitle:"Comparison Implied Inside a Sentence", category:"التَّشْبِيه",
+      concepts:[
+        "التَّشْبِيهُ الضِّمْنِيّ: أَنْ يَكُونَ التَّشْبِيهُ فِي مَعْنَى الكَلَامِ وَلَيْسَ بِلَفْظٍ صَرِيح",
+        "مِثَالُ الكِتَاب: ﴿وَاغْضُضْ مِن صَوْتِكَ إِنَّ أَنكَرَ الْأَصْوَاتِ لَصَوْتُ الْحَمِيرِ﴾ (٣١:١٩)"
+      ],
+      arabicExample:"﴿وَاغْضُضْ مِن صَوْتِكَ إِنَّ أَنكَرَ الْأَصْوَاتِ لَصَوْتُ الْحَمِيرِ﴾ (٣١:١٩)",
+      englishDetail:"The comparison sits inside the meaning of the sentence without a comparison tool in the wording."
+    }
+  ],
+  extraQuiz:[
+    {
+      arQ:"في قوله تعالى: ﴿إِنَّمَا الْبَيْعُ مِثْلُ الرِّبَا﴾ — ما نوع التَّشْبِيه؟",
+      enSub:"Which kind of simile is ﴿إِنَّمَا الْبَيْعُ مِثْلُ الرِّبَا﴾?",
+      choices:[
+        {ar:"تَشْبِيهٌ مَقْلُوب", en:"Reversed simile"},
+        {ar:"تَشْبِيهٌ مُجْمَل", en:"Undetailed simile"},
+        {ar:"تَشْبِيهٌ بَلِيغ", en:"Eloquent simile"},
+        {ar:"تَشْبِيهٌ ضِمْنِيّ", en:"Implied simile"}
+      ],
+      correctIdx:0,
+      explanation:"The standard comparison would be the trade is like usury; the verse reverses the direction so that the sale is treated as the standard."
+    },
+    {
+      arQ:"﴿مَثَلُ الَّذِينَ حُمِّلُوا التَّوْرَاةَ ثُمَّ لَمْ يَحْمِلُوهَا كَمَثَلِ الْحِمَارِ يَحْمِلُ أَسْفَارًا﴾ — أَيُّ نَوْعٍ؟",
+      enSub:"What kind of simile is ﴿مَثَلُ الَّذِينَ حُمِّلُوا التَّوْرَاةَ... كَمَثَلِ الْحِمَارِ يَحْمِلُ أَسْفَارًا﴾?",
+      choices:[
+        {ar:"تَشْبِيهُ التَّمْثِيل", en:"Tamthīl: a whole scene likened to another"},
+        {ar:"تَشْبِيهُ المُفْرَد بِالمُفْرَد", en:"Single to single"},
+        {ar:"تَشْبِيهُ الجَمْع", en:"Plural comparison"},
+        {ar:"تَشْبِيهٌ مُرْسَل", en:"Mursal (only the tool)"}
+      ],
+      correctIdx:0,
+      explanation:"The whole condition of carrying the Torah without understanding is compared to a donkey carrying books: a compound image, which makes it tamthīl."
+    },
+    {
+      arQ:"ما المُرْسَلُ مِنْ أَقْسَامِ التَّشْبِيه بِاعْتِبَارِ الأَدَاة؟",
+      enSub:"What is a mursal simile by the tool?",
+      choices:[
+        {ar:"مَا ذُكِرَتْ فِيهِ أَدَاةُ التَّشْبِيه", en:"The comparison tool is stated"},
+        {ar:"مَا حُذِفَتْ فِيهِ الأَدَاة", en:"The tool is omitted"},
+        {ar:"مَا حُذِفَ فِيهِ الأَدَاةُ وَوَجْهُ الشَّبَه", en:"Both tool and shared feature omitted"},
+        {ar:"مَا لَا وَجْهَ لَهُ", en:"A simile with no shared feature"}
+      ],
+      correctIdx:0,
+      explanation:"Mursal means the tool is present, as in «كَالْحِجَارَةِ». Mu'akkad has the tool removed; baligh has both tool and shared feature removed."
+    },
+    {
+      arQ:"﴿هُنَّ لِبَاسٌ لَّكُمْ وَأَنتُمْ لِبَاسٌ لَّهُنَّ﴾ — أَيُّ أَقْسَامِ التَّشْبِيهِ؟",
+      enSub:"What simile kind is ﴿هُنَّ لِبَاسٌ لَّكُمْ﴾?",
+      choices:[
+        {ar:"مُؤَكَّد (بِحَذْفِ الأَدَاة)", en:"Muʾakkad (tool omitted)"},
+        {ar:"مُرْسَل (بِذِكْرِ الأَدَاة)", en:"Mursal (tool stated)"},
+        {ar:"تَمْثِيل", en:"Tamthīl"},
+        {ar:"تَشْبِيهٌ مَقْلُوب", en:"Reversed simile"}
+      ],
+      correctIdx:0,
+      explanation:"There is no kāf or ka'anna, so the tool is omitted: that is muʾakkad."
+    },
+    {
+      arQ:"﴿وَاغْضُضْ مِن صَوْتِكَ إِنَّ أَنكَرَ الْأَصْوَاتِ لَصَوْتُ الْحَمِيرِ﴾ — هَذَا تَشْبِيهٌ مِنْ نَوْعِ؟",
+      enSub:"What type of comparison is ﴿وَاغْضُضْ مِن صَوْتِكَ إِنَّ أَنكَرَ الْأَصْوَاتِ لَصَوْتُ الْحَمِيرِ﴾?",
+      choices:[
+        {ar:"تَشْبِيهٌ ضِمْنِيّ", en:"Implied comparison"},
+        {ar:"تَشْبِيهٌ مَقْلُوب", en:"Reversed simile"},
+        {ar:"تَشْبِيهٌ تَمْثِيلِيّ", en:"Tamthīl"},
+        {ar:"تَشْبِيهٌ مُجْمَل", en:"Undetailed simile"}
+      ],
+      correctIdx:0,
+      explanation:"The comparison is held inside the meaning of the sentence, not stated with a tool: that is the implied comparison."
+    }
+  ]
+},
+
+/* ---------- LEVEL 7 (Bayān — majāz) — additions ---------- */
+{
+  id:7,
+  extraCards:[
+    {
+      title:"الاسْتِعَارَةُ المُجَرَّدَة والمُطْلَقَة", subtitle:"Metaphor Stripped Bare or Left Open", category:"المَجَاز",
+      concepts:[
+        "المُجَرَّدَة: مَا ذُكِرَ فِيهَا مَا يُلَائِمُ المُشَبَّهَ بِهِ، فَتُسَمَّى مُجَرَّدَة لِأَنَّهَا تَجَرَّدَتْ عَنِ المُلَائِم",
+        "المُطْلَقَة: مَا لَمْ يُذْكَرْ فِيهَا مُلَائِمُ المُشَبَّهِ وَلَا المُشَبَّهِ بِهِ",
+        "مِثَالُ المُجَرَّدَة (الكِتَاب، ص.١٣٩): ﴿قُلْ إِنَّنِي هَدَانِي رَبِّي إِلَىٰ صِرَاطٍ مُّسْتَقِيمٍ دِينًا قِيَمًا﴾ (٦:١٦١)",
+        "مِثَالُ المُطْلَقَة (الكِتَاب، ص.١٤٠): ﴿يَنقُضُونَ عَهْدَ اللَّهِ﴾ (٢:٢٧)"
+      ],
+      arabicExample:"مُجَرَّدَة: ﴿صِرَاطٍ مُّسْتَقِيمٍ دِينًا قِيَمًا﴾ (٦:١٦١) | مُطْلَقَة: ﴿يَنقُضُونَ عَهْدَ اللَّهِ﴾ (٢:٢٧)",
+      englishDetail:"The metaphor's extra wording tells the listener which way to read it. When the metaphor is stripped of such support it can be read more freely."
+    },
+    {
+      title:"الاسْتِعَارَةُ المُرَشَّحَة", subtitle:"Metaphor Built Up with Matching Terms", category:"المَجَاز",
+      concepts:[
+        "المُرَشَّحَة: مَا ذُكِرَ فِيهَا مَا يُلَائِمُ المُشَبَّهَ بِهِ",
+        "مِثَالُ المُرَشَّحَة (الكِتَاب): ﴿أُولَٰئِكَ الَّذِينَ اشْتَرَوُا الضَّلَالَةَ بِالْهُدَىٰ فَمَا رَبِحَت تِّجَارَتُهُمْ﴾ (٢:١٦) — الشِّرَاءُ وَالرِّبْحُ مُلَائِمَانِ لِلضَّلَالَةِ وَالهُدَى عَلَى سَبِيل الاسْتِعَارَة"
+      ],
+      arabicExample:"﴿أُولَٰئِكَ الَّذِينَ اشْتَرَوُا الضَّلَالَةَ بِالْهُدَىٰ فَمَا رَبِحَت تِّجَارَتُهُمْ﴾ (٢:١٦)",
+      englishDetail:"A rashḥ keeps the metaphor going with more trade-words. This adds depth, so the metaphor feels fully worked out."
+    },
+    {
+      title:"الاسْتِعَارَةُ المَكْنِيَّة", subtitle:"Implied Metaphor: The Hidden Object", category:"المَجَاز",
+      concepts:[
+        "المَكْنِيَّة: مَا حُذِفَ فِيهَا المُشَبَّهُ بِهِ وَذُكِرَ شَيْءٌ مِنْ لَوَازِمِهِ",
+        "مِثَالُ المَكْنِيَّة (الكِتَاب، ص.١٣٤): ﴿وَاعْتَصِمُوا بِحَبْلِ اللَّهِ﴾ (٣:١٠٣) — الحَبْلُ اسْتُعِيرَ لِلدِّينِ وَلَمْ يُصَرَّحْ بِهِ",
+        "مِثَالُ المَكْنِيَّة (الكِتَاب، ص.١٣٤): ﴿فَمَا بَكَتْ عَلَيْهِمُ السَّمَاءُ وَالْأَرْضُ﴾ (٤٤:٢٩) — البُكَاءُ اسْتُعِيرَ لِلحَالِ"
+      ],
+      arabicExample:"﴿وَاعْتَصِمُوا بِحَبْلِ اللَّهِ﴾ (٣:١٠٣)",
+      englishDetail:"In makniyya the image is hidden. Only one of its features appears, so the listener supplies the missing piece."
+    },
+    {
+      title:"الاسْتِعَارَةُ التَّبَعِيَّة", subtitle:"Metaphor in a Verb, Particle, or Adjective", category:"المَجَاز",
+      concepts:[
+        "التَّبَعِيَّة: إِذَا كَانَتِ الاسْتِعَارَةُ فِي فِعْلٍ أَوْ حَرْفٍ أَوْ اسْمٍ مُشْتَقّ",
+        "مِثَالُ التَّبَعِيَّة (الكِتَاب، ص.١٣٥): ﴿وَإِذَا الْكَوَاكِبُ انتَثَرَتْ﴾ (٨٢:٢) — الانْتِثَارُ اسْتُعِيرَ لِلانْتِشَارِ",
+        "مِثَالُ التَّبَعِيَّة فِي الحَرْف (الكِتَاب، ص.١٣٦): ﴿وَلَأُصَلِّبَنَّكُمْ فِي جُذُوعِ النَّخْلِ﴾ (٢٠:٧١) — «فِي» بِمَعْنَى الاسْتِعْلَاء"
+      ],
+      arabicExample:"﴿وَإِذَا الْكَوَاكِبُ انتَثَرَتْ﴾ (٨٢:٢) | ﴿وَلَأُصَلِّبَنَّكُمْ فِي جُذُوعِ النَّخْلِ﴾ (٢٠:٧١)",
+      englishDetail:"Tabaʿiyya borrows the action or particle rather than the noun. The metaphor is carried by the verb or the preposition."
+    },
+    {
+      title:"المَجَازُ المُرْسَلُ: عَلَاقَاتُه", subtitle:"Relations That Allow a Loose Metonymy", category:"المَجَاز",
+      concepts:[
+        "السَّبَبِيَّة: ذِكْرُ السَّبَبِ وَإِرَادَةُ المُسَبَّب: ﴿وَيُنَزِّلُ لَكُم مِّنَ السَّمَاءِ رِزْقًا﴾ (٤٠:١٣) — الرِّزْقُ المُرَادُ بِهِ المَطَر",
+        "المُسَبَّبِيَّة: ذِكْرُ المُسَبَّبِ وَإِرَادَةُ السَّبَب: ﴿وَسَارِعُوا إِلَىٰ مَغْفِرَةٍ مِّن رَّبِّكُمْ وَجَنَّةٍ﴾ (٣:١٣٣) — الجَنَّةُ المُرَادُ بِهَا العَمَلُ المُوصِل",
+        "الجُزْئِيَّة: ﴿فَتَحْرِيرُ رَقَبَةٍ﴾ (٤:٩٢) — ذِكْرُ الجُزْءِ وَإِرَادَةُ الكُلّ",
+        "الكُلِّيَّة: ﴿قُلْ... وَجْهِيَ لِلَّهِ﴾ (٣:٢٠) — ذِكْرُ الكُلِّ وَإِرَادَةُ الجُزْءِ",
+        "اعْتِبَارُ مَا كَانَ: ﴿وَأَتُوا الْيَتَامَىٰ أَمْوَالَهُمْ﴾ (٤:٢) — المُرَادُ بِالْيَتَامَى البَالِغُون",
+        "اعْتِبَارُ مَا يَكُون: ﴿إِنِّي أَرَانِي أَعْصِرُ خَمْرًا﴾ (١٢:٣٦) — المُرَادُ العِنَبُ الَّذِي يَصِيرُ خَمْرًا",
+        "الحَالِيَّة: ﴿فَفِي رَحْمَةِ اللَّهِ هُمْ فِيهَا خَالِدُونَ﴾ (٣:١٠٧) — المُرَادُ بِالرَّحْمَةِ الجَنَّة",
+        "المَحَلِّيَّة: ﴿فَلْيَدْعُ نَادِيَهُ﴾ (٩٦:١٧) — ذِكْرُ المَحَلِّ وَإِرَادَةُ الحَال فِيه",
+        "الآلِيَّة: ﴿وَاجْعَل لِّي لِسَانَ صِدْقٍ فِي الْآخِرِينَ﴾ (٢٦:٨٤) — المُرَادُ بِاللِّسَانِ الذِّكْرُ الحَسَن"
+      ],
+      arabicExample:"السَّبَبِيَّة: ﴿وَيُنَزِّلُ لَكُم مِّنَ السَّمَاءِ رِزْقًا﴾ (٤٠:١٣) | الجُزْئِيَّة: ﴿فَتَحْرِيرُ رَقَبَةٍ﴾ (٤:٩٢)",
+      englishDetail:"Majāz mursal keeps a relation between the stated word and the intended meaning. Each relation has its own name and example."
+    }
+  ],
+  extraQuiz:[
+    {
+      arQ:"ما الفرق بين الاستعارة المُجَرَّدَة والمُطْلَقَة؟",
+      enSub:"Mujarrada vs Muṭlaqa.",
+      choices:[
+        {ar:"المُجَرَّدَةُ فِيهَا مُلَائِمُ المُشَبَّهِ بِهِ، وَالمُطْلَقَةُ لَا تَحْمِلُ مُلَائِمًا لِلْمُشَبَّهِ وَلَا لِلْمُشَبَّهِ بِه", en:"Mujarrada has a term fitting the image; muṭlaqa has neither"},
+        {ar:"المُجَرَّدَةُ بِلَا تَشْبِيه", en:"Mujarrada has no comparison"},
+        {ar:"المُطْلَقَةُ فِي الشِّعْرِ فَقَط", en:"Muṭlaqa is only in poetry"},
+        {ar:"هُمَا مُتَرَادِفَان", en:"They are synonyms"}
+      ],
+      correctIdx:0,
+      explanation:"Mujarrada keeps a term fitting the image, while muṭlaqa keeps neither term. Both are still metaphors."
+    },
+    {
+      arQ:"في ﴿أُولَٰئِكَ الَّذِينَ اشْتَرَوُا الضَّلَالَةَ بِالْهُدَىٰ فَمَا رَبِحَت تِّجَارَتُهُمْ﴾ — أَيُّ اسْتِعَارَةٍ؟",
+      enSub:"Which metaphor is ﴿الَّذِينَ اشْتَرَوُا الضَّلَالَةَ... فَمَا رَبِحَت تِّجَارَتُهُمْ﴾?",
+      choices:[
+        {ar:"مُرَشَّحَة", en:"Murashshaḥa: a trade-term supports the image"},
+        {ar:"مُجَرَّدَة", en:"Mujarrada"},
+        {ar:"مُطْلَقَة", en:"Muṭlaqa"},
+        {ar:"تَمْثِيلِيَّة فَقَط", en:"Only tamthīliyya"}
+      ],
+      correctIdx:0,
+      explanation:"«اشتروا» and «ربحت تجارتهم» are terms that fit the trade image: that is murashshaḥa."
+    },
+    {
+      arQ:"﴿وَاعْتَصِمُوا بِحَبْلِ اللَّهِ﴾ — مَا نَوْعُ الاسْتِعَارَة؟",
+      enSub:"What kind of metaphor is ﴿وَاعْتَصِمُوا بِحَبْلِ اللَّهِ﴾?",
+      choices:[
+        {ar:"مَكْنِيَّة", en:"Makniyya: the rope is implied and religion is the target"},
+        {ar:"تَصْرِيحِيَّة", en:"Taṣrīḥiyya"},
+        {ar:"تَبَعِيَّة", en:"Tabaʿiyya"},
+        {ar:"مُرْسَل", en:"Mursal"}
+      ],
+      correctIdx:0,
+      explanation:"The image of a rope is left unnamed and only the supporting verb ʿtaṣimū appears: that is makniyya."
+    },
+    {
+      arQ:"﴿وَإِذَا الْكَوَاكِبُ انتَثَرَتْ﴾ — أَيُّ الاسْتِعَارَاتِ؟",
+      enSub:"What metaphor is ﴿وَإِذَا الْكَوَاكِبُ انتَثَرَتْ﴾?",
+      choices:[
+        {ar:"تَبَعِيَّة (فِي الفِعْل)", en:"Tabaʿiyya (in the verb)"},
+        {ar:"مَكْنِيَّة", en:"Makniyya"},
+        {ar:"مُرْسَل", en:"Mursal"},
+        {ar:"تَمْثِيلِيَّة", en:"Tamthīliyya"}
+      ],
+      correctIdx:0,
+      explanation:"«انتثرت» is the verb carrying the metaphor: scattering of things borrowed to describe the stars falling apart."
+    },
+    {
+      arQ:"﴿وَأَتُوا الْيَتَامَىٰ أَمْوَالَهُمْ﴾ — ما عَلَاقَةُ المَجَاز؟",
+      enSub:"Which relation is in ﴿وَأَتُوا الْيَتَامَىٰ أَمْوَالَهُمْ﴾?",
+      choices:[
+        {ar:"اعْتِبَارُ مَا كَانَ", en:"Relation of what was (they were orphans once)"},
+        {ar:"السَّبَبِيَّة", en:"Causal relation"},
+        {ar:"الكُلِّيَّة", en:"Whole for part"},
+        {ar:"الحَالِيَّة", en:"Locational relation"}
+      ],
+      correctIdx:0,
+      explanation:"The orphans are called «yatāmā» after they reach adulthood and their property is returned: the relation is iʿtibār mā kāna."
+    },
+    {
+      arQ:"﴿فَتَحْرِيرُ رَقَبَةٍ﴾ — أَيُّ عَلَاقَةٍ؟",
+      enSub:"Which relation is in ﴿فَتَحْرِيرُ رَقَبَةٍ﴾?",
+      choices:[
+        {ar:"الجُزْئِيَّة", en:"Part (the neck) for the whole person"},
+        {ar:"الكُلِّيَّة", en:"Whole for part"},
+        {ar:"السَّبَبِيَّة", en:"Causal"},
+        {ar:"المَحَلِّيَّة", en:"Locational"}
+      ],
+      correctIdx:0,
+      explanation:"The neck stands for the whole person, which is the part-for-whole relation (juzʾiyya)."
+    }
+  ]
+},
+
+/* ---------- LEVEL 8 (Bayān — kināya) — additions ---------- */
+{
+  id:8,
+  extraCards:[
+    {
+      title:"الكِنَايَةُ عَنِ النِّسْبَة والصِّفَة", subtitle:"Kināya Pointing to a Person Without Naming Him", category:"الكِنَايَة",
+      concepts:[
+        "الكِنَايَةُ عَنِ المَوْصُوف: أَنْ يُكَنَّى عَنِ المَوْصُوفِ بِصِفَةٍ خَاصَّةٍ بِهِ دُونَ ذِكْرِه",
+        "الكِنَايَةُ عَنِ الصِّفَة: أَنْ يُكَنَّى عَنِ الصِّفَةِ بِمَا يَلْزَمُهَا",
+        "الكِنَايَةُ عَنِ النِّسْبَة: أَنْ يُكَنَّى عَنِ الإِسْنَادِ بِذِكْرِ المَوْصُوفِ بِغَيْرِ تَصْرِيحٍ بِالنِّسْبَة",
+        "مِثَالُ الكِنَايَةِ عَنِ النِّسْبَة (الكِتَاب، ص.١٤٦): ﴿قَالَتْ رَبِّ أَنَّىٰ يَكُونُ لِي وَلَدٌ وَلَمْ يَمْسَسْنِي بَشَرٌ﴾ (٣:٤٧)"
+      ],
+      arabicExample:"﴿قَالَتْ رَبِّ أَنَّىٰ يَكُونُ لِي وَلَدٌ وَلَمْ يَمْسَسْنِي بَشَرٌ﴾ (٣:٤٧)",
+      englishDetail:"Kināya can point to a person, a quality, or a relation without stating them outright. The listener builds the picture from the clue."
+    },
+    {
+      title:"الكِنَايَةُ عَنِ الحَاجَةِ وَالحَدَثِ", subtitle:"Kināya for the Body's Needs and Acts", category:"الكِنَايَة",
+      concepts:[
+        "كِنَايَةٌ عَنْ قَضَاءِ الحَاجَةِ (خارج الكتاب): ﴿أَوْ جَاءَ أَحَدٌ مِّنكُم مِّن الْغَائِطِ﴾ (٤:٤٣)",
+        "كِنَايَةٌ عَنِ الجِمَاع (الكِتَاب، ص.١٤٦): ﴿لَمْ يَمْسَسْنِي بَشَرٌ﴾ (٣:٤٧)",
+        "كِنَايَةٌ عَنِ الغَضَب وَالنَّدَم: ﴿فَأَصْبَحَ يُقَلِّبُ كَفَّيْهِ عَلَىٰ مَا أَنفَقَ فِيهَا﴾ (١٨:٤٢) — تَقْلِيبُ الكَفَّيْنِ كِنَايَةٌ عَنِ النَّدَم"
+      ],
+      arabicExample:"﴿فَأَصْبَحَ يُقَلِّبُ كَفَّيْهِ عَلَىٰ مَا أَنفَقَ فِيهَا﴾ (١٨:٤٢)",
+      englishDetail:"Some kināyāt are modest in speech: they say the less direct thing to avoid offense or to express emotion through an image."
+    },
+    {
+      title:"الكِنَايَةُ الخَفِيَّة والوَاضِحَة", subtitle:"Clear vs Subtle Kināya", category:"الكِنَايَة",
+      concepts:[
+        "الكِنَايَةُ الوَاضِحَة: القَرِينَةُ ظَاهِرَةٌ وَالمَعْنَى المَقْصُودُ بَيِّن",
+        "الكِنَايَةُ الخَفِيَّة: القَرِينَةُ خَفِيَّةٌ وَتَحْتَاجُ إِلَى تَأَمُّل",
+        "الرَّمْز: كِنَايَةٌ خَفِيَّةٌ عَلَى صُورَةِ إِشَارَةٍ",
+        "التَّلْوِيح: كِنَايَةٌ مُجْمَلَةٌ بِكَلَامٍ بَعِيدٍ"
+      ],
+      arabicExample:"وَاضِحَة: ﴿لَمْ يَمْسَسْنِي بَشَرٌ﴾ | خَفِيَّة: ﴿كَانَا يَأْكُلَانِ الطَّعَامَ﴾ (٥:٧٥)",
+      englishDetail:"The clearer the clue, the more direct the kināya. A hidden clue requires the reader to reflect before reaching the intended meaning."
+    },
+    {
+      title:"التَّعْرِيض", subtitle:"Hinting at a Meaning Indirectly", category:"الكِنَايَة",
+      concepts:[
+        "التَّعْرِيض: أَنْ يُقْصَدَ بِالكَلَامِ غَيْرُ المُخَاطَبِ أَوْ مَعْنًى غَيْرُ صَرِيح، تَنْبِيهًا عَلَى المَقْصُود",
+        "مِثَالُ التَّعْرِيض (الكِتَاب، ص.١٤٩): ﴿وَلَقَدْ أُوحِيَ إِلَيْكَ وَإِلَى الَّذِينَ مِن قَبْلِكَ لَئِنْ أَشْرَكْتَ لَيَحْبَطَنَّ عَمَلُكَ﴾ (٣٩:٦٥) — الخِطَابُ لِلنَّبِيِّ وَالمَقْصُودُ غَيْرُه"
+      ],
+      arabicExample:"﴿لَئِنْ أَشْرَكْتَ لَيَحْبَطَنَّ عَمَلُكَ﴾ (٣٩:٦٥)",
+      englishDetail:"Taʿrīḍ speaks to one person while meaning another. The warning is clear to the intended listener without being said outright."
+    }
+  ],
+  extraQuiz:[
+    {
+      arQ:"في ﴿وَلَقَدْ أُوحِيَ إِلَيْكَ... لَئِنْ أَشْرَكْتَ لَيَحْبَطَنَّ عَمَلُكَ﴾ — مَا الأُسْلُوب؟",
+      enSub:"What device is in ﴿لَئِنْ أَشْرَكْتَ لَيَحْبَطَنَّ عَمَلُكَ﴾ addressed to the Prophet?",
+      choices:[
+        {ar:"التَّعْرِيض", en:"Taʿrīḍ: addressed to one, aimed at others"},
+        {ar:"الاسْتِعَارَة", en:"Metaphor"},
+        {ar:"الطِّبَاق", en:"Antithesis"},
+        {ar:"القَصْر", en:"Restriction"}
+      ],
+      correctIdx:0,
+      explanation:"The Prophet is addressed while the warning is for those who might associate partners with God. That is taʿrīḍ."
+    },
+    {
+      arQ:"﴿فَأَصْبَحَ يُقَلِّبُ كَفَّيْهِ عَلَىٰ مَا أَنفَقَ فِيهَا﴾ — مَا الكِنَايَةُ عَنْه؟",
+      enSub:"What does ﴿يُقَلِّبُ كَفَّيْهِ﴾ stand for?",
+      choices:[
+        {ar:"النَّدَم", en:"Regret"},
+        {ar:"الكَرَم", en:"Generosity"},
+        {ar:"الغِنَى", en:"Wealth"},
+        {ar:"الحِرْص", en:"Greed"}
+      ],
+      correctIdx:0,
+      explanation:"Turning the hands over is a visible sign of regret. The kināya points to regret, not to the act of turning."
+    },
+    {
+      arQ:"ما الفرقُ بَيْنَ التَّعْرِيضِ والكِنَايَة؟",
+      enSub:"Taʿrīḍ vs Kināya.",
+      choices:[
+        {ar:"التَّعْرِيضُ قَدْ يُقْصَدُ بِهِ غَيْرُ المُخَاطَب، والكِنَايَةُ تُثْبِتُ المَعْنَى المَقْصُودَ لِلمُخَاطَب", en:"Taʿrīḍ may aim at a non-addressee; kināya states the intended meaning to the addressee"},
+        {ar:"هُمَا مُتَرَادِفَان", en:"They are synonyms"},
+        {ar:"التَّعْرِيضُ فِي الشِّعْرِ فَقَط", en:"Taʿrīḍ only in poetry"},
+        {ar:"الكِنَايَةُ لَا تَكُونُ إِلَّا فِي الأَعْلَام", en:"Kināya only applies to proper names"}
+      ],
+      correctIdx:0,
+      explanation:"Taʿrīḍ often points past the addressee to someone else. Kināya concerns the intended meaning being understood by the listener."
+    },
+    {
+      arQ:"﴿لَمْ يَمْسَسْنِي بَشَرٌ﴾ — أَيُّ كِنَايَة؟",
+      enSub:"What kināya is ﴿لَمْ يَمْسَسْنِي بَشَرٌ﴾?",
+      choices:[
+        {ar:"كِنَايَةٌ عَنِ الجِمَاع", en:"Kināya for the act of intimacy"},
+        {ar:"كِنَايَةٌ عَنِ المَوْصُوف", en:"Kināya for the one described"},
+        {ar:"كِنَايَةٌ عَنِ الغَضَب", en:"Kināya for anger"},
+        {ar:"كِنَايَةٌ عَنِ السَّفَر", en:"Kināya for travel"}
+      ],
+      correctIdx:0,
+      explanation:"The book uses this verse as kināya ʿan al-nisba: the touch is not stated, but the clue points to the act of intimacy."
+    }
+  ]
+},
+
+/* ---------- LEVEL 10 (Maʿānī — dhikr/ḥadhf) — additions ---------- */
+{
+  id:10,
+  extraCards:[
+    {
+      title:"حَذْفُ الفَاعِل والمَفْعُول والخَبَر", subtitle:"Omitting the Subject, Object, or Predicate", category:"الحَذْف",
+      concepts:[
+        "حَذْفُ الفَاعِل: ﴿كَلَّا إِذَا بَلَغَتِ التَّرَاقِيَ﴾ (٧٥:٢٦) — أَيْ: إِذَا بَلَغَتِ النَّفْسُ التَّرَاقِيَ",
+        "حَذْفُ المَفْعُول: ﴿فَذُوقُوا الْعَذَابَ بِمَا نَسِيتُمْ لِقَاءَ يَوْمِكُمْ هَٰذَا﴾ (٣٢:١٤) — المَحْذُوفُ مَفْعُولُ «نَسِيتُم»",
+        "حَذْفُ الخَبَر: ﴿أُكُلُهَا دَائِمٌ وَظِلُّهَا﴾ (١٣:٣٥) — أَيْ: أُكُلُهَا دَائِمٌ وَظِلُّهَا كَذَلِك",
+        "حَذْفُ المُضَاف: ﴿حَتَّىٰ إِذَا فُتِحَتْ يَأْجُوجُ وَمَأْجُوجُ﴾ (٢١:٩٦) — أَيْ: سَدُّ يَأْجُوج"
+      ],
+      arabicExample:"﴿كَلَّا إِذَا بَلَغَتِ التَّرَاقِيَ﴾ (٧٥:٢٦) | ﴿أُكُلُهَا دَائِمٌ وَظِلُّهَا﴾ (١٣:٣٥)",
+      englishDetail:"Omission is a deliberate silence. The mind supplies the missing word from context, and it often reads more vividly than the full wording."
+    },
+    {
+      title:"حَذْفُ الجُمْلَة وَجَوَابِ القَسَم", subtitle:"Omitting a Whole Clause", category:"الحَذْف",
+      concepts:[
+        "حَذْفُ الجُمْلَة: ﴿فَأَرْسِلُونِ * يُوسُفُ أَيُّهَا الصِّدِّيقُ﴾ (١٢:٤٥–٤٦) — أَيْ: فَأَرْسَلُوهُ فَأَتَاهُ وَقَال",
+        "حَذْفُ جَوَابِ القَسَم: ﴿وَالنَّازِعَاتِ غَرْقًا * وَالنَّاشِطَاتِ نَشْطًا * وَالسَّابِحَاتِ سَبْحًا﴾ (٧٩:١–٣) — الجَوَابُ مَحْذُوفٌ تَقْدِيرُهُ: لَتُبْعَثُنَّ",
+        "حَذْفُ المُضَافِ إِلَيْه: ﴿وَلِلَّهِ الْأَمْرُ مِن قَبْلُ وَمِن بَعْدُ﴾ (٣٠:٤) — أَيْ: مِنْ قَبْلِ كُلِّ شَيْءٍ وَبَعْدِه"
+      ],
+      arabicExample:"﴿وَالنَّازِعَاتِ غَرْقًا * وَالنَّاشِطَاتِ نَشْطًا * وَالسَّابِحَاتِ سَبْحًا﴾ (٧٩:١–٣) (جَوَابُ القَسَم مَحْذُوف)",
+      englishDetail:"Whole clauses may be dropped when context makes them obvious. In the oath verses the answer to the oath is omitted and implied."
+    },
+    {
+      title:"الإِيجَاز بِالحَذْفِ وَالقَصْر", subtitle:"Brevity Through Omission", category:"الإِيجَاز",
+      concepts:[
+        "الإِيجَاز بِالحَذْف: حَذْفُ جُزْءٍ مِنَ الكَلَامِ لِقَرِينَةٍ دَالَّةٍ عَلَيْه",
+        "الإِيجَاز بِالقَصْر: أَلْفَاظٌ قَلِيلَةٌ تَحْمِلُ مَعَانِيَ كَثِيرَة بِطَرِيقِ القَصْر",
+        "مِثَالُ الإِيجَازِ بِالحَذْف: ﴿وَلَكُمْ فِي الْقِصَاصِ حَيَاةٌ﴾ (٢:١٧٩) — الجُمْلَةُ مُوجَزَةٌ جِدًّا وَمَعْنَاهَا وَاسِعٌ (أَيْ: مَنْ هَمَّ بِالقَتْلِ عَرَفَ العِقَاب فَاحْتَرَم حَيَاةَ الآخَرِين)"
+      ],
+      arabicExample:"﴿وَلَكُمْ فِي الْقِصَاصِ حَيَاةٌ﴾ (٢:١٧٩)",
+      englishDetail:"Brevity conveys wide meaning with few words. The Qurʾān's wording on retaliation is a classic example of short, rich phrasing."
+    }
+  ],
+  extraQuiz:[
+    {
+      arQ:"في ﴿كَلَّا إِذَا بَلَغَتِ التَّرَاقِيَ﴾ — أَيُّ الحَذْفِ؟",
+      enSub:"What is omitted in ﴿كَلَّا إِذَا بَلَغَتِ التَّرَاقِيَ﴾?",
+      choices:[
+        {ar:"الفَاعِل", en:"The subject (النفس)"},
+        {ar:"الخَبَر", en:"The predicate"},
+        {ar:"المَفْعُول", en:"The object"},
+        {ar:"المُضَاف", en:"The annexed noun"}
+      ],
+      correctIdx:0,
+      explanation:"The subject of «بلغت» is the soul, which is understood from the context of death."
+    },
+    {
+      arQ:"في ﴿وَالنَّازِعَاتِ غَرْقًا﴾ — مَا المَحْذُوف؟",
+      enSub:"What is omitted in the oath ﴿وَالنَّازِعَاتِ غَرْقًا﴾?",
+      choices:[
+        {ar:"جَوَابُ القَسَم", en:"The answer to the oath"},
+        {ar:"المُبْتَدَأ", en:"The subject of a sentence"},
+        {ar:"الحَال", en:"The circumstance"},
+        {ar:"التَّمْيِيز", en:"The specification"}
+      ],
+      correctIdx:0,
+      explanation:"The oath is followed by an omitted answer, which the context implies (resurrection)."
+    },
+    {
+      arQ:"﴿أُكُلُهَا دَائِمٌ وَظِلُّهَا﴾ — أَيُّ الحَذْفِ؟",
+      enSub:"Which element is dropped in ﴿أُكُلُهَا دَائِمٌ وَظِلُّهَا﴾?",
+      choices:[
+        {ar:"الخَبَر بَعْدَ وَظِلُّهَا", en:"The predicate after the second subject"},
+        {ar:"المَفْعُول بِهِ", en:"The direct object"},
+        {ar:"الحَرْف", en:"A particle"},
+        {ar:"الفَاعِل", en:"The subject"}
+      ],
+      correctIdx:0,
+      explanation:"The predicate «كذلك» is omitted and understood, so the sentence stays brief."
+    },
+    {
+      arQ:"﴿وَلَكُمْ فِي الْقِصَاصِ حَيَاةٌ﴾ — هَذَا مِثَالٌ عَلَى؟",
+      enSub:"Which principle does ﴿وَلَكُمْ فِي الْقِصَاصِ حَيَاةٌ﴾ show?",
+      choices:[
+        {ar:"الإِيجَاز بِالحَذْفِ وَاتِّسَاعُ المَعْنَى", en:"Brevity with wide meaning"},
+        {ar:"التَّشْبِيه", en:"Simile"},
+        {ar:"الاسْتِعَارَة", en:"Metaphor"},
+        {ar:"الجِنَاس", en:"Paronomasia"}
+      ],
+      correctIdx:0,
+      explanation:"Few words carry a broad principle: retaliation protects life."
+    }
+  ]
+},
+
+/* ---------- LEVEL 12 (Bayān — majāz mursal/ʿaqlī) — additions ---------- */
+{
+  id:12,
+  extraCards:[
+    {
+      title:"المَجَازُ العَقْلِيّ: أَمْثِلَتُه", subtitle:"Rational Figure: More Examples", category:"المَجَاز العَقْلِيّ",
+      concepts:[
+        "المَجَازُ العَقْلِيّ: إِسْنَادُ الفِعْلِ أَوْ مَا فِي مَعْنَاهُ إِلَى غَيْرِ مَا هُوَ لَهُ فِي الظَّاهِرِ، لِعَلَاقَةٍ مَعَ قَرِينَةٍ مَانِعَةٍ مِنْ إِرَادَةِ الإِسْنَادِ الحَقِيقِيّ",
+        "مِثَالُ الكِتَاب (الإِسْنَاد إِلَى المَفْعُول): ﴿عِيشَةٍ رَاضِيَةٍ﴾ (٦٩:٢١) — الرِّضَا لِصَاحِبِهَا فَأُسْنِدَ إِلَى العَيْش",
+        "مِثَالُ الكِتَاب (الإِسْنَاد إِلَى المُلَابِس): ﴿وَإِذَا تُلِيَتْ عَلَيْهِمْ آيَاتُهُ زَادَتْهُمْ إِيمَانًا﴾ (٨:٢) — الإِيمَانُ لِلمُؤْمِنِينَ وَالزِّيَادَةُ فِيهِمْ",
+        "مِثَالُ الكِتَاب: ﴿فَأَلْقَهُ إِلَيْهِمْ ثُمَّ تَوَلَّ عَنْهُمْ فَانظُرْ مَاذَا يَرْجِعُونَ﴾ (٢٧:٢٨) — الأَمْرُ وَالنَّظَر مِنْ أَحْوَالِ المُخَاطَب"
+      ],
+      arabicExample:"﴿وَإِذَا تُلِيَتْ عَلَيْهِمْ آيَاتُهُ زَادَتْهُمْ إِيمَانًا﴾ (٨:٢)",
+      englishDetail:"In the rational figure the verb is credited to something related to its real doer. The listener must notice that the action belongs elsewhere."
+    },
+    {
+      title:"المَجَازُ العَقْلِيّ فِي الزَّمَان", subtitle:"Attributing Action to Time", category:"المَجَاز العَقْلِيّ",
+      concepts:[
+        "إِسْنَادُ الفِعْلِ إِلَى الزَّمَان: ﴿بَلْ مَكْرُ اللَّيْلِ وَالنَّهَار﴾ (٣٤:٣٣) — المَكْرُ مِنَ النَّاسِ لَا مِنَ الزَّمَان",
+        "مِثَالٌ آخَر: ﴿يَوْمٌ يَجْعَلُ الْوِلْدَانَ شِيبًا﴾ (٧٣:١٧) — الشَّيْبُ يَلْحَقُ النَّاس، فَأُسْنِدَ لِلْيَوْم"
+      ],
+      arabicExample:"﴿يَوْمٌ يَجْعَلُ الْوِلْدَانَ شِيبًا﴾ (٧٣:١٧)",
+      englishDetail:"Time is credited with causing the event. It is a rational figure because the cause is really the events that happen within that time."
+    },
+    {
+      title:"المَجَازُ المُرْسَل: تَمْيِيزُه عَنْ المَجَازِ العَقْلِيّ", subtitle:"Telling Two Figures Apart", category:"المَجَاز العَقْلِيّ",
+      concepts:[
+        "المَجَازُ المُرْسَل: كَلِمَةٌ اسْتُعْمِلَتْ فِي غَيْرِ مَا وُضِعَتْ لَهُ لِعَلَاقَةٍ غَيْرِ المُشَابَهَة",
+        "المَجَازُ العَقْلِيّ: إِسْنَادُ الفِعْلِ إِلَى غَيْرِ فَاعِلِهِ الحَقِيقِيّ",
+        "القَاعِدَة: إِذَا كَانَ التَّغْيِيرُ فِي الكَلِمَةِ فَهُوَ مُرْسَل، وَإِذَا كَانَ فِي الإِسْنَادِ فَهُوَ عَقْلِيّ"
+      ],
+      arabicExample:"مُرْسَل: ﴿فَتَحْرِيرُ رَقَبَةٍ﴾ (٤:٩٢) | عَقْلِيّ: ﴿زَادَتْهُمْ إِيمَانًا﴾ (٨:٢)",
+      englishDetail:"Mursal changes the word; ʿaqlī keeps the word but changes its doer."
+    }
+  ],
+  extraQuiz:[
+    {
+      arQ:"﴿زَادَتْهُمْ إِيمَانًا﴾ — أَيُّ المَجَاز؟",
+      enSub:"Which figure is ﴿زَادَتْهُمْ إِيمَانًا﴾?",
+      choices:[
+        {ar:"المَجَازُ العَقْلِيّ", en:"Rational figure: the verses cause increase"},
+        {ar:"المَجَازُ المُرْسَل", en:"Mursal"},
+        {ar:"الاسْتِعَارَة", en:"Metaphor"},
+        {ar:"الكِنَايَة", en:"Kināya"}
+      ],
+      correctIdx:0,
+      explanation:"The verses are credited with increasing faith, though God is the true cause. The verb is attributed to something other than its true doer."
+    },
+    {
+      arQ:"﴿يَوْمٌ يَجْعَلُ الْوِلْدَانَ شِيبًا﴾ — مَا نَوْعُ المَجَاز؟",
+      enSub:"What figure is ﴿يَوْمٌ يَجْعَلُ الْوِلْدَانَ شِيبًا﴾?",
+      choices:[
+        {ar:"المَجَازُ العَقْلِيّ فِي الزَّمَان", en:"Rational figure: time credited with making children grey"},
+        {ar:"الاسْتِعَارَة المُرَشَّحَة", en:"Murashshaḥa metaphor"},
+        {ar:"الكِنَايَة عَنِ الصِّفَة", en:"Kināya for a quality"},
+        {ar:"الحَقِيقَة", en:"Literal meaning"}
+      ],
+      correctIdx:0,
+      explanation:"The day is credited with making children grey, which really belongs to the events of the day."
+    },
+    {
+      arQ:"﴿فَتَحْرِيرُ رَقَبَةٍ﴾ يُعَدُّ مَجَازًا مِنْ أَيِّ نَوْع؟",
+      enSub:"What type of figure is ﴿فَتَحْرِيرُ رَقَبَةٍ﴾?",
+      choices:[
+        {ar:"مَجَازٌ مُرْسَل (عَلَاقَتُهُ الجُزْئِيَّة)", en:"Mursal with a part-for-whole relation"},
+        {ar:"مَجَازٌ عَقْلِيّ", en:"Rational figure"},
+        {ar:"اسْتِعَارَة", en:"Metaphor"},
+        {ar:"حَقِيقَة", en:"Literal"}
+      ],
+      correctIdx:0,
+      explanation:"The word for the neck is used for the whole person. The word changes, so the figure is mursal."
+    }
+  ]
+}
+];
+
+
+/* ===== FULL-PASS MERGE: extra concept cards + quiz questions ===== */
+(function mergeFullPassAdditions(){
+    // Rotate answer choices so correct answers are spread across A–D.
+    const rotate = (q, shift) => {
+        const n = q.choices.length, s = shift % n;
+        if (!s) return;
+        q.choices = q.choices.map((_, i) => q.choices[(i - s + n) % n]);
+        q.correctIdx = (q.correctIdx + s) % n;
+    };
+    // Top-up questions so every level reaches at least four.
+    EXTRA_LEVELS.push(
+    { id:4, extraQuiz:[
+        { arQ:"مَا التَّنْكِيرُ الَّذِي يُفِيدُ التَّعْظِيم؟", enSub:"When does indefinite (nakira) wording signal magnification?",
+          choices:[
+            {ar:"إِذَا كَانَ المُنَكَّرُ عَظِيمًا جَلِيلًا يَسْتَحِقُّ الإِعْجَاب", en:"When the thing is great and worthy of admiration"},
+            {ar:"إِذَا كَانَ المُنَكَّرُ حَقِيرًا لَا قَدْرَ لَه", en:"When the thing is trivial"},
+            {ar:"إِذَا كَانَ المُنَكَّرُ مَعْلُومًا لِلسَّامِع", en:"When the listener already knows it"},
+            {ar:"إِذَا كَانَ المُنَكَّرُ عَلَمًا", en:"When it is a proper name"} ],
+          correctIdx:0, explanation:"Nakira is used for magnification when the thing described is grand, as in ﴿هُدًى لِلمُتَّقِين﴾ read as immense guidance." },
+        { arQ:"مَا القَصْرُ الإِضَافِيّ؟", enSub:"What is relative restriction (qaṣr iḍāfī)?",
+          choices:[
+            {ar:"قَصْرٌ يَرُدُّ ادِّعَاءً خَاصًّا وَلَيْسَ مُطْلَقًا", en:"A restriction that answers one specific false claim"},
+            {ar:"قَصْرٌ لَا يَقْبَلُ أَيَّ اسْتِثْنَاءٍ فِي الوَاقِع", en:"A restriction with no exceptions at all"},
+            {ar:"قَصْرُ الصِّفَةِ عَلَى المَوْصُوفِ فِي الشِّعْرِ فَقَط", en:"Only in poetry"},
+            {ar:"هُوَ نَفْسُهُ القَصْرُ الحَقِيقِيّ", en:"The same as absolute restriction"} ],
+          correctIdx:0, explanation:"Relative restriction responds to a specific claim, as in ﴿وَمَا مُحَمَّدٌ إِلَّا رَسُول﴾." },
+        { arQ:"أَيُّ أَدَاةٍ تُفِيدُ القَصْرَ بِاسْتِعْمَالِهَا وَحْدَهَا؟", enSub:"Which particle alone expresses restriction?",
+          choices:[
+            {ar:"إِنَّمَا", en:"innamā"},
+            {ar:"قَدْ", en:"qad"},
+            {ar:"لَعَلَّ", en:"laʿalla"},
+            {ar:"كَأَنَّ", en:"kaʾanna"} ],
+          correctIdx:0, explanation:"إِنَّمَا is the dedicated restriction particle among the four methods of qaṣr." }
+    ]},
+    { id:5, extraQuiz:[
+        { arQ:"مَا الفَرْقُ بَيْنَ الفَاءِ والوَاوِ فِي العَطْف؟", enSub:"Fāʾ vs Wāw as conjunctions.",
+          choices:[
+            {ar:"الفَاءُ تَدُلُّ عَلَى التَّعْقِيبِ المُبَاشَر، والوَاوُ عَلَى مُطْلَقِ الجَمْع", en:"Fāʾ = immediate sequence; wāw = general association"},
+            {ar:"الفَاءُ وَالوَاوُ بِمَعْنًى وَاحِد", en:"They mean the same"},
+            {ar:"الوَاوُ تَدُلُّ عَلَى التَّرْتِيبِ بَعْدَ مُهْلَة", en:"Wāw shows sequence after a delay"},
+            {ar:"الفَاءُ لَا تَكُونُ إِلَّا فِي الشِّعْر", en:"Fāʾ is only in poetry"} ],
+          correctIdx:0, explanation:"Fāʾ shows the second follows immediately; wāw only joins without time order." },
+        { arQ:"مَا مِثَالُ إِيجَازِ الحَذْفِ؟", enSub:"Which is an example of brevity by omission?",
+          choices:[
+            {ar:"﴿وَاسْأَلِ القَرْيَة﴾", en:"﴿وَاسْأَلِ القَرْيَة﴾ — the village is implied"},
+            {ar:"﴿وَلَكُمْ فِي الْقِصَاصِ حَيَاةٌ﴾", en:"A verse of brevity by packing meaning"},
+            {ar:"﴿وَالصَّلَاةِ الوُسْطَى﴾", en:"A verse of specific after general"},
+            {ar:"﴿إِنَّمَا المُؤْمِنُونَ إِخْوَة﴾", en:"A verse of restriction"} ],
+          correctIdx:0, explanation:"Ḥadhf leaves out a word that context reveals: ask the people (of the village)." },
+        { arQ:"الإِطْنَابُ الَّذِي لَا فَائِدَةَ فِيهِ يُسَمَّى؟", enSub:"Extra words that add nothing are called?",
+          choices:[
+            {ar:"حَشْو", en:"Ḥashw (padding, a defect)"},
+            {ar:"إِيجَاز", en:"Brevity"},
+            {ar:"مُسَاوَاة", en:"Equality"},
+            {ar:"تَكْرَار", en:"Repetition"} ],
+          correctIdx:0, explanation:"Ṭuwal with a rhetorical purpose is iṭnāb; words that add nothing are ḥashw, which is a defect." }
+    ]},
+    { id:11, extraQuiz:[
+        { arQ:"مَا مِثَالُ تَنْزِيلِ العَالِمِ مَنْزِلَةَ الجَاهِل؟", enSub:"Which is treating the knowing as unknowing?",
+          choices:[
+            {ar:"قَوْلُ القَائِلِ لِمَنْ يُؤْذِي أَبَاهُ: «هَذَا أَبُوك»", en:"Telling someone who hurts his father: ‘This is your father’"},
+            {ar:"قَوْلُ القَائِلِ: الشَّمْسُ طَالِعَة", en:"Stating a plain fact"},
+            {ar:"قَوْلُ القَائِلِ: جَاءَ الأَمِير", en:"Announcing an arrival"},
+            {ar:"قَوْلُ القَائِلِ: أَنَا عَالِم", en:"Claiming knowledge"} ],
+          correctIdx:0, explanation:"The man knows his father, but his conduct shows he is not acting on that knowledge, so he is addressed as if ignorant." },
+        { arQ:"مَتَى يُنَزَّلُ غَيْرُ المُنْكِرِ مَنْزِلَةَ المُنْكِر؟", enSub:"When is a non-denier treated as a denier?",
+          choices:[
+            {ar:"إِذَا لَاحَتْ عَلَيْهِ عَلَامَاتُ الإِنْكَار فَيُؤَكَّدُ لَهُ الخَبَر", en:"When signs of denial appear, so the statement is emphasised"},
+            {ar:"إِذَا كَانَ الخَبَرُ مَعْلُومًا لَهُ مِنْ قَبْل", en:"When he already knows it"},
+            {ar:"إِذَا كَانَ الخَبَرُ شِعْرًا", en:"When the statement is poetry"},
+            {ar:"إِذَا سَأَلَ عَنِ الخَبَر", en:"When he asks about it"} ],
+          correctIdx:0, explanation:"Emphasis is used when a listener shows traces of denial, even if he does not openly deny." },
+        { arQ:"مَا الغَرَضُ مِنْ إِخْرَاجِ الكَلَامِ عَلَى خِلَافِ مُقْتَضَى الظَّاهِر؟", enSub:"Why speak against the expected form?",
+          choices:[
+            {ar:"إِيقَاظُ المُخَاطَبِ وَحَمْلُهُ عَلَى مُقْتَضَى حَالِهِ", en:"To wake the listener and guide him to fit his state"},
+            {ar:"إِطَالَةُ الكَلَام", en:"To lengthen speech"},
+            {ar:"إِخْفَاءُ المَعْنَى", en:"To hide the meaning"},
+            {ar:"التَّكْرَارُ فَقَط", en:"Repetition only"} ],
+          correctIdx:0, explanation:"The deviation is a deliberate tool to bring the listener to the proper response for his situation." }
+    ]},
+    { id:13, extraQuiz:[
+        { arQ:"بِاعْتِبَارِ المَكْنِيِّ عَنْهُ، مَا أَقْسَامُ الكِنَايَة؟", enSub:"Kināya classified by what it refers to.",
+          choices:[
+            {ar:"عَنْ صِفَة، أَوْ عَنْ مَوْصُوف، أَوْ عَنْ نِسْبَة", en:"Of an attribute, of a described person, of a relation"},
+            {ar:"وَاضِحَة وَخَفِيَّة فَقَط", en:"Clear and hidden only"},
+            {ar:"حَقِيقِيَّة وَإِضَافِيَّة", en:"Absolute and relative"},
+            {ar:"لَفْظِيَّة وَمَعْنَوِيَّة", en:"Verbal and semantic"} ],
+          correctIdx:0, explanation:"The book divides kināya by its target: attribute, person, or relation." },
+        { arQ:"«هُوَ كَثِيرُ الرَّمَاد» — مَا المَعْنَى المُرَاد؟", enSub:"What is meant by «هُوَ كَثِيرُ الرَّمَاد»?",
+          choices:[
+            {ar:"الكَرَم", en:"Generosity"},
+            {ar:"البُخْل", en:"Stinginess"},
+            {ar:"الفَقْر", en:"Poverty"},
+            {ar:"الشُّجَاعَة", en:"Courage"} ],
+          correctIdx:0, explanation:"Much ash implies much burning, then cooking, then guests, and therefore generosity. This is taluwīḥ." },
+        { arQ:"مَا التَّعْرِيض؟", enSub:"What is taʿrīḍ?",
+          choices:[
+            {ar:"أَنْ يُقْصَدَ بِالكَلَامِ غَيْرُ المُخَاطَبِ أَوْ مَعْنًى غَيْرُ صَرِيح", en:"Speech aimed at someone other than the addressee, or an indirect meaning"},
+            {ar:"أَنْ يُصَرَّحَ بِالمَعْنَى كُلِّه", en:"Stating the whole meaning openly"},
+            {ar:"أَنْ يَكُونَ الكَلَامُ شِعْرًا", en:"Speech in verse"},
+            {ar:"أَنْ يُنْقَلَ الاسْمُ إِلَى مُسَمًّى آخَر", en:"Renaming one thing as another"} ],
+          correctIdx:0, explanation:"Taʿrīḍ points past the addressee or hints without stating, as in ﴿لَئِنْ أَشْرَكْتَ...﴾." }
+    ]}
+    );
+    EXTRA_LEVELS.forEach(add => {
+        const target = curriculumMasterDatabase.find(l => l.id === add.id);
+        if (!target) return;
+        (add.extraCards || []).forEach(c => target.sandboxCards.push(c));
+        (add.extraQuiz || []).forEach((q, i) => { rotate(q, i); target.quizQuestions.push(q); });
+    });
+    const quran = curriculumMasterDatabase.find(l => l.id === 15);
+    if (quran) quran.quizQuestions.forEach((q, i) => rotate(q, i + 1));
+})();
+
+// ═══════════════════════════════════════════════════════════
+// ENGINE
+// ═══════════════════════════════════════════════════════════
+
+let currentGlobalLevelId = 1;
+let currentQuizQuestionIndex = 0;
+let levelCompletionTrackingMap = {};
+let activeQuestionHasBeenEvaluated = false;
+let currentIlmFilter = 'all';
+
+curriculumMasterDatabase.forEach(l => { levelCompletionTrackingMap[l.id] = false; });
+
+window.addEventListener("DOMContentLoaded", () => {
+    switchTab('home'); // Default view
+    renderSidebarNavigationElements();
+    renderSandboxNavigationTabs();
+    refreshProgressMetricsUI();
+});
+
+function switchTab(tabId) {
+    // Hide all sections
+    document.querySelectorAll('.view-section').forEach(el => el.classList.add('hidden'));
+    // Show active section
+    document.getElementById('view-' + tabId).classList.remove('hidden');
+
+    // Reset all tabs to inactive state
+    document.querySelectorAll('.nav-tab').forEach(el => {
+        el.className = 'nav-tab px-4 py-2 text-sm font-semibold rounded-lg text-slate-600 hover:text-green-700 hover:bg-green-50 hover:border-green-200 border border-transparent transition-all flex items-center gap-2 cursor-pointer shadow-none';
+    });
+
+    // Set active tab styling
+    const activeTab = document.getElementById('tab-' + tabId);
+    activeTab.className = 'nav-tab px-4 py-2 text-sm font-bold rounded-lg text-green-800 bg-green-50 border border-green-200 transition-all flex items-center gap-2 cursor-pointer shadow-sm';
+
+    // Ensure state dependencies are loaded
+    if(tabId === 'study') {
+        loadSandboxConceptCategory(currentGlobalLevelId);
+    }
+    if(tabId === 'quiz') {
+        launchChallengeArenaModule(currentGlobalLevelId);
+    }
+    if(tabId === 'examples') renderExamplesTab();
+    if(tabId === 'quran') renderQuranTab();
+}
+
+function getFilteredLevels() {
+    if (currentIlmFilter === 'all') return curriculumMasterDatabase;
+    return curriculumMasterDatabase.filter(l => l.ilm === currentIlmFilter);
+}
+
+function filterByIlm(ilm) {
+    currentIlmFilter = ilm;
+    document.querySelectorAll('.filter-btn').forEach(b => {
+        b.classList.remove('active');
+        if (b.dataset.ilm === ilm) b.classList.add('active');
+    });
+    renderSidebarNavigationElements();
+    const filtered = getFilteredLevels();
+    if (filtered.length > 0) selectActiveGlobalLevel(filtered[0].id);
+}
+
+function renderSidebarNavigationElements() {
+    const container = document.getElementById("level-nav-matrix-container");
+    container.innerHTML = "";
+    const filtered = getFilteredLevels();
+    filtered.forEach(lvl => {
+        const isSelected = lvl.id === currentGlobalLevelId;
+        const isDone = levelCompletionTrackingMap[lvl.id];
+        const btn = document.createElement("button");
+        btn.onclick = () => selectActiveGlobalLevel(lvl.id);
+        
+        btn.className = `w-full text-right p-3 rounded-xl border transition-all duration-200 flex items-center justify-between gap-3 text-xs font-semibold cursor-pointer ${
+            isSelected 
+                ? 'bg-green-700 border-green-600 text-white shadow-md' 
+                : 'bg-transparent border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50'
+        }`;
+        
+        const badgeStyle = isSelected ? 'bg-white text-green-800' : 'bg-slate-100 text-slate-500 border border-slate-200';
+        
+        btn.innerHTML = `
+            <div class="flex items-center gap-2 overflow-hidden w-full justify-between" dir="rtl">
+                <div class="flex items-center gap-2 truncate">
+                    <span class="h-6 w-6 rounded-md font-black flex items-center justify-center text-[11px] shrink-0 arabic-font ${badgeStyle}">${lvl.tag}</span>
+                    <p class="truncate font-bold arabic-font text-xs ${isSelected ? 'text-white' : 'text-slate-700'}">${lvl.levelName}</p>
+                </div>
+                <div class="shrink-0">
+                    ${isDone 
+                        ? `<i class="fa-solid fa-circle-check ${isSelected ? 'text-green-300' : 'text-green-600'}"></i>` 
+                        : `<i class="fa-solid fa-circle-notch ${isSelected ? 'text-green-400' : 'text-slate-300'}"></i>`}
+                </div>
+            </div>
+        `;
+        container.appendChild(btn);
+    });
+}
+
+function selectActiveGlobalLevel(targetLvlId) {
+    currentGlobalLevelId = targetLvlId;
+    renderSidebarNavigationElements();
+    
+    // Check which view we are currently in and update it
+    if(!document.getElementById('view-quiz').classList.contains('hidden')) {
+        launchChallengeArenaModule(targetLvlId);
+    }
+    if(!document.getElementById('view-study').classList.contains('hidden')) {
+        loadSandboxConceptCategory(targetLvlId);
+    }
+}
+
+function launchChallengeArenaModule(levelId) {
+    currentQuizQuestionIndex = 0;
+    activeQuestionHasBeenEvaluated = false;
+    const targetLvlData = curriculumMasterDatabase.find(l => l.id === levelId);
+    if (!targetLvlData) return;
+    document.getElementById("arena-stage-tag").innerText = targetLvlData.tag;
+    document.getElementById("arena-stage-title").innerText = targetLvlData.levelName;
+    document.getElementById("arena-stage-desc").innerText = targetLvlData.levelDesc;
+    document.getElementById("quiz-gameplay-card").classList.remove("hidden");
+    document.getElementById("quiz-victory-summary-card").classList.add("hidden");
+    document.getElementById("quiz-instant-feedback-card").classList.add("hidden");
+    populateActiveQuizQuestionUI();
+}
+
+function populateActiveQuizQuestionUI() {
+    activeQuestionHasBeenEvaluated = false;
+    const targetLvlData = curriculumMasterDatabase.find(l => l.id === currentGlobalLevelId);
+    const activeQuestionObj = targetLvlData.quizQuestions[currentQuizQuestionIndex];
+    const totalCount = targetLvlData.quizQuestions.length;
+    const percentageRatio = (currentQuizQuestionIndex / totalCount) * 100;
+    document.getElementById("quiz-metric-progress-bar").style.width = `${percentageRatio}%`;
+    document.getElementById("quiz-question-counter-label").innerText = `QUESTION ${currentQuizQuestionIndex + 1} OF ${totalCount}`;
+    document.getElementById("quiz-arabic-question-text").innerText = activeQuestionObj.arQ;
+    document.getElementById("quiz-english-question-text").innerText = activeQuestionObj.enSub;
+    document.getElementById("quiz-instant-feedback-card").classList.add("hidden");
+    
+    const optionsContainer = document.getElementById("quiz-arabic-options-grid");
+    optionsContainer.innerHTML = "";
+    
+    activeQuestionObj.choices.forEach((choiceItem, choiceIdx) => {
+        const optionBtn = document.createElement("button");
+        optionBtn.onclick = () => verifyUserQuizChoice(choiceIdx);
+        optionBtn.id = `interactive-opt-node-${choiceIdx}`;
+        optionBtn.className = "w-full text-right p-4 rounded-xl bg-white border border-slate-200 hover:bg-green-50 hover:border-green-300 transition-all duration-150 flex flex-col gap-1 group cursor-pointer shadow-sm";
+        optionBtn.innerHTML = `
+            <div class="flex items-center justify-between gap-4 w-full" dir="rtl">
+                <span class="arabic-font text-base tracking-wide font-bold text-slate-800 group-hover:text-green-900 flex-1 text-right">${choiceItem.ar}</span>
+                <span class="h-6 w-6 rounded-md bg-slate-100 group-hover:bg-white border border-slate-200 group-hover:border-green-200 text-slate-500 group-hover:text-green-700 flex items-center justify-center font-bold text-[11px] shrink-0 font-sans shadow-sm">${choiceIdx + 1}</span>
+            </div>
+            <div class="w-full text-left pt-1 border-t border-slate-100 mt-2" dir="ltr">
+                <span class="text-xs text-slate-500 group-hover:text-slate-700 font-medium block">${choiceItem.en}</span>
+            </div>
+        `;
+        optionsContainer.appendChild(optionBtn);
+    });
+}
+
+function verifyUserQuizChoice(userChoiceIndex) {
+    if (activeQuestionHasBeenEvaluated) return;
+    activeQuestionHasBeenEvaluated = true;
+    const targetLvlData = curriculumMasterDatabase.find(l => l.id === currentGlobalLevelId);
+    const questionObj = targetLvlData.quizQuestions[currentQuizQuestionIndex];
+    const totalCount = targetLvlData.quizQuestions.length;
+    
+    for (let i = 0; i < questionObj.choices.length; i++) {
+        const targetBtn = document.getElementById(`interactive-opt-node-${i}`);
+        if (targetBtn) targetBtn.disabled = true;
+    }
+    
+    const feedbackCard = document.getElementById("quiz-instant-feedback-card");
+    const iconBox = document.getElementById("feedback-status-badge-icon");
+    const titleBox = document.getElementById("feedback-status-title");
+    const descBox = document.getElementById("feedback-status-explanation");
+    const nextActionBtnLabel = document.getElementById("next-action-btn-text");
+    const evaluationOutcome = userChoiceIndex === questionObj.correctIdx;
+    
+    if (evaluationOutcome) {
+        document.getElementById(`interactive-opt-node-${userChoiceIndex}`).classList.add("border-green-500", "bg-green-50", "ring-2", "ring-green-200");
+        feedbackCard.className = "mt-6 p-5 rounded-xl bg-green-50 border border-green-200 shadow-sm";
+        iconBox.className = "h-6 w-6 rounded-full bg-green-600 text-white flex items-center justify-center text-xs shrink-0 mt-0.5 shadow-md";
+        iconBox.innerHTML = '<i class="fa-solid fa-check"></i>';
+        titleBox.className = "text-base font-black tracking-wide text-green-800 arabic-font text-left";
+        titleBox.innerText = "صَحِيح";
+    } else {
+        document.getElementById(`interactive-opt-node-${userChoiceIndex}`).classList.add("border-rose-500", "bg-rose-50", "ring-2", "ring-rose-200");
+        document.getElementById(`interactive-opt-node-${questionObj.correctIdx}`).classList.add("border-green-400", "bg-green-50/50");
+        feedbackCard.className = "mt-6 p-5 rounded-xl bg-rose-50 border border-rose-200 shadow-sm";
+        iconBox.className = "h-6 w-6 rounded-full bg-rose-600 text-white flex items-center justify-center text-xs shrink-0 mt-0.5 shadow-md";
+        iconBox.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+        titleBox.className = "text-base font-black tracking-wide text-rose-800 arabic-font text-left";
+        titleBox.innerText = "خَطَأ";
+    }
+    
+    descBox.className = "text-sm text-slate-700 mt-2 leading-relaxed font-medium text-left";
+    descBox.innerText = questionObj.explanation;
+    
+    if (currentQuizQuestionIndex === totalCount - 1) {
+        nextActionBtnLabel.innerText = "إِنْهَاء";
+    } else {
+        nextActionBtnLabel.innerText = "التَّالِي";
+    }
+    feedbackCard.classList.remove("hidden");
+}
+
+function progressToNextQuizAsset() {
+    const targetLvlData = curriculumMasterDatabase.find(l => l.id === currentGlobalLevelId);
+    if (currentQuizQuestionIndex < targetLvlData.quizQuestions.length - 1) {
+        currentQuizQuestionIndex++;
+        populateActiveQuizQuestionUI();
+    } else {
+        levelCompletionTrackingMap[currentGlobalLevelId] = true;
+        refreshProgressMetricsUI();
+        renderSidebarNavigationElements();
+        document.getElementById("quiz-gameplay-card").classList.add("hidden");
+        
+        const victoryBox = document.getElementById("quiz-victory-summary-card");
+        const advanceBtn = document.getElementById("victory-advance-level-trigger");
+        const filtered = getFilteredLevels();
+        const currentIdx = filtered.findIndex(l => l.id === currentGlobalLevelId);
+        
+        if (currentIdx === filtered.length - 1) {
+            advanceBtn.classList.add("hidden");
+        } else {
+            advanceBtn.classList.remove("hidden");
+        }
+        victoryBox.classList.remove("hidden");
+    }
+}
+
+function restartActiveQuizModule() {
+    launchChallengeArenaModule(currentGlobalLevelId);
+}
+
+function autoAdvanceToNextGlobalLevel() {
+    const filtered = getFilteredLevels();
+    const currentIdx = filtered.findIndex(l => l.id === currentGlobalLevelId);
+    if (currentIdx < filtered.length - 1) {
+        selectActiveGlobalLevel(filtered[currentIdx + 1].id);
+    }
+}
+
+function refreshProgressMetricsUI() {
+    const total = curriculumMasterDatabase.length;
+    let done = 0;
+    for (let id in levelCompletionTrackingMap) { if (levelCompletionTrackingMap[id]) done++; }
+    const pct = Math.round((done / total) * 100);
+    document.getElementById("completion-stats-lbl").innerText = `٪${pct}`;
+}
+
+function renderSandboxNavigationTabs() {
+    const navBar = document.getElementById("sandbox-tab-navigation-bar");
+    navBar.innerHTML = "";
+    curriculumMasterDatabase.forEach(lvl => {
+        const tabBtn = document.createElement("button");
+        tabBtn.id = `sandbox-tab-trigger-node-${lvl.id}`;
+        tabBtn.onclick = () => loadSandboxConceptCategory(lvl.id);
+        tabBtn.className = "px-4 py-2 rounded-lg text-sm font-bold border border-slate-200 bg-white text-slate-500 hover:text-slate-800 hover:bg-slate-50 transition cursor-pointer arabic-font shadow-sm";
+        tabBtn.innerText = lvl.tag;
+        tabBtn.title = lvl.levelName;
+        navBar.appendChild(tabBtn);
+    });
+}
+
+function loadSandboxConceptCategory(levelId) {
+    curriculumMasterDatabase.forEach(l => {
+        const node = document.getElementById(`sandbox-tab-trigger-node-${l.id}`);
+        if (node) {
+            node.className = l.id === levelId
+                ? "px-4 py-2 rounded-lg text-sm font-black border border-green-300 bg-green-50 text-green-800 transition cursor-pointer arabic-font shadow-sm"
+                : "px-4 py-2 rounded-lg text-sm font-bold border border-slate-200 bg-white text-slate-500 hover:text-slate-800 hover:bg-slate-50 transition cursor-pointer arabic-font shadow-sm";
+        }
+    });
+    const levelData = curriculumMasterDatabase.find(l => l.id === levelId);
+    const gridContainer = document.getElementById("sandbox-exhaustive-cards-grid");
+    gridContainer.innerHTML = "";
+
+    const ilmLabels = { objectives: 'المَدْخَل والفَصَاحَة', maany: 'عِلْمُ المَعَانِي', bayan: 'عِلْمُ البَيَانِ', badi: 'عِلْمُ البَدِيعِ', quran: 'الشَّوَاهِدُ القُرْآنِيَّة' };
+    const ilmColors = { objectives: 'text-amber-600', maany: 'text-green-700', bayan: 'text-sky-600', badi: 'text-violet-600', quran: 'text-emerald-700' };
+
+    const headerEl = document.createElement("div");
+    headerEl.className = "mb-6 p-4 rounded-xl bg-white border border-slate-200 border-r-4 border-r-green-600 shadow-sm";
+    headerEl.innerHTML = `
+        <div class="flex flex-wrap items-center gap-2 mb-1">
+            <span class="text-[10px] font-bold uppercase tracking-widest text-slate-400 font-sans">عِلْم</span>
+            <span class="arabic-font text-base font-bold ${ilmColors[levelData.ilm] || 'text-green-700'}">${ilmLabels[levelData.ilm] || levelData.ilm}</span>
+            <span class="text-slate-300 font-sans text-xs">—</span>
+            <span class="arabic-font text-sm font-bold text-slate-800">${levelData.levelName}</span>
+        </div>
+        <p class="text-xs text-slate-600 font-medium font-sans">${levelData.levelDesc}</p>
+    `;
+    gridContainer.appendChild(headerEl);
+
+    const cardsGrid = document.createElement("div");
+    cardsGrid.className = "grid grid-cols-1 md:grid-cols-2 gap-4";
+
+    levelData.sandboxCards.forEach(card => {
+        const cardEl = document.createElement("div");
+        cardEl.className = "bg-white border border-slate-200 p-5 rounded-xl flex flex-col space-y-3 hover:border-green-200 hover:shadow-md transition-all text-left shadow-sm";
+
+        const conceptsHtml = card.concepts && card.concepts.length
+            ? `<ul class="space-y-2 mt-1">${card.concepts.map(c => `<li class="flex items-start gap-2 text-xs text-slate-600"><span class="text-green-600 mt-0.5 shrink-0 text-[8px]">◆</span><span class="arabic-font text-sm leading-relaxed" dir="rtl">${c}</span></li>`).join('')}</ul>`
+            : `<p class="text-xs text-slate-500 leading-relaxed">${card.englishDetail || ''}</p>`;
+
+        cardEl.innerHTML = `
+            <div class="flex justify-between items-start gap-3">
+                <div class="flex-1 min-w-0">
+                    <h4 class="text-base font-black text-slate-800 arabic-font leading-snug" dir="rtl">${card.title}</h4>
+                    <span class="text-[11px] text-green-700 font-bold tracking-wide uppercase block mt-0.5">${card.subtitle}</span>
+                </div>
+                <span class="text-[10px] bg-green-50 border border-green-200 text-green-800 px-2 py-0.5 rounded-full font-bold font-sans shrink-0 whitespace-nowrap arabic-font">${card.category}</span>
+            </div>
+            <div class="bg-green-50/50 p-3 rounded-xl border border-green-100 text-center shadow-inner" dir="rtl">
+                <p class="text-lg text-green-800 font-bold arabic-font leading-relaxed">${card.arabicExample}</p>
+            </div>
+            <div>
+                <span class="text-[10px] text-slate-400 font-bold uppercase tracking-widest block font-sans mb-2 border-b border-slate-100 pb-1">المفاهيم الأساسية</span>
+                ${conceptsHtml}
+            </div>
+        `;
+        cardsGrid.appendChild(cardEl);
+    });
+    gridContainer.appendChild(cardsGrid);
+}
+// ═══════════════════════════════════════════════════════════
+// EXAMPLES TAB — every non-Quranic card's example, grouped by level
+// ═══════════════════════════════════════════════════════════
+function renderExamplesTab() {
+    const host = document.getElementById("examples-content");
+    host.innerHTML = "";
+    curriculumMasterDatabase.filter(l => l.ilm !== "quran").forEach(lvl => {
+        const section = document.createElement("div");
+        section.innerHTML = `
+            <div class="flex items-center gap-2 mb-3 border-b border-slate-100 pb-2" dir="rtl">
+                <span class="h-6 w-6 rounded-md font-black flex items-center justify-center text-[11px] bg-green-50 border border-green-200 text-green-800 arabic-font">${lvl.tag}</span>
+                <span class="arabic-font font-bold text-slate-800">${lvl.levelName}</span>
+            </div>
+            <div class="space-y-3"></div>`;
+        const list = section.querySelector("div.space-y-3");
+        lvl.sandboxCards.forEach(card => {
+            const row = document.createElement("div");
+            row.className = "p-4 rounded-xl border border-slate-200 bg-slate-50/40";
+            row.innerHTML = `
+                <div class="flex justify-between items-start gap-3 mb-2">
+                    <h4 class="font-black text-slate-800 arabic-font text-sm" dir="rtl">${card.title}</h4>
+                    <span class="text-[10px] font-bold uppercase tracking-wide text-green-700 font-sans">${card.subtitle}</span>
+                </div>
+                <p class="arabic-font text-lg font-bold text-green-800 text-center bg-white border border-green-100 rounded-lg p-3 mb-2" dir="rtl">${card.arabicExample}</p>
+                <p class="text-xs text-slate-600 font-sans leading-relaxed">${card.englishDetail || ""}</p>`;
+            list.appendChild(row);
+        });
+        host.appendChild(section);
+    });
+}
+
+// ═══════════════════════════════════════════════════════════
+// QURANIC TAB — verses from the quran level
+// ═══════════════════════════════════════════════════════════
+function renderQuranTab() {
+    const host = document.getElementById("quran-content");
+    host.innerHTML = "";
+    curriculumMasterDatabase.filter(l => l.ilm === "quran").forEach(lvl => {
+        lvl.sandboxCards.forEach(card => {
+            const el = document.createElement("div");
+            el.className = "bg-white border border-slate-200 p-5 rounded-xl flex flex-col space-y-3 hover:border-green-200 hover:shadow-md transition-all shadow-sm";
+            el.innerHTML = `
+                <div class="flex justify-between items-start gap-3">
+                    <div class="flex-1 min-w-0">
+                        <h4 class="text-sm font-black text-slate-800 arabic-font" dir="rtl">${card.title}</h4>
+                        <span class="text-[11px] text-green-700 font-bold tracking-wide uppercase block mt-0.5">${card.subtitle}</span>
+                    </div>
+                    <span class="text-[10px] bg-green-50 border border-green-200 text-green-800 px-2 py-0.5 rounded-full font-bold font-sans shrink-0 arabic-font">${card.category}</span>
+                </div>
+                <div class="bg-green-50/50 p-3 rounded-xl border border-green-100 text-center" dir="rtl">
+                    <p class="text-lg text-green-800 font-bold arabic-font leading-relaxed">${card.arabicExample}</p>
+                </div>
+                <ul class="space-y-2">${(card.concepts || []).map(c => `<li class="flex items-start gap-2 text-xs text-slate-600"><span class="text-green-600 mt-0.5 shrink-0 text-[8px]">◆</span><span class="arabic-font text-sm leading-relaxed" dir="rtl">${c}</span></li>`).join("")}</ul>`;
+            host.appendChild(el);
+        });
+    });
+}
+</script>
+</body>
+</html>
+
+```
